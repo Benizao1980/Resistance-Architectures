@@ -1,6 +1,8 @@
 # Resistance Architectures
 
-## AbaScope (working name)
+## ResistArch — Resistance Architecture Characterisation
+
+*Beyond resistance genes: understanding resistance architectures.*
 
 Evidence-aware genomic annotation for insertion sequences and antimicrobial resistance in *Acinetobacter*, initially focused on *A. baumannii*. Intended for retrospective genomic epidemiology, surveillance and reproducible research.
 
