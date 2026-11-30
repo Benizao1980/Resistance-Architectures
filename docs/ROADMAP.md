@@ -1,4 +1,4 @@
-# AbaScope development roadmap (working name)
+# ResistArch development roadmap
 
 ## Purpose and boundaries
 
