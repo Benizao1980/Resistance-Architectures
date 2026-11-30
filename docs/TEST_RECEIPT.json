@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-30",
+  "python": "3.14.0",
+  "packages": {
+    "pytest": "9.2.0",
+    "build": "1.6.1",
+    "setuptools": "84.2.1",
+    "wheel": "0.48.0"
+  },
+  "synthetic_tests": {
+    "passed": 26
+  },
+  "wheel_contains_implementation": true,
+  "wheel_archive_excluded": true,
+  "clean_wheel_install": true,
+  "cli_outside_checkout": true,
+  "scientific_hold_preserved": true,
+  "historical_scientific_runs": false,
+  "biological_performance_validated": false
+}

@@ -1,0 +1,3 @@
+# Developer/build tools only; production package has no external dependencies.
+pytest>=8
+build>=1.2

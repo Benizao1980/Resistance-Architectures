@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "synthetic_fixture_generator",
+    "source_version": "1",
+    "database_version": "synthetic-no-reference-database",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {"evidence_id": "SYN_E1", "sample_id": "SYN_A", "contig_id": "SYN_C1", "start": 11, "end": 20, "strand": "+", "feature_kind": "other", "label": "synthetic_annotation", "evidence_status": "observed"},
+    {"evidence_id": "SYN_E2", "sample_id": "SYN_A", "contig_id": "SYN_C2", "start": null, "end": null, "strand": "unknown", "feature_kind": "other", "label": "synthetic_unresolved_annotation", "evidence_status": "partial"}
+  ]
+}
