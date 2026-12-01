@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title desc">
+<title id="title">Resistance genes in their genomic context</title>
+<desc id="desc">Two conceptual examples: an upstream co-oriented insertion sequence and an unresolved fragment at a contig boundary. Not biological observations.</desc>
+<rect width="900" height="410" fill="#ffffff" rx="10"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#24343d">
+<text x="32" y="38" font-size="25" font-weight="700">Resistance genes in context</text>
+<text x="32" y="63" font-size="15" fill="#566773">Illustrative examples of the planned spatial characterisation</text>
+<text x="32" y="106" font-size="17" font-weight="700">A  ·  Same-contig neighbourhood</text>
+<line x1="54" x2="846" y1="151" y2="151" stroke="#9aa8ae" stroke-width="2"/>
+<path d="M110 130 H260 L281 151 L260 172 H110 Z" fill="#d69b40"/>
+<text x="192" y="157" text-anchor="middle" font-size="16" fill="#263238">ISAba1</text>
+<path d="M365 130 H665 L686 151 L665 172 H365 Z" fill="#247b8a"/>
+<text x="520" y="157" text-anchor="middle" font-size="17" fill="white"><tspan font-style="italic">bla</tspan><tspan baseline-shift="sub" font-size="12">OXA-23</tspan></text>
+<path d="M281 181 V190 H365 V181" fill="none" stroke="#566773" stroke-width="1.5"/>
+<text x="323" y="211" font-size="13" text-anchor="middle">Intervening bases</text>
+<text x="700" y="142" font-size="13" fill="#566773">Same strand</text>
+<text x="700" y="162" font-size="13" fill="#566773">Upstream by coordinates</text>
+<line x1="32" x2="868" y1="230" y2="230" stroke="#d9e1e4"/>
+<text x="32" y="265" font-size="17" font-weight="700">B  ·  Assembly boundary limits interpretation</text>
+<line x1="217" x2="846" y1="311" y2="311" stroke="#9aa8ae" stroke-width="2"/>
+<line x1="217" x2="217" y1="285" y2="345" stroke="#566773" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="200" y="306" font-size="14" text-anchor="end" fill="#566773">Contig</text>
+<text x="200" y="324" font-size="14" text-anchor="end" fill="#566773">boundary</text>
+<path d="M217 290 H287 L308 311 L287 332 H217 Z" fill="#d69b40" fill-opacity=".45" stroke="#b27b28" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="262" y="315" font-size="13" text-anchor="middle">IS fragment</text>
+<path d="M365 290 H665 L686 311 L665 332 H365 Z" fill="#247b8a"/>
+<text x="520" y="317" text-anchor="middle" font-size="17" fill="white"><tspan font-style="italic">bla</tspan><tspan baseline-shift="sub" font-size="12">OXA-23</tspan></text>
+<text x="700" y="307" font-size="13" fill="#566773">Full element</text>
+<text x="700" y="326" font-size="13" fill="#566773">unresolved</text>
+<text x="32" y="385" font-size="14" fill="#566773">Concept only · not to scale · proximity alone does not demonstrate function or resistance.</text>
+</g></svg>
