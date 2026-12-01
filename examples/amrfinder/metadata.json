@@ -1,0 +1,9 @@
+{
+  "source_tool": "AMRFinderPlus",
+  "source_version": "4.2.7",
+  "database_version": "SYNTHETIC-NOT-A-REAL-DATABASE",
+  "source_sha256": "2d874ad85bc4f85651e38dcd1b371f946c600809e1c68cbb462ac88ce17f37f4",
+  "coordinate_system": "1-based-inclusive",
+  "sample_id": "SYN_SAMPLE",
+  "scientific_hold": "HOLD"
+}

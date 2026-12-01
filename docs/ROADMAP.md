@@ -54,3 +54,11 @@ No validated sensitivity/specificity or novelty claim. Prioritized issue accepta
 criteria mirror these gates; do not undertake all milestones in one branch.
 
 [Prioritised GitHub issues](BACKLOG.md) track these increments.
+
+## Phase 2 checkpoint
+
+Implemented for review: one offline AMRFinderPlus 4.2.7 profile, three-input hashes,
+exact contig IDs/bounds, failure receipts, retained rows and synthetic end-to-end
+tests. Issues #3/#4 have a scoped implementation; other versions and independent
+real-output validation remain open. Issue #2 rights/provenance gates persist; no
+historical code was transferred. Hosted CI requires maintainer workflow access.

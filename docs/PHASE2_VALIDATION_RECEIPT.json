@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "base_pr": 8,
+  "base_commit": "253dc5bf00e64a733f44f24104ea854ded525833",
+  "python": "3.14.0",
+  "synthetic_tests_passed": 62,
+  "build_wheel_and_sdist": true,
+  "isolated_installed_cli_outside_checkout": true,
+  "installed_synthetic_adapter_then_schema_inspection": true,
+  "source_artifact_hash_verified": true,
+  "scientific_hold_preserved": true,
+  "upstream_format_commit": "76bf8527b3cabc6a08fdc0e20783e594bba162e3",
+  "upstream_tool_executed": false,
+  "historical_scripts_executed": false,
+  "biological_performance_validated": false,
+  "hosted_ci": "BLOCKED: available maintainer OAuth credential lacks workflow scope; proposed workflow template only",
+  "permissions_review": "No additional historical components cleared for transfer; issue 2 remains open"
+}
