@@ -15,13 +15,13 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 - Imports existing coordinate-bearing AMRFinderPlus 4.2.7 annotation tables.
 - Checks input hashes, contig identifiers and coordinate bounds.
 - Keeps partial, ambiguous and unresolved evidence visible rather than treating it as absence.
-- Produces reproducible evidence QC reports. Cohort inventories and SVG reporting are being developed in [PR #10](https://github.com/Benizao1980/Resistance-Architectures/pull/10).
+- Produces reproducible QC reports and record-, isolate- and cohort-level inventories (TSV and editable SVG).
 
 The next goal is to describe the distance, orientation and overlap between resistance genes and mobile elements, while accounting for contig boundaries and incomplete assemblies.
 
 ![Synthetic reporting example showing observed, partial, ambiguous and not-assessed annotation records](docs/images/synthetic-inventory.svg)
 
-*Synthetic example from the reporting development branch, not real isolate data.*
+*Synthetic reporting example, not real isolate data.*
 
 ## Getting started
 
@@ -48,10 +48,20 @@ resistarch import-amrfinder \
 
 Use a new output path for each run. No external caller or reference database is needed for this offline example.
 
+To try the reporting example:
+
+```bash
+resistarch report \
+  --input examples/reporting/evidence.json \
+  --samples examples/reporting/samples.tsv \
+  --output-dir example-report --figure
+```
+
 ## Documentation
 
 - [AMRFinderPlus import and example](docs/AMRFINDER_IMPORT.md)
 - [Evidence format](docs/EVIDENCE_SCHEMA.md)
+- [Annotation reports](docs/REPORTING.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Tests and contributing](CONTRIBUTING.md)
 - [Licensing and provenance](docs/PROVENANCE_AND_LICENSING.md)
