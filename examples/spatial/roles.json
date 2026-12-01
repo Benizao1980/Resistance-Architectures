@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "source_sha256": "41f68958d43bc348b62268ec29e76b4cec72d1ce8e5c3bdcd9063d5db6285f3b",
+      "sample_id": "SYN_SAMPLE",
+      "evidence_id": "SYN_RES",
+      "role": "resistance_determinant",
+      "provenance": "Synthetic independent explicit annotation; not biological truth",
+      "assembly_sha256": "56c702b8b30127ff368e889785176f3c1832889eef154fe3498ac40d88e2eccc"
+    },
+    {
+      "source_sha256": "6d8e1c6c9f77d94edd741957bdbd8c54941bf0de7e9e069b755203db567f13b2",
+      "sample_id": "SYN_SAMPLE",
+      "evidence_id": "SYN_MGE",
+      "role": "mobile_element",
+      "provenance": "Synthetic independent explicit annotation; not biological truth",
+      "assembly_sha256": "56c702b8b30127ff368e889785176f3c1832889eef154fe3498ac40d88e2eccc"
+    }
+  ]
+}

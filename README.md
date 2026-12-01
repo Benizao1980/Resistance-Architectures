@@ -88,3 +88,11 @@ and [current maintainer CI instructions](docs/CI_MAINTAINER.md).
 
 The CI credential blocker described above is historical: a maintainer activated
 CI before Phase 3, and merged-main checks passed. New PR checks must still pass.
+
+## Linear annotation geometry
+
+`resistarch relationships` adds explicit same-contig relationships, strand-aware
+position/orientation, exact gap/overlap/adjacency and boundary uncertainty. It needs
+separate supplied MGE evidence and explicit assembly/role provenance. See
+[the synthetic example and supported contracts](docs/LINEAR_RELATIONSHIPS.md).
+AMRFinderPlus annotations alone never establish mobile-element evidence.

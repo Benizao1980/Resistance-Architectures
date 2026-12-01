@@ -1,0 +1,87 @@
+{
+  "annotation_assembly_link": "user declaration checked for consistency, not independently established",
+  "assembly_integrity": "FASTA bytes, exact IDs, normalized uppercase sequence hashes and lengths verified",
+  "biological_validation": "NOT_ASSESSED",
+  "configuration": {
+    "context_window": 100,
+    "max_gap": 50
+  },
+  "count_semantics": "annotation pairs, not insertion events or physical copies",
+  "errors": [],
+  "evidence_qc": [
+    {
+      "biological_validation": "NOT_ASSESSED",
+      "declared_provenance": {
+        "coordinate_system": "1-based-inclusive",
+        "database_version": "synthetic-no-reference-database",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "source_tool": "AMRFinderPlus",
+        "source_version": "1"
+      },
+      "errors": [],
+      "input_sha256": "41f68958d43bc348b62268ec29e76b4cec72d1ce8e5c3bdcd9063d5db6285f3b",
+      "phenotype_prediction": "NOT_PERFORMED",
+      "report_schema_version": 1,
+      "scientific_hold": "HOLD",
+      "scope": "normalized_annotation_format_qc_only",
+      "software_version": "0.1.0.dev1",
+      "summary": {
+        "count_semantics": "annotation records, not physical or functional IS copies",
+        "records": 1,
+        "supplied_status_counts": {
+          "observed": 1
+        }
+      },
+      "valid": true,
+      "warnings": []
+    },
+    {
+      "biological_validation": "NOT_ASSESSED",
+      "declared_provenance": {
+        "coordinate_system": "1-based-inclusive",
+        "database_version": "synthetic-no-reference-database",
+        "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "source_tool": "SyntheticIndependentMGE",
+        "source_version": "1"
+      },
+      "errors": [],
+      "input_sha256": "6d8e1c6c9f77d94edd741957bdbd8c54941bf0de7e9e069b755203db567f13b2",
+      "phenotype_prediction": "NOT_PERFORMED",
+      "report_schema_version": 1,
+      "scientific_hold": "HOLD",
+      "scope": "normalized_annotation_format_qc_only",
+      "software_version": "0.1.0.dev1",
+      "summary": {
+        "count_semantics": "annotation records, not physical or functional IS copies",
+        "records": 1,
+        "supplied_status_counts": {
+          "partial": 1
+        }
+      },
+      "valid": true,
+      "warnings": []
+    }
+  ],
+  "exclusions": 0,
+  "input_hashes": {
+    "assembly_context": "963d93208f36a92102c25d930352e42480e133d98a1493834d25fed4bb8d86da",
+    "assembly_fasta": "56c702b8b30127ff368e889785176f3c1832889eef154fe3498ac40d88e2eccc",
+    "config": "e8c5d50bfa9738789d74268dc710a603868843002e17054c146efecc412e5de3",
+    "roles": "a83661470df31651d139e87e3a9b0fe7c2212e017c7f45ad40f70db8a6b59988"
+  },
+  "output_sha256": {
+    "context.svg": "df0625d9d266b12ae5c88342e54814501236133096dea292c9bb5cc50f2696f8",
+    "exclusions.tsv": "d2c5980e8f85bf8ba43fdb1965c022f6c7bb558dcfa0123cc1cba7505d68d8e2",
+    "relationships.tsv": "71667028fd7d03ca37e0d6e0d1a782583d92030532a0140e9416620aa5acaf61"
+  },
+  "phenotype_prediction": "NOT_PERFORMED",
+  "relationships": 1,
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "software_version": "0.1.0.dev1",
+  "valid": true,
+  "warnings": [
+    "Topology, boundary completeness and annotation-to-assembly links are supplied declarations; no closure or annotation correctness inferred.",
+    "Proximity/orientation is not insertion, regulatory action or phenotype. No cross-contig distance or circular geometry."
+  ]
+}

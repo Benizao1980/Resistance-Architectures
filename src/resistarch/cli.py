@@ -21,7 +21,22 @@ def main(argv=None):
     summary.add_argument('--samples', required=True, help='Explicit sample_id TSV cohort roster')
     summary.add_argument('--output-dir', required=True, help='New output directory')
     summary.add_argument('--figure', action='store_true', help='Editable SVG annotation-count inventory')
+    spatial = commands.add_parser('relationships', help='Same-contig linear annotation relationships; no functional inference')
+    spatial.add_argument('--evidence',action='append',required=True)
+    for field in ('roles','assembly-context','assembly-fasta','config','output-dir'):
+        spatial.add_argument('--'+field,required=True)
+    spatial.add_argument('--figure',action='store_true')
     args = parser.parse_args(argv)
+    if args.command == 'relationships':
+        from .spatial import write_relationships
+        try:
+            receipt=write_relationships(args.evidence,args.roles,args.assembly_context,args.assembly_fasta,args.config,args.output_dir,args.figure)
+        except OSError as exc:
+            parser.exit(2,f'Cannot create complete new relationship outputs ({type(exc).__name__}).\n')
+        print(('PASS' if receipt['valid'] else 'FAIL')+' — annotation geometry only; biological validation NOT ASSESSED.')
+        print('Scientific HOLD: '+receipt['scientific_hold'])
+        for error in receipt['errors']:print(error)
+        return 0 if receipt['valid'] else 1
     if args.command == 'report':
         from .reporting import write_report
         try:

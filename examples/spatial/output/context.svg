@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="43.199999999999996mm" viewBox="0 0 1000 240">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#263238">
+<text x="24" y="28" font-size="20">Supplied annotation context (linear contigs only)</text>
+<text x="24" y="52" font-size="13">Exact coordinates; panel scales vary • proximity is not function • boundaries are not inferred</text>
+<text x="24" y="90" font-size="13">Pair 1 · SYN_C1 · separated · gap 10 bp · assembly_break</text>
+<path d="M 100 165 H 920" stroke="#63747c"/>
+<text x="100" y="184" font-size="12">1</text>
+<text x="920" y="184" text-anchor="end" font-size="12">300 bp</text>
+<text x="100" y="205" font-size="12">Requested context truncated: true · orientation: opposite_strand</text>
+<rect x="373.3333" y="104" width="273.3333" height="12" fill="#247b8a"/>
+<text x="100" y="129" font-size="11">resistance: 101..200; strand -; observed</text>
+<rect x="674.0000" y="131" width="109.3333" height="12" fill="#896ca7"/>
+<text x="100" y="156" font-size="11">mobile: 211..250; strand +; partial</text>
+</g></svg>
