@@ -1,32 +1,77 @@
-# Resistance Architectures
+# ResistArch — Resistance Architecture Characterisation
 
-## AbaScope (working name)
+Reproducible, retrospective characterisation and reporting of bacterial
+antimicrobial-resistance annotation evidence, initially motivated by
+*Acinetobacter baumannii* research.
 
-Evidence-aware genomic annotation for insertion sequences and antimicrobial resistance in *Acinetobacter*, initially focused on *A. baumannii*. Intended for retrospective genomic epidemiology, surveillance and reproducible research.
+**Status: Phase 1 software foundation, `0.1.0.dev0`; not a validated v0.1.0 release.**
+The implemented command checks a normalized annotation-evidence JSON format and
+writes a reproducible QC report. It does not detect insertion sequences, import
+native detector formats, infer genomic architectures or predict resistance.
 
-**Status: development foundation, not a validated software release.** There is no installable application or general-purpose detector yet.
+## Install and run the synthetic example
 
-### Why?
+Python 3.10 or newer:
 
-Existing IS and AMR annotation tools already cover much of the detection problem. This project investigates whether species-specific reporting, careful provenance and explicit handling of ambiguous assembly evidence can make retrospective annotation more reproducible. It is not a replacement for experimental susceptibility testing or a predictor of promoter function.
+```sh
+git clone https://github.com/Benizao1980/Resistance-Architectures.git
+cd Resistance-Architectures
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -e '.[test]'
+resistarch --version
+mkdir -p outputs
+resistarch inspect --input examples/synthetic_evidence.json --out outputs/synthetic-qc.json
+python -m pytest -q
+```
 
-### Repository
+Use the Phase 1 PR branch until it is reviewed/merged; these commands describe the
+implementation branch, not an assertion that default `main` already contains it.
+Every output path must be new. Exit 0 means format QC passed, 1 means invalid input,
+2 means command/output-path failure. `python -m resistarch` is also supported.
+Production requires only the Python standard library; no BLAST, reference database,
+network service, genome files or scientific execution is triggered at installation.
 
-- `archive/study/`: preserved study-specific code; not a supported CLI.
-- `docs/ROADMAP.md`: release scope, validation and development gates.
-- Existing repository license is unchanged.
+The fixture is entirely synthetic: its source-hash placeholder represents no real
+annotation artifact. A technical PASS retains its **HOLD** and explicitly reports
+biological validation as **NOT ASSESSED**. The source artifact hash in provenance
+is declared, not independently verified by this command. Empty observations mean
+no records supplied, never proven absence. Counts are annotation records, not
+physical or functional IS copy numbers. See [the input schema](docs/EVIDENCE_SCHEMA.md).
 
-The original study's frozen analyses, data, unpublished results and reference files remain separate. A read-only aggregation script has been imported as a starting point; other historical components require provenance and release review.
+## Scientific boundaries
 
-### Related tools and research
+- Observed annotation, partial/ambiguous evidence and not-assessed states remain distinct.
+- Genome-wide homology, same-contig evidence and physical adjacency are different
+  observations; none alone establishes expression, promoter activity, resistance
+  activation, MIC effects or transmission.
+- Draft-assembly gaps and coordinate uncertainty must not be repaired silently.
+- No inherited scientific HOLD is lifted by tests, a QC PASS or a repository merge.
+- Frozen study scripts/results, private metadata and sequences stay separate.
 
-- ISfinder: https://isfinder.biotoul.fr/
-- ISMapper: https://doi.org/10.1186/s12864-015-1860-2
-- ISEScan: https://github.com/xiezhq/ISEScan
-- ISseeker: https://github.com/JCVI-VIRIFX/ISseeker
-- MobileElementFinder: https://pypi.org/project/MobileElementFinder/
-- BacAnt: https://pmc.ncbi.nlm.nih.gov/articles/PMC8343408/
-- AMRFinderPlus: https://github.com/ncbi/amr
-- Recent related study: https://doi.org/10.1128/mbio.02852-24
+## Development and evidence
 
-No claim of novelty or comparative performance has been established.
+- [Architecture and reusable-component plan](docs/ARCHITECTURE.md)
+- [Historical software inventory and evidence limits](docs/HISTORICAL_SOFTWARE.md)
+- [Existing software comparison](docs/SOFTWARE_COMPARISON.md)
+- [Licensing and transfer review](docs/PROVENANCE_AND_LICENSING.md)
+- [Prioritised v0.1.0 roadmap](docs/ROADMAP.md)
+
+`archive/study/aggregate_isaba1_scan.py` predates this package and remains byte-for-byte
+unchanged. It has fixed cohort assumptions and is not imported or executed by the
+package/tests. It is neither a general detector nor proof of biological validity.
+No other historical source or third-party reference resource is transferred here.
+
+The existing GPL licence file is preserved. See the licensing ledger before any
+additional code/data transfer. No validated performance, clinical utility or novelty
+relative to existing IS/AMR annotation software is claimed.
+
+Hosted CI activation is pending workflow-scoped credentials; see
+[CONTRIBUTING.md](CONTRIBUTING.md). The proposed workflow is a documented template.
+
+## Offline annotation import
+
+Phase 2 adds a strictly scoped AMRFinderPlus 4.2.7 saved-table adapter, source
+artifact hashes, exact-ID/contig-bound validation and retained source rows. See
+[the synthetic walkthrough and limitations](docs/AMRFINDER_IMPORT.md). No caller
+is executed; no biological performance or resistance phenotype is validated.
