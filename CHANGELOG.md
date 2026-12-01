@@ -22,3 +22,7 @@ editable synthetic SVG and explicit missing/unresolved semantics. Shared QC byte
 snapshot avoids reopening inputs. Unknown PARTIAL-prefixed methods now remain
 ambiguous. Adds independent evaluation protocol and current CI maintainer guide.
 No biological detection validation, scientific HOLD change or validated release.
+
+Phase 5 development increment: linear same-contig supplied-annotation relationships,
+assembly/role contracts, boundary exclusions and editable synthetic context SVG.
+No phenotype/mechanism inference or empirical relationship validation.

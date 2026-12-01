@@ -88,3 +88,10 @@ collections are not relabelled to 4.2.7; no empirical metric claimed. PR #10
 integration awaits maintainer approval review. Source/assembly/permissions/oracle
 manifest and second-review gate precede evaluation. Spatial relationship design
 is a separate documentation-only increment; no architecture caller implemented.
+## Phase 5 spatial increment
+
+Linear single-sample relationship CLI implemented for review, independently of
+empirical evaluation. Separate MGE evidence, explicit roles, assembly integrity,
+partial/unresolved exclusions, deterministic tables and exact-coordinate SVG.
+Circular geometry, cohort orchestration and independent empirical validation
+remain out of scope. Review this implementation after #12/#10 dependencies.

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "base_pr": 12,
+  "base_commit": "9a155d609b5552be27e1ce5bdc70ffc13ebe7102",
+  "synthetic_tests": 106,
+  "local_python": "3.14.0",
+  "synthetic_svg_visually_inspected": true,
+  "empirical_relationship_validation": false,
+  "scientific_hold_preserved": true,
+  "caller_executed": false,
+  "wheel_sdist_build": true,
+  "fresh_wheel_installed_outside_checkout": true,
+  "installed_synthetic_outputs_byte_identical": true
+}
