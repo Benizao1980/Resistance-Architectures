@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "development_version": "0.1.0.dev1",
+  "base_commit": "8306b1fce4171bcf79831db16418cb8b74faaa55",
+  "dependency_history": "PR9 merged into PR8 branch; PR8 merged into main; Phase3 based on merged main",
+  "python": "3.14.0",
+  "synthetic_tests_passed": 79,
+  "wheel_and_sdist_built": true,
+  "isolated_wheel_cli_outside_checkout": true,
+  "installed_report_matches_example_bytes": true,
+  "synthetic_svg_visually_inspected": true,
+  "svg_export": "180mm editable vectors; white background; local Quick Look raster preview inspected",
+  "biological_detection_validated": false,
+  "historical_analysis_executed": false,
+  "scientific_holds_preserved": true,
+  "prior_main_ci": "success: https://github.com/Benizao1980/Resistance-Architectures/actions/runs/46545302468",
+  "new_branch_ci": "pending publication; inspect PR checks",
+  "independent_evaluation": "Draft protocol; rights-cleared accession manifest, independent oracle and execution approval pending"
+}

@@ -16,7 +16,22 @@ def main(argv=None):
     adapter = commands.add_parser('import-amrfinder', help='Offline AMRFinderPlus 4.2.7 import; no caller execution')
     for field in ('input','metadata','contigs','output-dir'):
         adapter.add_argument('--'+field, required=True)
+    summary = commands.add_parser('report', help='Descriptive annotation inventories; no biological absence inference')
+    summary.add_argument('--input', action='append', required=True, help='Explicit schema-1 evidence JSON; repeat for multiple files')
+    summary.add_argument('--samples', required=True, help='Explicit sample_id TSV cohort roster')
+    summary.add_argument('--output-dir', required=True, help='New output directory')
+    summary.add_argument('--figure', action='store_true', help='Editable SVG annotation-count inventory')
     args = parser.parse_args(argv)
+    if args.command == 'report':
+        from .reporting import write_report
+        try:
+            receipt = write_report(args.input,args.samples,args.output_dir,args.figure)
+        except OSError as exc:
+            parser.exit(2, f'Cannot create complete new report outputs ({type(exc).__name__}); choose a new directory.\n')
+        print(('PASS' if receipt['valid'] else 'FAIL')+' — descriptive annotation records only; biological validation NOT ASSESSED.')
+        print('Scientific HOLD: '+receipt['scientific_hold'])
+        for error in receipt['errors']: print(error)
+        return 0 if receipt['valid'] else 1
     if args.command == 'import-amrfinder':
         from .amrfinder import import_amrfinder
         try:

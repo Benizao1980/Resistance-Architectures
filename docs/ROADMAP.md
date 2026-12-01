@@ -62,3 +62,20 @@ exact contig IDs/bounds, failure receipts, retained rows and synthetic end-to-en
 tests. Issues #3/#4 have a scoped implementation; other versions and independent
 real-output validation remain open. Issue #2 rights/provenance gates persist; no
 historical code was transferred. Hosted CI requires maintainer workflow access.
+
+## Phase 3 — descriptive reporting review
+
+Implemented for review: schema-1 descriptive record/isolate/cohort inventories,
+explicit roster and unresolved-location semantics, deterministic receipts and
+editable synthetic SVG. Development version 0.1.0.dev1 is not a validated release.
+Fixed unknown PARTIAL-prefixed adapter methods being overclassified as partial;
+QC/reporting now share one input byte snapshot. See REPORTING.md.
+
+Issue #5: review outputs/visuals and hosted matrix results. Issue #6: proposed
+independent protocol written; exact empirical accessions, per-file rights and
+independent oracle approval are pending before execution. Issues #2–#4 retain
+unresolved provenance/empirical validation gates. No historical rerun or transfer.
+CI is maintainer-activated; see CI_MAINTAINER.md rather than older blocked receipts.
+
+Next: review Phase 3; freeze rights-cleared empirical manifest/oracle; approve a
+small execution plan. No broader detection/phenotype work before these gates.

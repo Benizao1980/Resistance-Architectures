@@ -1,0 +1,4 @@
+sample_id	inventory_state	records	observed	partial	ambiguous	not_assessed	unresolved_location_records
+SYN_A	records_supplied	3	1	1	1	0	1
+SYN_B	records_supplied	2	1	0	0	1	1
+SYN_C	no_records_supplied	0	0	0	0	0	0

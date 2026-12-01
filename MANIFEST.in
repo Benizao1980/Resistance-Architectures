@@ -4,3 +4,4 @@ recursive-include examples *.json
 recursive-include tests *.py
 recursive-include docs/ci *.example
 recursive-include examples *.tsv
+recursive-include examples *.svg

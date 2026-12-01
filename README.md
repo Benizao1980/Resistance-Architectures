@@ -75,3 +75,16 @@ Phase 2 adds a strictly scoped AMRFinderPlus 4.2.7 saved-table adapter, source
 artifact hashes, exact-ID/contig-bound validation and retained source rows. See
 [the synthetic walkthrough and limitations](docs/AMRFINDER_IMPORT.md). No caller
 is executed; no biological performance or resistance phenotype is validated.
+
+## Descriptive evidence reports (0.1.0.dev1)
+
+`resistarch report --input examples/reporting/evidence.json --samples
+examples/reporting/samples.tsv --output-dir synthetic-report --figure` produces
+record/isolate/cohort TSV inventories, a deterministic receipt and an editable
+SVG. Run the command on one line. Missing rows are not negative screens; unresolved
+locations overlap evidence-status counts. See [reporting](docs/REPORTING.md),
+[the independent evaluation protocol](docs/INDEPENDENT_EVALUATION_PROTOCOL.md)
+and [current maintainer CI instructions](docs/CI_MAINTAINER.md).
+
+The CI credential blocker described above is historical: a maintainer activated
+CI before Phase 3, and merged-main checks passed. New PR checks must still pass.

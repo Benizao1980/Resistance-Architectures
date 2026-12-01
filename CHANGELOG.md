@@ -14,3 +14,11 @@
 Phase 2 (unreleased): offline 4.2.7 AMRFinderPlus table import, artifact hashes,
 exact identifiers and supplied contig-bound checks, preserved source rows/HOLD,
 and additional synthetic regressions. No caller execution or biological validation.
+
+## 0.1.0.dev1 — unreleased Phase 3
+
+Descriptive reporting CLI and module, source/roster hashes, TSV inventories,
+editable synthetic SVG and explicit missing/unresolved semantics. Shared QC byte
+snapshot avoids reopening inputs. Unknown PARTIAL-prefixed methods now remain
+ambiguous. Adds independent evaluation protocol and current CI maintainer guide.
+No biological detection validation, scientific HOLD change or validated release.

@@ -42,7 +42,7 @@ def test_bad_metadata(bundle,field,value):
 def test_invalid_rows(bundle,column,value):
     editrow(bundle,column,value);e,r=run(bundle);assert e is None and not r['valid']
 
-@pytest.mark.parametrize('method,status',[('PARTIALP','partial'),('PARTIAL_CONTIG_ENDX','partial'),('HMM','ambiguous'),('FUTURE_METHOD','ambiguous'),('INTERNAL_STOP','ambiguous')])
+@pytest.mark.parametrize('method,status',[('PARTIALP','partial'),('PARTIAL_CONTIG_ENDX','partial'),('HMM','ambiguous'),('FUTURE_METHOD','ambiguous'),('PARTIAL_FUTURE','ambiguous'),('INTERNAL_STOP','ambiguous')])
 def test_unresolved_not_absence(bundle,method,status):
     editrow(bundle,'Method',method);e,r=run(bundle);assert r['valid'];assert e['observations'][0]['evidence_status']==status
 
