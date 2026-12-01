@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "SyntheticIndependentMGE",
+    "source_version": "1",
+    "database_version": "synthetic-no-reference-database",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {
+      "evidence_id": "SYN_MGE",
+      "sample_id": "SYN_SAMPLE",
+      "contig_id": "SYN_C1",
+      "start": 211,
+      "end": 250,
+      "strand": "+",
+      "feature_kind": "IS",
+      "label": "SYN_MOBILE",
+      "evidence_status": "partial"
+    }
+  ]
+}

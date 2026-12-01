@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-01",
+  "scope": "Reviewable integration; not merged to main",
+  "base_main": "7fe9e710f0767f7821a17e9871b428c8b209b093",
+  "pr10": "merged into main",
+  "pr11": "merged to reporting branch, included here",
+  "spatial_prs": [
+    12,
+    13
+  ],
+  "controlled_protocol_pr": 14,
+  "readme_original_illustrations_preserved": {
+    "docs/images/genomic-context.svg": "62f1eabf56f0937dec7cec6a0d024bb6249150185673fabb09147fc438ce59dc",
+    "docs/images/synthetic-inventory.svg": "42628042a3c9c961871bdd07bfde89a383c91284c0e5a3bc358d656877ca1a23"
+  },
+  "actual_spatial_svg": "examples/spatial/output/context.svg",
+  "local_synthetic_tests": 117,
+  "python": "3.14.0",
+  "wheel_sdist_build": true,
+  "empirical_results": "NOT_ASSESSED",
+  "maintainer_merge_approval": "pending",
+  "scientific_hold_preserved": true
+}

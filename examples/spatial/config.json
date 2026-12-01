@@ -1,0 +1,4 @@
+{
+  "max_gap": 50,
+  "context_window": 100
+}

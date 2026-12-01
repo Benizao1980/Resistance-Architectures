@@ -8,7 +8,7 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 
 ![Conceptual diagrams of resistance genes and insertion sequences on the same contig, including a partially resolved contig boundary](docs/images/genomic-context.svg)
 
-*Illustrative genomic configurations. Spatial characterisation is in development; these are not observed biological results.*
+*Illustrative genomic configurations. Concept illustration only; these are not observed biological results.*
 
 ## What does it do?
 
@@ -17,11 +17,15 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 - Keeps partial, ambiguous and unresolved evidence visible rather than treating it as absence.
 - Produces reproducible QC reports and record-, isolate- and cohort-level inventories (TSV and editable SVG).
 
-The next goal is to describe the distance, orientation and overlap between resistance genes and mobile elements, while accounting for contig boundaries and incomplete assemblies.
+The implemented linear-contig workflow describes distance, orientation, adjacency and overlap between supplied resistance and mobile-element annotations, while retaining boundary uncertainty. It requires separate mobile-element evidence; AMRFinderPlus annotations alone are not mobile-element calls.
 
 ![Synthetic reporting example showing observed, partial, ambiguous and not-assessed annotation records](docs/images/synthetic-inventory.svg)
 
 *Synthetic reporting example, not real isolate data.*
+
+![Actual synthetic spatial output with exact annotation coordinates and boundary uncertainty](examples/spatial/output/context.svg)
+
+*Actual software output from invented annotations: a 10 bp separation, opposite strands and truncated requested context. This demonstrates geometry, not a resistance mechanism or a biological insertion event.*
 
 ## Getting started
 
@@ -57,11 +61,30 @@ resistarch report \
   --output-dir example-report --figure
 ```
 
+Try the spatial example (no external database needed):
+
+```bash
+resistarch relationships \
+  --evidence examples/spatial/resistance.json \
+  --evidence examples/spatial/mobile.json \
+  --roles examples/spatial/roles.json \
+  --assembly-context examples/spatial/context.json \
+  --assembly-fasta examples/spatial/assembly.fna \
+  --config examples/spatial/config.json \
+  --output-dir example-spatial --figure
+```
+
+Outputs include relationship/exclusion TSV, a hashed receipt and editable SVG.
+This increment handles one sample/assembly per invocation and linear contigs;
+circular and cross-contig distances remain undefined/unsupported.
+
 ## Documentation
 
 - [AMRFinderPlus import and example](docs/AMRFINDER_IMPORT.md)
 - [Evidence format](docs/EVIDENCE_SCHEMA.md)
 - [Annotation reports](docs/REPORTING.md)
+- [Spatial workflow and limitations](docs/LINEAR_RELATIONSHIPS.md)
+- [Cohort comparison plan](docs/COHORT_ARCHITECTURE_PLAN.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Tests and contributing](CONTRIBUTING.md)
 - [Licensing and provenance](docs/PROVENANCE_AND_LICENSING.md)

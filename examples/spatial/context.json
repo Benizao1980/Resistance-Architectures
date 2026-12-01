@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "sample_id": "SYN_SAMPLE",
+  "assembly_accession_version": "SYN_ASSEMBLY.1",
+  "assembly_sha256": "56c702b8b30127ff368e889785176f3c1832889eef154fe3498ac40d88e2eccc",
+  "coordinate_system": "1-based-inclusive",
+  "contigs": [
+    {
+      "contig_id": "SYN_C1",
+      "length": 300,
+      "sequence_sha256": "4daeb9ac8be203281aceb5f4511220333686abfde4d2ccd50a49cd156a2e8cf5",
+      "topology": "linear",
+      "boundary": "assembly_break",
+      "topology_evidence": "Synthetic linear fixture; no biological closure claim"
+    }
+  ]
+}

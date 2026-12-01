@@ -79,3 +79,27 @@ CI is maintainer-activated; see CI_MAINTAINER.md rather than older blocked recei
 
 Next: review Phase 3; freeze rights-cleared empirical manifest/oracle; approve a
 small execution plan. No broader detection/phenotype work before these gates.
+
+## Phase 4 intake checkpoint
+
+No eligible empirical collection yet admitted: see evaluation/README.md and
+candidate_register.json for bounded metadata review/exclusions. Version 3.12.8
+collections are not relabelled to 4.2.7; no empirical metric claimed. PR #10
+integration awaits maintainer approval review. Source/assembly/permissions/oracle
+manifest and second-review gate precede evaluation. Spatial relationship design
+is a separate documentation-only increment; no architecture caller implemented.
+## Phase 5 spatial increment
+
+Linear single-sample relationship CLI implemented for review, independently of
+empirical evaluation. Separate MGE evidence, explicit roles, assembly integrity,
+partial/unresolved exclusions, deterministic tables and exact-coordinate SVG.
+Circular geometry, cohort orchestration and independent empirical validation
+remain out of scope. Review this implementation after #12/#10 dependencies.
+
+## Phase 5 controlled evaluation
+
+Protocol v2 permits the explicitly authorised small new 4.2.7 caller run, starting
+with one metadata-verified current reference per species. Historical-table search
+is no longer the strategy. Exact caller asset/database release pinned; runtime,
+per-artifact permissions and independent expected-results reviews remain gates.
+Spatial implementation proceeds separately and does not depend on this run.
