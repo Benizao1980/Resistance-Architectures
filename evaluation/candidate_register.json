@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "scope": "bounded metadata-only feasibility review, not exhaustive search",
+  "candidates": [
+    {
+      "candidate_id": "ATB_AB",
+      "species": "Acinetobacter baumannii",
+      "repository": "interpretAMR/datacuration",
+      "commit": "bac5e224ea95187f81141920bb7f6f36798aa6d6",
+      "path": "AllTheBacteria/ATB_Acinetobacter baumannii_AFP.tsv.gz",
+      "git_blob": "ff2832d9e93b4140138e5de44c5fbb9d53758f06",
+      "compressed_bytes": 3734234,
+      "declared_tool": "AMRFinderPlus",
+      "declared_version": "3.12.8",
+      "declared_database": "2024-01-31.1",
+      "repository_license": "GPL-3.0",
+      "permission_status": "Per-artifact data/assembly redistribution clearance not established",
+      "decision": "excluded",
+      "reasons": [
+        "unsupported tool version, not 4.2.7",
+        "exact assembly-to-table/contig-length and independent oracle manifest absent"
+      ],
+      "artifact_downloaded": false
+    },
+    {
+      "candidate_id": "ATB_KP",
+      "species": "Klebsiella pneumoniae",
+      "repository": "interpretAMR/datacuration",
+      "commit": "bac5e224ea95187f81141920bb7f6f36798aa6d6",
+      "path": "AllTheBacteria/ATB_Klebsiella pneumoniae_AFP.tsv.gz",
+      "git_blob": "0ebec01a8e2179c4e24ee1a6b8a0fcd60621594f",
+      "compressed_bytes": 42204691,
+      "declared_tool": "AMRFinderPlus",
+      "declared_version": "3.12.8",
+      "declared_database": "2024-01-31.1",
+      "repository_license": "GPL-3.0",
+      "permission_status": "Per-artifact data/assembly redistribution clearance not established",
+      "decision": "excluded",
+      "reasons": [
+        "unsupported tool version, not 4.2.7",
+        "would require extracting small collection from bulk archive; not undertaken",
+        "exact assembly-to-table/contig-length and independent oracle manifest absent"
+      ],
+      "artifact_downloaded": false
+    },
+    {
+      "candidate_id": "ACINETOSCOPE",
+      "species": "Acinetobacter baumannii",
+      "repository": "bbeckley-hub/acinetoscope",
+      "commit": "571a97124f6041a3dda883797168769a4e4b954c",
+      "repository_license": "MIT",
+      "permission_status": "Software licence does not independently clear study inputs",
+      "decision": "not_eligible_as_located",
+      "reasons": [
+        "bounded repository tree inspection found bundled upstream software tests, not a verified per-assembly 4.2.7 A. baumannii output collection",
+        "upstream mixed/synthetic tests are not an independent two-species assembly collection"
+      ],
+      "artifact_downloaded": false
+    },
+    {
+      "candidate_id": "KP_PUBLISHED",
+      "species": "Klebsiella pneumoniae",
+      "doi": "10.3390/microorganisms14102402",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13707901/",
+      "bioproject": "PRJNA1538236",
+      "declared_version": "4.2.7",
+      "declared_database": "2026-03-24.1",
+      "permission_status": "Article access is not per-artifact assembly/table clearance",
+      "decision": "pending_not_selected",
+      "reasons": [
+        "paper describes supplementary Table S10, not yet verified as original supported TSV",
+        "article data statement says assembly accession numbers pending processing; exact assembly versions not established",
+        "supplement combines clinical/demographic tables; no archive downloaded or clinical records inspected",
+        "independent expected-result review not established"
+      ],
+      "artifact_downloaded": false
+    }
+  ],
+  "eligible_assemblies": 0,
+  "evaluated_assemblies": 0,
+  "empirical_metrics": null
+}
