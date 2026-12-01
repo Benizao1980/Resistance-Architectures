@@ -27,6 +27,15 @@ def _constant(value):
 
 def inspect_evidence(path):
     """Read one explicit local JSON file. No external paths/URIs are followed."""
+    try:
+        raw = Path(path).read_bytes()
+    except OSError:
+        raw = None
+    return inspect_bytes(raw)
+
+
+def inspect_bytes(raw):
+    """QC an immutable byte snapshot; shared by inspection and reporting."""
     report = dict(report_schema_version=1, software_version=__version__, valid=False,
                   scope='normalized_annotation_format_qc_only', errors=[], warnings=[],
                   input_sha256=None, scientific_hold='NOT_ASSESSED',
@@ -34,7 +43,8 @@ def inspect_evidence(path):
     def error(code, location, action):
         report['errors'].append(dict(code=code, location=location, action=action))
     try:
-        raw = Path(path).read_bytes()
+        if raw is None:
+            raise OSError('Unreadable input')
         report['input_sha256'] = hashlib.sha256(raw).hexdigest()
         data = json.loads(raw.decode('utf8'), object_pairs_hook=_object, parse_constant=_constant)
     except (OSError, ValueError, RecursionError) as exc:

@@ -70,7 +70,7 @@ def import_amrfinder(table, metadata, contigs):
             if r['Element symbol'] in ('NA','-') or r['Type'] not in ('AMR','STRESS','VIRULENCE'):
                 raise ValueError(f'row {number}: unresolved symbol or unsupported annotation category')
             method=r['Method']
-            status='partial' if method.startswith('PARTIAL') else ('observed' if method in METHODS and method not in ('HMM','INTERNAL_STOP','INTERNAL_STOPX','INTERNAL_STOPP') else 'ambiguous')
+            status='partial' if method in METHODS and method.startswith('PARTIAL') else ('observed' if method in METHODS and method not in ('HMM','INTERNAL_STOP','INTERNAL_STOPX','INTERNAL_STOPP') else 'ambiguous')
             eid=f'amrfinder:row:{number}'
             rows.append(dict(evidence_id=eid,sample_id=meta['sample_id'],contig_id=r['Contig id'],start=start,end=end,strand=r['Strand'],feature_kind='AMR' if r['Type']=='AMR' else 'other',label=r['Element symbol'],evidence_status=status))
             receipt['source_rows'].append(dict(evidence_id=eid,line=number,fields=r))

@@ -1,0 +1,6 @@
+feature_kind	label	evidence_status	records	isolates_with_records
+other	SYN_FEATURE_1	ambiguous	1	1
+other	SYN_FEATURE_1	not_assessed	1	1
+other	SYN_FEATURE_1	observed	1	1
+other	SYN_FEATURE_2	observed	1	1
+other	SYN_FEATURE_2	partial	1	1

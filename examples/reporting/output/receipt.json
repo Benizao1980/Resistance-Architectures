@@ -1,0 +1,58 @@
+{
+  "biological_validation": "NOT_ASSESSED",
+  "cohort_isolates": 3,
+  "count_semantics": "annotation records, not physical copies or prevalence",
+  "errors": [],
+  "isolates_without_supplied_records": 1,
+  "output_sha256": {
+    "cohort.tsv": "8614164b7d7cc33cdc4ed3a6c2aca14a9e37a4705c2ccb224ddaeea06220e5c5",
+    "inventory.svg": "42628042a3c9c961871bdd07bfde89a383c91284c0e5a3bc358d656877ca1a23",
+    "isolates.tsv": "7aa0710058de095fc9baed342f3b8223f026a3362f7e36eab048400a9dbef01b",
+    "records.tsv": "5cd9a75fa119df8f15a3a2215675603e8cbc8a53f14b2c3a7efdc170901cdc80"
+  },
+  "phenotype_prediction": "NOT_PERFORMED",
+  "records": 5,
+  "report_schema_version": 1,
+  "roster_sha256": "d3af4c2d2b7cd4e78b5c85b52286ca140c96c0df5d500b3b79f75adc59080566",
+  "scientific_hold": "HOLD",
+  "software_version": "0.1.0.dev1",
+  "sources": [
+    {
+      "qc": {
+        "biological_validation": "NOT_ASSESSED",
+        "declared_provenance": {
+          "coordinate_system": "1-based-inclusive",
+          "database_version": "synthetic-no-reference-database",
+          "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+          "source_tool": "synthetic_fixture_generator",
+          "source_version": "1"
+        },
+        "errors": [],
+        "input_sha256": "6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d",
+        "phenotype_prediction": "NOT_PERFORMED",
+        "report_schema_version": 1,
+        "scientific_hold": "HOLD",
+        "scope": "normalized_annotation_format_qc_only",
+        "software_version": "0.1.0.dev1",
+        "summary": {
+          "count_semantics": "annotation records, not physical or functional IS copies",
+          "records": 5,
+          "supplied_status_counts": {
+            "ambiguous": 1,
+            "not_assessed": 1,
+            "observed": 2,
+            "partial": 1
+          }
+        },
+        "valid": true,
+        "warnings": []
+      },
+      "sha256": "6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d"
+    }
+  ],
+  "unresolved_location_records": 2,
+  "valid": true,
+  "warnings": [
+    "No records supplied does not establish absence or a completed negative screen. Unresolved location counts overlap evidence-status counts."
+  ]
+}

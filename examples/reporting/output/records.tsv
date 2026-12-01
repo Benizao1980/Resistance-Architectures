@@ -1,0 +1,6 @@
+sample_id	evidence_id	source_sha256	contig_id	start	end	strand	feature_kind	label	evidence_status
+SYN_A	SYN_E1	6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d	SYN_CONTIG	1	90	+	other	SYN_FEATURE_1	observed
+SYN_A	SYN_E2	6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d	SYN_CONTIG	1	90	+	other	SYN_FEATURE_2	partial
+SYN_A	SYN_E3	6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d				+	other	SYN_FEATURE_1	ambiguous
+SYN_B	SYN_E4	6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d	SYN_CONTIG	1	90	+	other	SYN_FEATURE_2	observed
+SYN_B	SYN_E5	6a897ffd9dd047878c8739b3315cbbf5cd7b42c2db3a92ac31b312a684ba243d				+	other	SYN_FEATURE_1	not_assessed
