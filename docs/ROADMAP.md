@@ -79,3 +79,12 @@ CI is maintainer-activated; see CI_MAINTAINER.md rather than older blocked recei
 
 Next: review Phase 3; freeze rights-cleared empirical manifest/oracle; approve a
 small execution plan. No broader detection/phenotype work before these gates.
+
+## Phase 4 intake checkpoint
+
+No eligible empirical collection yet admitted: see evaluation/README.md and
+candidate_register.json for bounded metadata review/exclusions. Version 3.12.8
+collections are not relabelled to 4.2.7; no empirical metric claimed. PR #10
+integration awaits maintainer approval review. Source/assembly/permissions/oracle
+manifest and second-review gate precede evaluation. Spatial relationship design
+is a separate documentation-only increment; no architecture caller implemented.
