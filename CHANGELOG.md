@@ -10,3 +10,7 @@
 - Document historical software evidence, existing tools, architecture, licence gates
   and prioritised v0.1.0 development. No further historical implementation/resources
   transferred; existing study aggregation script and licence remain unchanged.
+
+Phase 2 (unreleased): offline 4.2.7 AMRFinderPlus table import, artifact hashes,
+exact identifiers and supplied contig-bound checks, preserved source rows/HOLD,
+and additional synthetic regressions. No caller execution or biological validation.

@@ -26,3 +26,22 @@ The full owner-facing software inventory and evidence excerpts remain private.
 The public [historical overview](HISTORICAL_SOFTWARE.md) describes method/version
 families without unpublished findings or sample metadata. This Phase 1 PR is not
 authorization to rerun or replace any Acinetobacter manuscript analysis.
+
+## Phase 2 review — 1 December 2026
+
+The existing private inventory was reviewed without repeating collection. No
+per-file author/rights grants were supplied that clear additional historical
+components for public transfer. **Issue #2 remains open**: private source,
+resources and version-to-output links retain their unresolved gates. Public
+archive and LICENSE remain byte-identical to PR #8; archive is still excluded
+from package imports/tests/wheel. Technical validation is not release permission.
+
+The new adapter is independently written against an upstream table interface.
+Only official 4.2.7 format documentation/header was consulted; no caller source,
+reference database, biological test records or historical study code was copied.
+No additional runtime dependency is introduced. The synthetic example contains
+invented identifiers and no sequences. Future use/redistribution of actual caller
+outputs must separately satisfy their data/database permissions and privacy
+requirements. Existing repository licence governs new code; no licence regrant
+or upstream resource redistribution is asserted. Maintainer review remains a
+release gate, not something an agent can certify on behalf of contributors.

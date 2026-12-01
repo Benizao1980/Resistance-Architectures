@@ -1,0 +1,2 @@
+Protein id	Contig id	Start	Stop	Strand	Element symbol	Element name	Scope	Type	Subtype	Class	Subclass	Method	Target length	Reference sequence length	% Coverage of reference	% Identity to reference	Alignment length	Closest reference accession	Closest reference name	HMM accession	HMM description
+SYN_P1	SYN_C1	1	90	-	SYN_SYMBOL	synthetic annotation	core	AMR	AMR	NA	NA	EXACTP	30	30	100	100	30	NA	NA	NA	NA

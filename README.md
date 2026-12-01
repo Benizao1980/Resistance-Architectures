@@ -68,3 +68,10 @@ relative to existing IS/AMR annotation software is claimed.
 
 Hosted CI activation is pending workflow-scoped credentials; see
 [CONTRIBUTING.md](CONTRIBUTING.md). The proposed workflow is a documented template.
+
+## Offline annotation import
+
+Phase 2 adds a strictly scoped AMRFinderPlus 4.2.7 saved-table adapter, source
+artifact hashes, exact-ID/contig-bound validation and retained source rows. See
+[the synthetic walkthrough and limitations](docs/AMRFINDER_IMPORT.md). No caller
+is executed; no biological performance or resistance phenotype is validated.

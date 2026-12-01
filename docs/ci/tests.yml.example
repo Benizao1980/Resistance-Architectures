@@ -25,3 +25,10 @@ jobs:
           resistarch --version
           resistarch inspect --input "$RESISTARCH_EXAMPLE" --out resistarch-smoke.json
           python -c "import json; r=json.load(open('resistarch-smoke.json')); assert r['valid'] and r['scientific_hold']=='HOLD' and r['biological_validation']=='NOT_ASSESSED'"
+      - name: Installed adapter synthetic end-to-end
+        shell: bash
+        run: |
+          cd "$RUNNER_TEMP"
+          resistarch import-amrfinder --input "$GITHUB_WORKSPACE/examples/amrfinder/annotations.tsv" --metadata "$GITHUB_WORKSPACE/examples/amrfinder/metadata.json" --contigs "$GITHUB_WORKSPACE/examples/amrfinder/contigs.tsv" --output-dir adapter-smoke
+          resistarch inspect --input adapter-smoke/evidence.json --out adapter-smoke-qc.json
+          python -c "import json; r=json.load(open('adapter-smoke/receipt.json')); assert r['valid'] and r['scientific_hold']=='HOLD' and r['records']==1"
