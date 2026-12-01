@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-01",
+  "references": [
+    {
+      "accession": "GCF_000069245.1",
+      "species": "Acinetobacter baumannii AYE",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000069245.1/download?include_annotation_type=GENOME_FASTA",
+      "zip_sha256": "2dd088bb0bfecaee026ab708341f1fc4d6cc2cbd121f62ad2775a336140590ea",
+      "fasta_sha256": "d01249bf63118e582c145265190987150eace07579712fa5231fe8e706d84acd",
+      "fasta_bytes": 4099711,
+      "permission_basis": "NCBI GenBank published data-usage policy: NCBI places no restrictions; submitter rights caveat retained; no redistribution of genome payloads to GitHub",
+      "permission_url": "https://www.ncbi.nlm.nih.gov/genbank/about/",
+      "status": "Exact public FASTA downloaded locally and sequence lengths checked against NCBI assembly report; caller/import/report not run",
+      "contigs": 5,
+      "assembly_bp": 4048735,
+      "contig_lengths_sha256": "32f53da8e77aedfecc15a9a685c766f21cc0d50ba4606e7c05a65d216882bbda",
+      "assembly_report_sha256": "5da967ab5b5294c27c55eacd3a2bb9a31919f1af90c6db0d28d0eee31bde1889"
+    },
+    {
+      "accession": "GCF_000240185.1",
+      "species": "Klebsiella pneumoniae HS11286",
+      "url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000240185.1/download?include_annotation_type=GENOME_FASTA",
+      "zip_sha256": "d73407ff2b797ea1b5f32efeef9a686bc2bbefdbf941e3d0d7866b756db2806a",
+      "fasta_sha256": "9528cd6940c58fae4b812a4af1a4c57f0db66f00b5ba3d60e0bb14609f423b8f",
+      "fasta_bytes": 5754012,
+      "permission_basis": "NCBI GenBank published data-usage policy: NCBI places no restrictions; submitter rights caveat retained; no redistribution of genome payloads to GitHub",
+      "permission_url": "https://www.ncbi.nlm.nih.gov/genbank/about/",
+      "status": "Exact public FASTA downloaded locally and sequence lengths checked against NCBI assembly report; caller/import/report not run",
+      "contigs": 7,
+      "assembly_bp": 5682322,
+      "contig_lengths_sha256": "bf1c5ad2077b9e94b530b8054abf362ccbdb8cce0282a2f6764772ce305b2455",
+      "assembly_report_sha256": "289e7033a4d7e7334e2e2c81ff93f0ce7680dd5e09ae81c50bb0e328a8fa144b"
+    }
+  ],
+  "data_files_committed": false,
+  "independent_oracle_review": "pending",
+  "empirical_concordance": "NOT_ASSESSED"
+}
