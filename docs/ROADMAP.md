@@ -95,3 +95,11 @@ empirical evaluation. Separate MGE evidence, explicit roles, assembly integrity,
 partial/unresolved exclusions, deterministic tables and exact-coordinate SVG.
 Circular geometry, cohort orchestration and independent empirical validation
 remain out of scope. Review this implementation after #12/#10 dependencies.
+
+## Phase 5 controlled evaluation
+
+Protocol v2 permits the explicitly authorised small new 4.2.7 caller run, starting
+with one metadata-verified current reference per species. Historical-table search
+is no longer the strategy. Exact caller asset/database release pinned; runtime,
+per-artifact permissions and independent expected-results reviews remain gates.
+Spatial implementation proceeds separately and does not depend on this run.

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "authorisation": "Phase 5: at most 3 A. baumannii and 3 K. pneumoniae; this plan starts with 1 each",
+  "scope": "annotation import/reporting concordance, not biological detection",
+  "caller": {
+    "version": "4.2.7",
+    "source_commit": "76bf8527b3cabc6a08fdc0e20783e594bba162e3",
+    "asset_url": "https://github.com/ncbi/amr/releases/download/amrfinder_v4.2.7/amrfinder_binaries_v4.2.7.tar.gz",
+    "asset_sha256": "68045a8bccdbe3c5dcdf941bebe2352ed419758a9914c41f48f0bbbd6fbade56",
+    "asset_bytes": 5737939,
+    "availability": "official metadata verified; not downloaded or executed"
+  },
+  "database": {
+    "version": "2026-03-24.1",
+    "format": "4.2",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pathogen/Antimicrobial_resistance/AMRFinderPlus/database/4.2/2026-03-24.1/",
+    "availability": "official directory verified; payload not downloaded; file hashes to freeze before use",
+    "notes": "AMR.LIB alone listed as 102M; database startup is separately budgeted, not charged as two-assembly input size"
+  },
+  "assemblies": [
+    {
+      "accession": "GCF_000069245.1",
+      "organism": "Acinetobacter baumannii AYE",
+      "assembly_status": "current",
+      "submitter": "Genoscope",
+      "assembly_level": "Complete Genome",
+      "total_bp": 4048735,
+      "organism_option": "Acinetobacter_baumannii",
+      "metadata_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000069245.1/dataset_report"
+    },
+    {
+      "accession": "GCF_000240185.1",
+      "paired_genbank_accession": "GCA_000240185.2",
+      "organism": "Klebsiella pneumoniae subsp. pneumoniae HS11286",
+      "assembly_status": "current",
+      "assembly_level": "Complete Genome",
+      "total_bp": 5682322,
+      "organism_option": "Klebsiella_pneumoniae",
+      "metadata_url": "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/GCF_000240185.1/dataset_report"
+    }
+  ],
+  "exclusions": [
+    {
+      "accession": "GCF_000015425.1",
+      "reason": "RefSeq suppressed; metadata notes annotation completeness/frameshift concerns; not selected"
+    },
+    {
+      "accession": "GCF_000014625.1",
+      "reason": "metadata identifies Pseudomonas aeruginosa, not target species; rejected before selection"
+    },
+    {
+      "accession": "GCF_000014425.1",
+      "reason": "metadata identifies Lactobacillus gasseri, not target species; rejected before selection"
+    }
+  ],
+  "permissions": {
+    "source_policy": "https://www.ncbi.nlm.nih.gov/genbank/about/",
+    "policy_scope": "NCBI places no restrictions but submitter rights can apply",
+    "per_artifact_review": "pending; no explicit additional permission grant established",
+    "redistribution": "no assemblies/database payload in repository"
+  },
+  "runtime": {
+    "host": "macOS arm64",
+    "available_caller": false,
+    "available_container_runtime": false,
+    "status": "compatible isolated execution environment not provisioned"
+  },
+  "expected_results": {
+    "field_mapping_review": "pending independent reviewer",
+    "coordinate_count_oracle": "freeze after caller output and before ResistArch execution",
+    "second_reviewer": "pending"
+  },
+  "execution_status": "NOT_RUN",
+  "empirical_concordance": null
+}

@@ -1,3 +1,8 @@
+> Phase 5 update: controlled new caller runs are now conditionally authorised.
+> See [protocol v2](../evaluation/CONTROLLED_RUN_PROTOCOL_V2.md) and pinned plan.
+> The v1 historical-table-only restriction below is superseded; retain v1 as the
+> original protocol record. No empirical execution/results are claimed yet.
+
 # Independent evaluation protocol — draft v1, 1 December 2026
 
 **Status: proposed, not externally preregistered; no empirical execution approved
