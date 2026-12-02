@@ -1,5 +1,9 @@
 # Cohort comparison of supplied genomic annotation architectures
 
+Implementation checkpoint: the focused synthetic workflow is documented in
+[COMPARATIVE.md](COMPARATIVE.md). The original design below remains context;
+empirical spatial validation is not completed.
+
 Proposed next increment, not implemented or a biological inference workflow.
 Build on per-assembly relationships; do not concatenate contigs or reanalyse
 frozen manuscript data. Synthetic validation first; empirical protocol separate.

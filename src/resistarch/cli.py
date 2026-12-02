@@ -26,7 +26,21 @@ def main(argv=None):
     for field in ('roles','assembly-context','assembly-fasta','config','output-dir'):
         spatial.add_argument('--'+field,required=True)
     spatial.add_argument('--figure',action='store_true')
+    comparison = commands.add_parser('compare', help='Explicit-anchor comparative linear neighbourhoods, tables and editable SVG')
+    comparison.add_argument('--manifest',required=True)
+    comparison.add_argument('--output-dir',required=True)
+    comparison.add_argument('--flank',type=int,default=750,help='Shared display flank in bp (default750); not a biological proximity threshold')
     args = parser.parse_args(argv)
+    if args.command == 'compare':
+        from .comparative import write_comparison
+        try:
+            receipt=write_comparison(args.manifest,args.output_dir,args.flank)
+        except OSError as exc:
+            parser.exit(2,f'Cannot create complete new comparison outputs ({type(exc).__name__}).\n')
+        print(('PASS' if receipt['valid'] else 'FAIL')+' — supplied annotation neighbourhoods; no homology/function inferred.')
+        print('Scientific HOLD: '+receipt['scientific_hold'])
+        for error in receipt['errors']:print(error)
+        return 0 if receipt['valid'] else 1
     if args.command == 'relationships':
         from .spatial import write_relationships
         try:

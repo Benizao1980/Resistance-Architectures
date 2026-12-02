@@ -44,12 +44,14 @@ def _fasta(raw):
     return sequences
 
 
-def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
+def load_bundle(evidence_paths,roles_path,context_path,fasta_path,config_path=None,*,config=None):
     receipt=dict(valid=False,software_version=__version__,schema_version=1,scientific_hold='NOT_ASSESSED',errors=[],warnings=[],input_hashes={},biological_validation='NOT_ASSESSED',phenotype_prediction='NOT_PERFORMED')
     try:
-        paths=[roles_path,context_path,fasta_path,config_path,*evidence_paths]
+        if (config_path is None)==(config is None):raise ValueError('supply a config path or an explicit config object')
+        paths=[roles_path,context_path,fasta_path,*evidence_paths]+([config_path] if config_path is not None else [])
         if any(Path(v).stat().st_size>20000000 for v in paths) or sum(Path(v).stat().st_size for v in paths)>100000000:raise ValueError('input budget exceeded: max 20 MB/file, 100 MB total')
-        raw={k:Path(v).read_bytes() for k,v in [('roles',roles_path),('assembly_context',context_path),('assembly_fasta',fasta_path),('config',config_path)]}
+        raw={k:Path(v).read_bytes() for k,v in [('roles',roles_path),('assembly_context',context_path),('assembly_fasta',fasta_path)]}
+        raw['config']=Path(config_path).read_bytes() if config_path is not None else json.dumps(config,sort_keys=True).encode('utf8')
         receipt['input_hashes']={k:hashlib.sha256(v).hexdigest() for k,v in raw.items()}
         roles=_json(raw['roles']);context=_json(raw['assembly_context']);config=_json(raw['config'])
         if not isinstance(config,dict) or set(config)!={'max_gap','context_window'}:raise ValueError('config requires max_gap (null or nonnegative integer), context_window (nonnegative integer)')
@@ -69,7 +71,7 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
             if row['topology'] not in ('linear','circular','unknown') or row['boundary'] not in ('known_closed','assembly_break','unknown') or not isinstance(row['topology_evidence'],str) or not row['topology_evidence'].strip():raise ValueError('invalid/undeclared topology or boundary')
             contigs[cid]=row
         if set(contigs)!=set(sequences):raise ValueError('exact FASTA/context contig match required')
-        records={};tools={};qcs=[]
+        records={};tools={};qcs=[];file_hashes={}
         if not evidence_paths:raise ValueError('supply evidence')
         for path in evidence_paths:
             snapshot=Path(path).read_bytes();qc=inspect_bytes(snapshot);qcs.append(qc)
@@ -77,7 +79,7 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
             if not qc['valid']:raise ValueError('invalid evidence schema')
             digest=qc['input_sha256']
             if digest in tools:raise ValueError('duplicate evidence file')
-            data=_json(snapshot);tools[digest]=data['provenance']['source_tool']
+            data=_json(snapshot);tools[digest]=data['provenance']['source_tool'];file_hashes[str(Path(path).resolve())]=digest
             for row in data['observations']:
                 if row['sample_id']!=context['sample_id']:raise ValueError('single-sample context does not match evidence')
                 key=(digest,row['sample_id'],row['evidence_id']);records[key]=row
@@ -92,6 +94,18 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
             if row['role'] not in ('resistance_determinant','mobile_element','other','unresolved'):raise ValueError('unsupported role')
             if row['role']=='mobile_element' and tools[key[0]]=='AMRFinderPlus':raise ValueError('AMRFinderPlus annotations alone cannot establish mobile-element evidence')
             mapping[key]=row
+        receipt['valid']=True
+        return dict(records=records,mapping=mapping,context=context,contigs=contigs,tools=tools,evidence_file_hashes=file_hashes),receipt
+    except (OSError,ValueError,TypeError,KeyError,RecursionError) as exc:
+        receipt['errors'].append(str(exc));return None,receipt
+
+
+def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
+    bundle,receipt=load_bundle(evidence_paths,roles_path,context_path,fasta_path,config_path)
+    if bundle is None:return [],[],receipt
+    records,mapping,context,contigs=(bundle[k] for k in ('records','mapping','context','contigs'))
+    config=receipt['configuration']
+    try:
         exclusions=[];usable={}
         def exclude(key,reason):exclusions.append(dict(source_sha256=key[0],sample_id=key[1],evidence_id=key[2],partner_id='',reason=reason))
         for key,row in sorted(records.items()):
@@ -130,7 +144,7 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
         receipt['warnings'].append('Proximity/orientation is not insertion, regulatory action or phenotype. No cross-contig distance or circular geometry.')
         return pairs,exclusions,receipt
     except (OSError,ValueError,TypeError,KeyError,RecursionError) as exc:
-        receipt['errors'].append(str(exc));return [],[],receipt
+        receipt['valid']=False;receipt['errors'].append(str(exc));return [],[],receipt
 
 
 def context_svg(pairs):

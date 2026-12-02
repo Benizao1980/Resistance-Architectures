@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "SyntheticResistance",
+    "source_version": "1",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "cd9fed63e520fbeadb5f5108ba065067ceb17b4a4444928705f9335377493d5c",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {
+      "evidence_id": "anchor",
+      "sample_id": "SYN_E",
+      "contig_id": "ctg1",
+      "start": 1501,
+      "end": 1700,
+      "strand": "+",
+      "feature_kind": "AMR",
+      "label": "anchor_R",
+      "evidence_status": "observed"
+    }
+  ]
+}

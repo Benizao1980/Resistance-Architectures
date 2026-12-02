@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "SyntheticMGE",
+    "source_version": "1",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "4a9b0b73300034804c0f31a18a1e88a6e4e377ce8b8cf2f30c81d7f8c5b638b5",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {
+      "evidence_id": "mobile_unknown",
+      "sample_id": "SYN_D",
+      "contig_id": "ctg1",
+      "start": 550,
+      "end": 700,
+      "strand": "unknown",
+      "feature_kind": "IS",
+      "label": "IS_uncertain",
+      "evidence_status": "ambiguous"
+    },
+    {
+      "evidence_id": "mobile_unplaced",
+      "sample_id": "SYN_D",
+      "contig_id": null,
+      "start": null,
+      "end": null,
+      "strand": "unknown",
+      "feature_kind": "IS",
+      "label": "IS_fragment",
+      "evidence_status": "not_assessed"
+    },
+    {
+      "evidence_id": "mobile_other_contig",
+      "sample_id": "SYN_D",
+      "contig_id": "ctg2",
+      "start": 100,
+      "end": 250,
+      "strand": "+",
+      "feature_kind": "IS",
+      "label": "IS_separate",
+      "evidence_status": "partial"
+    }
+  ]
+}

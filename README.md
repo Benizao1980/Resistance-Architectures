@@ -14,6 +14,7 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 
 - Imports existing coordinate-bearing AMRFinderPlus 4.2.7 annotation tables.
 - Checks input hashes, contig identifiers and coordinate bounds.
+- Aligns neighbourhoods across isolates at explicitly selected anchors, with one genomic scale.
 - Keeps partial, ambiguous and unresolved evidence visible rather than treating it as absence.
 - Produces reproducible QC reports and record-, isolate- and cohort-level inventories (TSV and editable SVG).
 
@@ -26,6 +27,12 @@ The implemented linear-contig workflow describes distance, orientation, adjacenc
 ![Actual synthetic spatial output with exact annotation coordinates and boundary uncertainty](examples/spatial/output/context.svg)
 
 *Actual software output from invented annotations: a 10 bp separation, opposite strands and truncated requested context. This demonstrates geometry, not a resistance mechanism or a biological insertion event.*
+
+![Software-generated comparative neighbourhoods for five synthetic isolates](examples/comparative/output/neighbourhoods.svg)
+
+*Five invented isolates aligned at selected anchor starts. Native strands are retained;
+hatching marks unavailable assembly context, dashed features uncertain evidence and
+slashes display clipping. These are annotation comparisons, not inferred homology or mechanisms.*
 
 ## What has been checked?
 
@@ -90,13 +97,23 @@ Outputs include relationship/exclusion TSV, a hashed receipt and editable SVG.
 This increment handles one sample/assembly per invocation and linear contigs;
 circular and cross-contig distances remain undefined/unsupported.
 
+Try comparing five synthetic neighbourhoods:
+
+```bash
+resistarch compare --manifest examples/comparative/cohort.json --output-dir example-comparison
+```
+
+This produces comparative and panel tables, explicit exclusions, a hashed receipt
+and an editable SVG. Each isolate has an explicit anchor; the default view is
+750 bp either side of its native start. [Input format and output interpretation](docs/COMPARATIVE.md).
+
 ## Documentation
 
 - [AMRFinderPlus import and example](docs/AMRFINDER_IMPORT.md)
 - [Evidence format](docs/EVIDENCE_SCHEMA.md)
 - [Annotation reports](docs/REPORTING.md)
 - [Spatial workflow and limitations](docs/LINEAR_RELATIONSHIPS.md)
-- [Cohort comparison plan](docs/COHORT_ARCHITECTURE_PLAN.md)
+- [Comparative neighbourhoods and working example](docs/COMPARATIVE.md)
 - [Independent spatial evaluation plan](docs/SPATIAL_EMPIRICAL_EVALUATION_PLAN.md)
 - [Research-preview requirements](docs/V010_RESEARCH_PREVIEW.md)
 - [Development roadmap](docs/ROADMAP.md)

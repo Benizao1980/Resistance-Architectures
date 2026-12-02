@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "SyntheticOther",
+    "source_version": "1",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "5b2f50ea7d519ae5fa8b23b2fde4c7a41d63c624c444ff519612b7bf04aa8677",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {
+      "evidence_id": "other",
+      "sample_id": "SYN_E",
+      "contig_id": "ctg1",
+      "start": 1101,
+      "end": 1350,
+      "strand": "+",
+      "feature_kind": "other",
+      "label": "gene_Z",
+      "evidence_status": "observed"
+    }
+  ]
+}

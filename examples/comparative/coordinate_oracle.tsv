@@ -1,0 +1,10 @@
+sample_id	evidence_id	native_start	native_end	offset_start	offset_end	gap_bp	overlap_bp	relative_position
+SYN_A	anchor	1501	1700	0	199			
+SYN_A	mobile_left	1001	1200	-500	-301	300	0	upstream_by_coordinates
+SYN_A	mobile_right	2101	2300	600	799	400	0	downstream_by_coordinates
+SYN_B	anchor	3501	3700	0	199			
+SYN_B	mobile_left	3001	3200	-500	-301	300	0	downstream_by_coordinates
+SYN_B	mobile_right	4101	4300	600	799	400	0	upstream_by_coordinates
+SYN_C	mobile_adjacent	1701	1900	200	399	0	0	downstream_by_coordinates
+SYN_C	mobile_overlap	1601	1650	100	149	0	50	unresolved
+SYN_D	mobile_unknown	550	700	449	599	249	0	upstream_by_coordinates

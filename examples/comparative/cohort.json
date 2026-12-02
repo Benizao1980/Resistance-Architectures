@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "title": "Synthetic comparative neighbourhoods",
+  "panels": [
+    {
+      "sample_id": "SYN_A",
+      "evidence": [
+        "SYN_A/resistance.json",
+        "SYN_A/mobile.json",
+        "SYN_A/other.json"
+      ],
+      "roles": "SYN_A/roles.json",
+      "assembly_context": "SYN_A/context.json",
+      "assembly_fasta": "SYN_A/assembly.fna",
+      "anchor": {
+        "evidence": "SYN_A/resistance.json",
+        "evidence_id": "anchor"
+      }
+    },
+    {
+      "sample_id": "SYN_B",
+      "evidence": [
+        "SYN_B/resistance.json",
+        "SYN_B/mobile.json",
+        "SYN_B/other.json"
+      ],
+      "roles": "SYN_B/roles.json",
+      "assembly_context": "SYN_B/context.json",
+      "assembly_fasta": "SYN_B/assembly.fna",
+      "anchor": {
+        "evidence": "SYN_B/resistance.json",
+        "evidence_id": "anchor"
+      }
+    },
+    {
+      "sample_id": "SYN_C",
+      "evidence": [
+        "SYN_C/resistance.json",
+        "SYN_C/mobile.json",
+        "SYN_C/other.json"
+      ],
+      "roles": "SYN_C/roles.json",
+      "assembly_context": "SYN_C/context.json",
+      "assembly_fasta": "SYN_C/assembly.fna",
+      "anchor": {
+        "evidence": "SYN_C/resistance.json",
+        "evidence_id": "anchor"
+      }
+    },
+    {
+      "sample_id": "SYN_D",
+      "evidence": [
+        "SYN_D/resistance.json",
+        "SYN_D/mobile.json",
+        "SYN_D/other.json"
+      ],
+      "roles": "SYN_D/roles.json",
+      "assembly_context": "SYN_D/context.json",
+      "assembly_fasta": "SYN_D/assembly.fna",
+      "anchor": {
+        "evidence": "SYN_D/resistance.json",
+        "evidence_id": "anchor"
+      }
+    },
+    {
+      "sample_id": "SYN_E",
+      "evidence": [
+        "SYN_E/resistance.json",
+        "SYN_E/mobile.json",
+        "SYN_E/other.json"
+      ],
+      "roles": "SYN_E/roles.json",
+      "assembly_context": "SYN_E/context.json",
+      "assembly_fasta": "SYN_E/assembly.fna",
+      "anchor": {
+        "evidence": "SYN_E/resistance.json",
+        "evidence_id": "anchor"
+      }
+    }
+  ]
+}

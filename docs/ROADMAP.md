@@ -13,10 +13,10 @@ retained in [DEVELOPMENT_HISTORY.md](DEVELOPMENT_HISTORY.md).
 | P2 | Independent empirical spatial evaluation | Separate resistance and MGE annotation evidence, exact assembly/role provenance, frozen reviewer-approved pair oracle, permissions and bounded execution plan |
 | P3 | v0.1.0 research preview candidate | Installation/distribution/citation/documentation checks, declared scope and limits, maintainer review; no automatic tag/release |
 
-The first P1 PR should implement cohort validation and comparative TSV from
-already supplied per-assembly evidence; the next should add editable small-multiple
-SVG using the same contract. See [COHORT_ARCHITECTURE_PLAN.md](COHORT_ARCHITECTURE_PLAN.md).
-Start with the proposed synthetic acceptance cases, not new genomic screening.
+The P1 implementation now supplies comparative TSV and editable SVG together,
+with five synthetic isolates, literal coordinate oracles and deterministic output
+checks. See [COMPARATIVE.md](COMPARATIVE.md). Review the generated figure and
+independent spatial-evaluation gates before extending the supported scope.
 
 Import/reporting concordance, spatial-coordinate accuracy and biological detection
 performance are separate evidence claims. Only the first has the accepted limited
