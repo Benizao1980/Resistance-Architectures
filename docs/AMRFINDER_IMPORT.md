@@ -79,7 +79,9 @@ assembly identity, authorship, database authenticity or release permission.
 
 ## Remaining gates
 
-Real caller output and independent biological validation are not established.
+Import/reporting preservation has an accepted two-reference real-output
+assessment: [scope and denominators](evaluation/TWO_REFERENCE_MILESTONE.md).
+Biological detection accuracy and spatial accuracy are not established.
 Other versions, name-prefixed/reordered tables, protein-only/unlocated reports,
 and other adapters require separate reviewed profiles/fixtures. No functional,
 resistance, copy-number, prevalence or novelty claims. Historical HOLDs remain.

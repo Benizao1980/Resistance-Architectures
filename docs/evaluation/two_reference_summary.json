@@ -1,0 +1,135 @@
+{
+  "milestone": "accepted two-reference import/report software concordance",
+  "accepted_date": "2026-12-02",
+  "software_version": "0.1.0.dev1",
+  "software_commit": "a91c29a4e8357ee5ee67f97f6e5f25adb62c3a71",
+  "wheel_sha256": "43cc824b17d6ee033a8990fbca375541c04369a5f07f585939d85e05811f02a0",
+  "references": [
+    {
+      "accession": "GCF_000069245.1",
+      "organism": "Acinetobacter baumannii AYE",
+      "source_records": 41
+    },
+    {
+      "accession": "GCF_000240185.1",
+      "organism": "Klebsiella pneumoniae HS11286",
+      "source_records": 32
+    }
+  ],
+  "caller_version": "4.2.7",
+  "database_version": "2026-03-24.1",
+  "runs": 2,
+  "per_run_metrics": {
+    "mapped_source_rows": {
+      "numerator": 73,
+      "denominator": 73
+    },
+    "mapped_field_values": {
+      "numerator": 657,
+      "denominator": 657
+    },
+    "coordinates_and_identifiers": {
+      "numerator": 73,
+      "denominator": 73
+    },
+    "preserved_original_source_rows": {
+      "numerator": 73,
+      "denominator": 73
+    },
+    "reported_records": {
+      "numerator": 73,
+      "denominator": 73
+    },
+    "cohort_count_entries": {
+      "numerator": 56,
+      "denominator": 56
+    },
+    "cohort_numeric_count_values": {
+      "numerator": 112,
+      "denominator": 112
+    },
+    "isolate_inventories": {
+      "numerator": 2,
+      "denominator": 2
+    }
+  },
+  "discrepancies": 0,
+  "reproducibility": {
+    "identical_files": 9,
+    "total_files": 9,
+    "files": [
+      {
+        "path": "GCF_000069245.1/evidence.json",
+        "run1_sha256": "497b13a30cf04ae7e82538dbafb42090dd23d9e8807ab31a069fe724e3775975",
+        "run2_sha256": "497b13a30cf04ae7e82538dbafb42090dd23d9e8807ab31a069fe724e3775975",
+        "identical": true
+      },
+      {
+        "path": "GCF_000069245.1/receipt.json",
+        "run1_sha256": "55505941d31e3d7bec0a89de39eaf84478986f1bd7efdc6a12806b9832cdd35d",
+        "run2_sha256": "55505941d31e3d7bec0a89de39eaf84478986f1bd7efdc6a12806b9832cdd35d",
+        "identical": true
+      },
+      {
+        "path": "GCF_000240185.1/evidence.json",
+        "run1_sha256": "2f15043927dd457abd84afdcc341742a3654014bfba9a5583aaebf5cea8d0912",
+        "run2_sha256": "2f15043927dd457abd84afdcc341742a3654014bfba9a5583aaebf5cea8d0912",
+        "identical": true
+      },
+      {
+        "path": "GCF_000240185.1/receipt.json",
+        "run1_sha256": "d74a7eafad7c2cf3d7672565e59bdc43b2eb79d687fdf0aabfc72ebf38336577",
+        "run2_sha256": "d74a7eafad7c2cf3d7672565e59bdc43b2eb79d687fdf0aabfc72ebf38336577",
+        "identical": true
+      },
+      {
+        "path": "report/cohort.tsv",
+        "run1_sha256": "d4a3c85c357b3c466121ee965c861f7f7cb93fd26a2e1aacaea870f8b2ed763e",
+        "run2_sha256": "d4a3c85c357b3c466121ee965c861f7f7cb93fd26a2e1aacaea870f8b2ed763e",
+        "identical": true
+      },
+      {
+        "path": "report/inventory.svg",
+        "run1_sha256": "c13d3e16273dac8ded9495fd47ab11336ec464f8534d91f19efcf8ae36cba908",
+        "run2_sha256": "c13d3e16273dac8ded9495fd47ab11336ec464f8534d91f19efcf8ae36cba908",
+        "identical": true
+      },
+      {
+        "path": "report/isolates.tsv",
+        "run1_sha256": "c43e5ac6a943cab23403883db32a5970bfccdce6d84cb94f382196942cf3aaff",
+        "run2_sha256": "c43e5ac6a943cab23403883db32a5970bfccdce6d84cb94f382196942cf3aaff",
+        "identical": true
+      },
+      {
+        "path": "report/receipt.json",
+        "run1_sha256": "10c5748a9d352b8268827e5649136a69278f2437d198787ee11933be0672c044",
+        "run2_sha256": "10c5748a9d352b8268827e5649136a69278f2437d198787ee11933be0672c044",
+        "identical": true
+      },
+      {
+        "path": "report/records.tsv",
+        "run1_sha256": "2a19510689a4eb26130829fd3ad0be99260358722529077a41afe917589050ac",
+        "run2_sha256": "2a19510689a4eb26130829fd3ad0be99260358722529077a41afe917589050ac",
+        "identical": true
+      }
+    ]
+  },
+  "reviewed_cohort_tsv_byte_identical": true,
+  "reviewed_manifest_sha256": "0d5b1b31c5a29a3f2c3986b21c7e51156cbb3ea1947969e39fae528cc17ec268",
+  "scope": "Software preservation of supplied annotation records, coordinates, provenance and descriptive counts",
+  "not_evaluated": [
+    "biological detection accuracy",
+    "spatial relationship accuracy",
+    "functional interpretation",
+    "phenotype",
+    "generalisable organism-wide performance",
+    "cross-platform repeatability"
+  ],
+  "limitations": [
+    "two reference examples only",
+    "ambiguous, empty and malformed cases not empirically represented",
+    "same environment, same inputs repeated",
+    "no additional caller run or HPC job in this software assessment"
+  ],
+  "archive_policy": "Original inputs, full report, commands, resources and approval records retained in the controlled review archive; no genome payloads or private metadata copied here"
+}

@@ -75,3 +75,10 @@ Reports may contain private IDs and annotations. Keep real outputs local and
 outside GitHub. TSV preserves strings with standard quoting; it is a data file,
 not a trusted spreadsheet. Disable formula evaluation when opening untrusted
 strings in spreadsheet applications. Do not treat user-supplied labels as code.
+
+## Accepted limited empirical check
+
+The [two-reference milestone](evaluation/TWO_REFERENCE_MILESTONE.md) established
+73/73 reported records,56/56 cohort entries and2/2 inventories in each run, with
+9/9 byte-identical product outputs between runs. These are software-preservation
+results for two inputs, not biological or spatial validation.
