@@ -1,0 +1,22 @@
+{
+  "scope": "synthetic comparative neighbourhoods only",
+  "parent_pr": 19,
+  "parent_commit": "7501859d9beb38c837555ceaf3ff9329b4751b18",
+  "tests_passed": 145,
+  "synthetic_isolates": 5,
+  "oracles": "examples/comparative/coordinate_oracle.tsv",
+  "checks": [
+    "literal coordinate expectations",
+    "native strand preservation",
+    "shared SVG bp scale",
+    "determinism",
+    "input bytes unchanged",
+    "single-sample spatial snapshots unchanged",
+    "invalid bundles",
+    "installed CLI regression"
+  ],
+  "empirical_spatial_validation": "NOT_PERFORMED",
+  "biological_detection_validation": "NOT_PERFORMED",
+  "accepted_import_reporting_evaluation": "unchanged; not repeated",
+  "human_visual_acceptance": "PENDING"
+}

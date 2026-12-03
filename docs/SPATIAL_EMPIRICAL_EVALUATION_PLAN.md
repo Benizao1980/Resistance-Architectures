@@ -76,3 +76,14 @@ Small purposive examples cannot establish population prevalence, organism-wide
 performance, functional cassette equivalence or genotype-to-phenotype causality.
 Synthetic cohort visualisation can proceed independently while intake/review is
 pending. Do not wait for or expand the accepted annotation evaluation.
+
+## Pair-oracle intake template
+
+`evaluation/spatial_pair_oracle_template.tsv` is an empty intake template, not
+evaluation results. Record literal native coordinates, exact artifact hashes,
+separate resistance/mobile source records, topology/boundary status and expected
+geometry or exclusion for each pair. Freeze the completed table with independent
+reviewer/date and documented dataset permissions before running the spatial
+evaluation. Derive expectations by independent coordinate inspection, not by
+copying ResistArch outputs. This planning increment authorises no screening,
+caller execution or new empirical import/reporting evaluation.

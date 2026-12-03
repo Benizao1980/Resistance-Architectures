@@ -1,0 +1,6 @@
+sample_id	anchor_evidence_id	anchor_source_sha256	anchor_label	anchor_native_start	anchor_native_end	anchor_native_strand	contig_id	contig_length	boundary	available_start	available_end	context_limited_left	context_limited_right	uncertain_boundary_left	uncertain_boundary_right	panel_state	supplied_records	visible_records	omitted_records	unresolved_role_records	located_mobile_records
+SYN_A	anchor	df6ac94152a084f657e723853011d1cff0c42856a92dd7a950b754bbaecac0d8	anchor_R	1501	1700	+	ctg1	4000	assembly_break	-1500	2499	False	False	False	False	aligned	4	4	0	0	2
+SYN_B	anchor	3ca838bdc3e64d72d17ce17cefa5f63507eb1ce113f5907e0ccb5a8ded77bb89	anchor_R	3501	3700	-	ctg1	6000	assembly_break	-3500	2499	False	False	False	False	aligned	4	4	0	0	2
+SYN_C	anchor	41e00def06be423006e10cf88e38cce657b7b7e591ec64549a8ad68af49a7f13	anchor_R	1501	1700	+	ctg1	4000	assembly_break	-1500	2499	False	False	False	False	aligned	4	4	0	0	2
+SYN_D	anchor	2f817534b489391723e240b13c4d5f8a60962806123357517b594ef2091031ae	anchor_R	101	300	-	ctg1	1900	assembly_break	-100	1799	True	False	True	False	aligned	4	2	2	0	1
+SYN_E	anchor	dc49ae3e981a8d4d7a18745206a14f2ce69c13e22e4532e38908c89c40548324	anchor_R	1501	1700	+	ctg1	4000	assembly_break	-1500	2499	False	False	False	False	aligned	2	2	0	0	0

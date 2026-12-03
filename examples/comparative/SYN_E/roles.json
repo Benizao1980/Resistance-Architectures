@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "source_sha256": "dc49ae3e981a8d4d7a18745206a14f2ce69c13e22e4532e38908c89c40548324",
+      "sample_id": "SYN_E",
+      "evidence_id": "anchor",
+      "role": "resistance_determinant",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "b73c6d3c6de5b9bc612d0cc087da5bd58f42051ce5336937d5d1d9ca9b08ff62"
+    },
+    {
+      "source_sha256": "833ae04740a89128edafae9ef0e0ae1ea03da721acc4f111e1e41170f05e7c0f",
+      "sample_id": "SYN_E",
+      "evidence_id": "other",
+      "role": "other",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "b73c6d3c6de5b9bc612d0cc087da5bd58f42051ce5336937d5d1d9ca9b08ff62"
+    }
+  ]
+}

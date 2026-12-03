@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "provenance": {
+    "source_tool": "SyntheticMGE",
+    "source_version": "1",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "e4ba63562c40de6078d0dcb994caf6d9087b58bb9ea93c398ada6ba5d0d94c70",
+    "coordinate_system": "1-based-inclusive"
+  },
+  "observations": [
+    {
+      "evidence_id": "mobile_left",
+      "sample_id": "SYN_B",
+      "contig_id": "ctg1",
+      "start": 3001,
+      "end": 3200,
+      "strand": "+",
+      "feature_kind": "IS",
+      "label": "IS_A",
+      "evidence_status": "observed"
+    },
+    {
+      "evidence_id": "mobile_right",
+      "sample_id": "SYN_B",
+      "contig_id": "ctg1",
+      "start": 4101,
+      "end": 4300,
+      "strand": "+",
+      "feature_kind": "IS",
+      "label": "IS_B",
+      "evidence_status": "partial"
+    }
+  ]
+}

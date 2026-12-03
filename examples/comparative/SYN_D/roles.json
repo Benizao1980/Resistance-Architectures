@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "roles": [
+    {
+      "source_sha256": "2f817534b489391723e240b13c4d5f8a60962806123357517b594ef2091031ae",
+      "sample_id": "SYN_D",
+      "evidence_id": "anchor",
+      "role": "resistance_determinant",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "06a41b7c45bc376ffc37e9d95a90219e33e0eccd5949f6a1b777bfaf30ee33b3"
+    },
+    {
+      "source_sha256": "40d7660b5f1fd4d3a711d147cbd093ad7a4062a866e58f89bd8f0e332762018c",
+      "sample_id": "SYN_D",
+      "evidence_id": "mobile_unknown",
+      "role": "mobile_element",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "06a41b7c45bc376ffc37e9d95a90219e33e0eccd5949f6a1b777bfaf30ee33b3"
+    },
+    {
+      "source_sha256": "40d7660b5f1fd4d3a711d147cbd093ad7a4062a866e58f89bd8f0e332762018c",
+      "sample_id": "SYN_D",
+      "evidence_id": "mobile_unplaced",
+      "role": "mobile_element",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "06a41b7c45bc376ffc37e9d95a90219e33e0eccd5949f6a1b777bfaf30ee33b3"
+    },
+    {
+      "source_sha256": "40d7660b5f1fd4d3a711d147cbd093ad7a4062a866e58f89bd8f0e332762018c",
+      "sample_id": "SYN_D",
+      "evidence_id": "mobile_other_contig",
+      "role": "mobile_element",
+      "provenance": "Explicit invented annotation role; no biological detection",
+      "assembly_sha256": "06a41b7c45bc376ffc37e9d95a90219e33e0eccd5949f6a1b777bfaf30ee33b3"
+    }
+  ]
+}

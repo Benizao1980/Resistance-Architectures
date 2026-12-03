@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "sample_id": "SYN_E",
+  "assembly_accession_version": "SYN_SYN_E.1",
+  "assembly_sha256": "b73c6d3c6de5b9bc612d0cc087da5bd58f42051ce5336937d5d1d9ca9b08ff62",
+  "coordinate_system": "1-based-inclusive",
+  "contigs": [
+    {
+      "contig_id": "ctg1",
+      "length": 4000,
+      "sequence_sha256": "0be9c4ddcb61a41f9ab4b420833c13b2f30312fac1231defce7b972b710c7d5e",
+      "topology": "linear",
+      "boundary": "assembly_break",
+      "topology_evidence": "Invented linear assembly fixture; no biological closure claim"
+    }
+  ]
+}
