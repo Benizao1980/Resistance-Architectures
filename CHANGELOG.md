@@ -26,3 +26,12 @@ No biological detection validation, scientific HOLD change or validated release.
 Phase 5 development increment: linear same-contig supplied-annotation relationships,
 assembly/role contracts, boundary exclusions and editable synthetic context SVG.
 No phenotype/mechanism inference or empirical relationship validation.
+
+## Accepted milestone and next priorities (unreleased)
+
+Document the accepted two-reference import/reporting concordance and exact scope;
+retain frozen archive/denominators and distinguish spatial/biological claims.
+Prioritise synthetic cohort neighbourhood views, independent spatial evaluation
+and a reviewed research preview. Add draft contributor-group citation metadata;
+include README SVG illustrations/citation in the source distribution. No runtime
+parser, biological execution, version bump, tag or release in this increment.

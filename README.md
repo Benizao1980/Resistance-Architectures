@@ -27,6 +27,18 @@ The implemented linear-contig workflow describes distance, orientation, adjacenc
 
 *Actual software output from invented annotations: a 10 bp separation, opposite strands and truncated requested context. This demonstrates geometry, not a resistance mechanism or a biological insertion event.*
 
+## What has been checked?
+
+A controlled evaluation used existing AMRFinderPlus 4.2.7 annotations from two
+public reference assemblies: *A. baumannii* AYE and *K. pneumoniae* HS11286.
+Both runs agreed on **73/73 mapped rows**, **73/73 coordinate/identifier checks**,
+**56/56 cohort count entries** and **2/2 isolate inventories**, with no discrepancies.
+All **9/9 output files** were byte-identical between runs.
+
+These checks test import and reporting preservation, not spatial accuracy or
+biological detection. Two examples do not establish general performance.
+[Exact scope, denominators and limitations](docs/evaluation/TWO_REFERENCE_MILESTONE.md).
+
 ## Getting started
 
 Requires Python 3.10 or later.
@@ -85,13 +97,15 @@ circular and cross-contig distances remain undefined/unsupported.
 - [Annotation reports](docs/REPORTING.md)
 - [Spatial workflow and limitations](docs/LINEAR_RELATIONSHIPS.md)
 - [Cohort comparison plan](docs/COHORT_ARCHITECTURE_PLAN.md)
+- [Independent spatial evaluation plan](docs/SPATIAL_EMPIRICAL_EVALUATION_PLAN.md)
+- [Research-preview requirements](docs/V010_RESEARCH_PREVIEW.md)
 - [Development roadmap](docs/ROADMAP.md)
 - [Tests and contributing](CONTRIBUTING.md)
 - [Licensing and provenance](docs/PROVENANCE_AND_LICENSING.md)
 
 ## Development status
 
-ResistArch is in early development. Automated synthetic tests run through [GitHub Actions](https://github.com/Benizao1980/Resistance-Architectures/actions). Independent evaluation on real annotation outputs is pending.
+ResistArch is in early development. Automated synthetic tests run through [GitHub Actions](https://github.com/Benizao1980/Resistance-Architectures/actions). Import/reporting checks on two real reference annotation tables are complete; independent spatial evaluation remains pending.
 
 ResistArch does not yet detect insertion sequences, infer functional resistance mechanisms or predict antimicrobial susceptibility. A reported annotation or nearby feature is not proof of biological activity, and missing records do not establish absence.
 

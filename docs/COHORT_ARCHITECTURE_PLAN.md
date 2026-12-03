@@ -42,3 +42,49 @@ frozen manuscript data. Synthetic validation first; empirical protocol separate.
    Benchmark small synthetic cohorts before widening limits. Implement cohort
    validation/TSV first, then a separate SVG PR, followed by independent empirical
    review. Do not infer clonal relationships or run phylogeny/large genomic screens.
+
+## Highest-priority implementation contract
+
+This is now the next software priority; it is still planned, not a shipped CLI.
+Keep the existing per-assembly `relationships` contract and raw coordinates intact.
+
+**Increment A — cohort validation/TSV.** An explicit manifest points to reviewed
+per-sample relationship receipts and supplied annotation/assembly context. Require
+one explicitly selected anchor evidence ID per panel plus a supplied compatible
+anchor/family rationale; reject ambiguous anchors instead of choosing the first.
+No sequence-homology inference or automatic grouping. Surface version/window
+mismatches, invalid hashes and incompatible source assemblies. Carry native
+coordinates, source hashes, original strand/status and pair/exclusion IDs into
+comparative TSV. Label missing input, no eligible pair, unknown role/location,
+window censoring and unsupported topology separately. No empty-to-absence imputation.
+
+**Increment B — shared-scale SVG.** Use one explicit bp window and bp-to-pixel
+scale for all panels, centred on anchor **start** in the first version. Transform
+all intervals by the same `offset = native_coordinate - anchor_start`; native
+strand is retained, and there is no automatic reversal. This is visual alignment
+by a supplied annotation, not evidence of homology or ancestral architecture.
+Show the transform/anchor and original coordinate ranges in the data export.
+Clip visibly at the declared display window; distinguish that clipping from
+assembly-break uncertainty. Hatch out unavailable contig context, label partial
+annotations, use exact inclusive spans and preserve all candidate ties. Do not
+widen short features for aesthetics. Use existing restrained teal/purple/grey,
+white background and editable SVG text/paths; preserve current illustrations.
+
+### Synthetic acceptance fixtures to freeze before coding
+
+| Case | Supplied native intervals / state | Expected display/relationship |
+|---|---|---|
+| SYN_A | anchor101..200(+), MGE211..250(-), L300 | offsets0..99 and110..149; gap10; opposite strands |
+| SYN_B | anchor401..500(-), MGE511..550(+), L700 | same offsets and gap10; upstream-by-coordinates; native minus strand retained |
+| SYN_C | anchor101..200(+), MGE201..250(+) | adjacent; gap0, overlap0; same strand |
+| SYN_D | anchor101..200(+), MGE200..250(-) | overlap1; no upstream/downstream label |
+| SYN_E | anchor at contig boundary with declared assembly break | unavailable context hatched, not filled with inferred sequence |
+| SYN_F | missing MGE coordinates / unknown strand / unsupported circular context | labelled unresolved or excluded state, no invented feature placement |
+| SYN_G | absent or duplicate anchor selection / mixed version or window | actionable failure or explicit incompatible stratum, no automatic choice |
+
+Freeze these as source JSON/TSV plus an independently checked oracle in the first
+implementation PR. Check input-order invariance, preservation of native intervals,
+translation invariance, exact shared scale, boundary clipping and label collisions.
+One small overview should remain readable at180mm width; paginate explicitly for
+larger synthetic cohorts instead of shrinking unreadably or silently downsampling.
+Empirical spatial evaluation remains a separate approval/execution increment.

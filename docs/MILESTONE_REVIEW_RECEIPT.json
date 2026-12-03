@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-02",
+  "scope": "Milestone documentation, planning and small packaging fix; no new empirical evaluation",
+  "synthetic_tests_passed": 117,
+  "python": "3.14.0",
+  "wheel_sdist_build": true,
+  "sdist_citation_and_illustrations_present": true,
+  "existing_illustrations_byte_unchanged": true,
+  "archive_excluded_from_wheel": true,
+  "local_document_links_checked": 19,
+  "citation_schema_source": "https://raw.githubusercontent.com/citation-file-format/citation-file-format/a0d43140f595346865aabea812f2e328117c8c67/schema.json",
+  "citation_schema_sha256": "17bc7993c67b95eec988dadca78b65cb29cd489d1fceba71040a141dfb9791df",
+  "citation_schema_validation": true,
+  "empirical_annotation_evaluation_repeated": false,
+  "new_hpc_jobs": false,
+  "runtime_code_changed": false,
+  "release_published": false,
+  "clean_wheel_install": true,
+  "installed_cli_outside_checkout": true,
+  "synthetic_import_report_relationship_smokes": true,
+  "citation_validation_packages": {
+    "PyYAML": "6.0.4",
+    "jsonschema": "4.26.0"
+  }
+}

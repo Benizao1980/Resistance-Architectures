@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the exact ResistArch version or commit used. This is an unreleased development snapshot."
+type: software
+title: "ResistArch: Resistance Architecture Characterisation"
+authors:
+  - name: "ResistArch contributors"
+repository-code: "https://github.com/Benizao1980/Resistance-Architectures"
+url: "https://github.com/Benizao1980/Resistance-Architectures"
+version: "0.1.0.dev1"
+abstract: "Retrospective annotation evidence QC, import, descriptive reporting and supplied linear annotation relationships; no biological detection or phenotypic inference."
