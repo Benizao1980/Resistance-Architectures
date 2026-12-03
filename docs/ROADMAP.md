@@ -1,6 +1,7 @@
 # ResistArch development roadmap
 
-Current code: **0.1.0.dev1**, integrated on main. No release is published. The
+Main integration checkpoint: PRs #19/#20 merged. Candidate code: **0.1.0a1**
+on the separate research-preview branch. No release is published. The
 [accepted two-reference import/report evaluation](evaluation/TWO_REFERENCE_MILESTONE.md)
 is complete within its stated scope. Do not repeat it. Earlier checkpoints are
 retained in [DEVELOPMENT_HISTORY.md](DEVELOPMENT_HISTORY.md).
@@ -13,7 +14,7 @@ retained in [DEVELOPMENT_HISTORY.md](DEVELOPMENT_HISTORY.md).
 | P2 | Independent empirical spatial evaluation | Separate resistance and MGE annotation evidence, exact assembly/role provenance, frozen reviewer-approved pair oracle, permissions and bounded execution plan |
 | P3 | v0.1.0 research preview candidate | Installation/distribution/citation/documentation checks, declared scope and limits, maintainer review; no automatic tag/release |
 
-The P1 implementation now supplies comparative TSV and editable SVG together,
+The integrated P1 implementation supplies comparative TSV and editable SVG together,
 with five synthetic isolates, literal coordinate oracles and deterministic output
 checks. See [COMPARATIVE.md](COMPARATIVE.md). Review the generated figure and
 independent spatial-evaluation gates before extending the supported scope.

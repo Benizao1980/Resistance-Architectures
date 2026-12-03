@@ -1,3 +1,11 @@
+# Historical Phase 4 intake record
+
+This is a preserved historical checkpoint, superseded for import/reporting by the
+[accepted two-reference milestone](../docs/evaluation/TWO_REFERENCE_MILESTONE.md).
+Do not repeat its search or interpret its zero-admission counts as current results.
+Independent spatial evaluation remains separate and incomplete; see
+[its protocol](../docs/SPATIAL_EMPIRICAL_EVALUATION_PLAN.md).
+
 # Phase 4 empirical evaluation — intake report
 
 **No eligible two-species collection has yet passed the gates. No empirical

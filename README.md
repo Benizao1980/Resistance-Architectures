@@ -48,7 +48,9 @@ biological detection. Two examples do not establish general performance.
 
 ## Getting started
 
-Requires Python 3.10 or later.
+Requires Python 3.10 or later. The `0.1.0a1` research-preview candidate is under
+review; no public release or DOI has been issued.
+[Beginner worked tutorial](docs/QUICKSTART.md) · [Preview scope and gates](docs/RESEARCH_PREVIEW.md).
 
 ```bash
 git clone https://github.com/Benizao1980/Resistance-Architectures.git
