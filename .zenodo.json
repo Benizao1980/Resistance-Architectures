@@ -1,0 +1,22 @@
+{
+  "title": "ResistArch — Resistance Architecture Characterisation",
+  "upload_type": "software",
+  "version": "0.1.0a1",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "affiliation": "Ineos Oxford Institute for Antimicrobial Research, University of Oxford, UK",
+      "orcid": "0000-0001-6376-5121"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "access_right": "open",
+  "description": "Unpublished research-preview candidate for retrospective bacterial annotation evidence QC, offline AMRFinderPlus 4.2.7 import, descriptive reporting and supplied linear genomic-neighbourhood comparisons. Spatial functionality is tested with synthetic examples only and has not been empirically validated. Accepted two-reference import/reporting concordance does not establish biological detection, functional or phenotypic accuracy.",
+  "notes": "Candidate metadata only. Sole named creator confirmed by the maintainer; other documented contributors and reviewers remain acknowledged. Intended licence is subject to necessary institutional and contributor permissions. Final approval is required before any release, deposit publication or DOI minting. No DOI or publication date has been assigned.",
+  "keywords": [
+    "antimicrobial resistance",
+    "genomic neighbourhoods",
+    "annotation evidence",
+    "reproducibility"
+  ]
+}

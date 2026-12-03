@@ -28,10 +28,11 @@ in tests or ship private inputs in a distribution. Licence/privacy review is a
 prerequisite for additional transfers. Do not merge, tag a release or change
 scientific interpretations without owner approval.
 
-## GitHub CI activation
+## GitHub CI
 
-The proposed Python 3.10/3.12/3.14 workflow is retained at
-`docs/ci/tests.yml.example`. It is not active: the publishing credential lacks
-GitHub workflow scope. A maintainer can review and install it as
-`.github/workflows/tests.yml` using an appropriately authorised credential.
-Local synthetic tests and wheel-install checks have passed; hosted CI is pending.
+`.github/workflows/tests.yml` is active and tests Python 3.10, 3.12 and 3.14 on
+Linux, including an installed-wheel route. `docs/ci/tests.yml.example` is a
+historical activation template. No new workflow installation is needed.
+Run the beginner tutorial with an installed wheel outside the checkout before
+recommending a preview. Record the exact commit and archive hashes; never replace
+an older validation receipt to make its version appear current.

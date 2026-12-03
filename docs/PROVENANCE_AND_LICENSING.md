@@ -1,9 +1,11 @@
 # Provenance, licensing and historical transfer ledger
 
-The existing `LICENSE` is retained byte-for-byte. Packaging includes that file
-without inventing a new SPDX-only/or-later grant from a repository badge. No new
-licence choice is made here. Obtain owner/contributor clarification before any
-formal release metadata requires a more specific expression.
+The existing `LICENSE` is retained byte-for-byte. On 3 December 2026 the owner
+confirmed **GPL-3.0-or-later** for the research-preview candidate, **subject to
+necessary institutional and contributor permissions**. Candidate package, citation
+and Zenodo metadata reflect that intended expression. This does not certify those
+permissions, relicense historical/third-party material or clear scientific HOLDs.
+Final publication remains subject to their confirmation.
 
 | Material | Phase 1 treatment / gate |
 |---|---|
@@ -45,3 +47,27 @@ outputs must separately satisfy their data/database permissions and privacy
 requirements. Existing repository licence governs new code; no licence regrant
 or upstream resource redistribution is asserted. Maintainer review remains a
 release gate, not something an agent can certify on behalf of contributors.
+
+## Research-preview metadata decision — 3 December 2026
+
+Owner-confirmed sole named creator: **Dr Ben Pascoe**. Affiliation: **Ineos Oxford
+Institute for Antimicrobial Research, University of Oxford, UK**. Normalized
+citation/deposit name: Ben Pascoe (family name Pascoe). ORCID:
+https://orcid.org/0000-0001-6376-5121, verified through both the
+[Oxford CampyUK organiser profile](https://campyuk.web.ox.ac.uk/organisers) and the
+[Pascoe Lab people page](https://pascoelab.com/people.html), whose Ben Pascoe links
+resolve to that same identifier. This verifies public identity association, not
+a newly authenticated ORCID assertion.
+
+CITATION.cff records the affiliation and ORCID; standard Python metadata records
+the creator name and ORCID project URL (PEP 621 has no author-affiliation field).
+README and `.zenodo.json` use the same identity, affiliation and intended licence.
+Other documented contributor/reviewer work remains acknowledged in
+ACKNOWLEDGEMENTS.md; no additional named creators or contribution roles invented.
+
+These explicit owner choices supersede the earlier contributor-group placeholder
+and unresolved SPDX choice, while historical per-file rights and institutional/
+contributor permission checks remain open. No original LICENSE, archived source,
+third-party notices, study outputs or accepted evaluation files were rewritten.
+No DOI, publication date, release, deposit or final publication permission is
+implied by this metadata update. Issue #2 remains open for scoped transfer rights.

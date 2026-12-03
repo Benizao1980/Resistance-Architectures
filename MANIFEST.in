@@ -9,3 +9,5 @@ recursive-include evaluation *.py *.md *.json
 recursive-include examples *.fna
 recursive-include examples *.md
 recursive-include evaluation *.tsv
+recursive-include scripts *.py
+include ACKNOWLEDGEMENTS.md .zenodo.json

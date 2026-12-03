@@ -1,8 +1,10 @@
 # Normalized annotation evidence — schema 1
 
 `resistarch inspect` accepts one explicitly named local UTF-8 JSON file. This is a
-normalized format, **not** direct ISMapper/ISEScan/ISseeker/MobileElementFinder/
-BacAnt/AMRFinderPlus support. Native adapters are future, independently tested work.
+normalized format, **not** direct caller-table input. Use the separate
+[`import-amrfinder` adapter](AMRFINDER_IMPORT.md) for the supported AMRFinderPlus
+4.2.7 table profile. ISMapper/ISEScan/ISseeker/MobileElementFinder/BacAnt native
+adapters are not implemented.
 
 Required root fields only:
 
