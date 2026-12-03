@@ -24,18 +24,18 @@ Independent empirical spatial evaluation is incomplete. On 3 December 2026 the
 owner confirmed no approved spatial dataset is available and directed preview
 preparation to proceed independently. Issue #18 stays open and execution-gated;
 empirical validation is not a prerequisite for this explicitly synthetic-scoped
-research preview. Supply exact approved
-   assembly and separate MGE/resistance annotation files, source rights and a
-   primary/second-reviewer-approved pair oracle. The earlier two complete circular
-   references must not be relabelled as linear. No new screening/caller run is
-   authorised to fill this gap. Protocol: SPATIAL_EMPIRICAL_EVALUATION_PLAN.md.
+research preview. Any later execution requires exact approved assembly and separate
+MGE/resistance annotation files, source rights and a primary/second-reviewer-approved
+pair oracle. The earlier two complete circular references must not be relabelled
+as linear. No new screening/caller run is authorised to fill this gap.
+Protocol: SPATIAL_EMPIRICAL_EVALUATION_PLAN.md.
 
 ## Publication decisions still required
 
-1. Confirm final software creator/contributor credits and exact existing licence
-   interpretation for archival metadata. `ResistArch contributors` remains a
-   conservative placeholder matching package metadata. Existing LICENSE and
-   historical files are unchanged; no additional private code/resources transferred.
+1. Creator confirmed: Dr Ben Pascoe, Ineos Oxford Institute for Antimicrobial
+   Research, University of Oxford, UK; ORCID 0000-0001-6376-5121. Intended licence
+   confirmed: GPL-3.0-or-later, subject to necessary institutional and contributor
+   permissions. Those permission checks remain a gate; existing notices remain.
 2. Maintainer must review the exact candidate commit, artifacts/hashes, scope,
    remaining limitations and publication decision. This branch is not a release.
 
@@ -48,8 +48,9 @@ outputs, database payloads or historical private archives. Description must stat
 retrospective annotation evidence reporting, supported linear geometry and the
 limits above. Link the exact GitHub commit and approved preview version.
 
-Before depositing, finalise creators/affiliations/ORCIDs from the maintainers,
-licence interpretation and the exact files. Do not invent metadata or a DOI.
+The confirmed creator, affiliation, verified ORCID, intended licence, version and
+software description are prepared in `.zenodo.json`. Before depositing, confirm
+necessary institutional/contributor permissions and the exact files. Do not invent metadata or a DOI.
 Zenodo permits a draft upload and DOI reservation before publication; retain that
 record and verify the reserved DOI before adding it to CITATION.cff. Reserving a
 DOI is not public release or validation. After owner approval, publish the exact

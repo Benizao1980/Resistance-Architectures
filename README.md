@@ -129,3 +129,14 @@ ResistArch is in early development. Automated synthetic tests run through [GitHu
 ResistArch does not yet detect insertion sequences, infer functional resistance mechanisms or predict antimicrobial susceptibility. A reported annotation or nearby feature is not proof of biological activity, and missing records do not establish absence.
 
 Contributions and suggestions are welcome via [GitHub issues](https://github.com/Benizao1980/Resistance-Architectures/issues). See the [licence](LICENSE) for reuse terms.
+
+## Creator and acknowledgements
+
+**Dr Ben Pascoe** — Ineos Oxford Institute for Antimicrobial Research, University
+of Oxford, UK. [ORCID](https://orcid.org/0000-0001-6376-5121). Sole named software
+creator for this preview; other documented contributions and reviews remain
+acknowledged in [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
+Candidate licence: **GPL-3.0-or-later**, subject to necessary institutional and
+contributor permissions before publication. See the [provenance ledger](docs/PROVENANCE_AND_LICENSING.md).
+The repository and `resistarch` CLI names remain unchanged.

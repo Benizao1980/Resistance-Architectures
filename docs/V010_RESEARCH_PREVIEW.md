@@ -33,8 +33,9 @@ engineering figure review. Its coordinate tests are not independent empirical va
       intended SPDX expression reviewed before formal release metadata. Do not
       assume new rights from old public presence. Issue2 stays a scoped gate.
 - [ ] CITATION.cff validates against the official1.2 schema. Maintainer finalises
-      author credit; proposed group author mirrors current packaging, not an
-      invented individual/contribution/ORCID claim. Cite exact version/commit.
+      author credit: Dr Ben Pascoe is now owner-confirmed sole named creator;
+      verified ORCID/affiliation agree across candidate metadata. Institutional/
+      contributor permissions remain subject to confirmation. Cite exact version/commit.
 - [ ] No fabricated DOI/date-released/preferred manuscript citation. Propose archival
       DOI and release notes, but activate archive/release only after user approval.
 - [ ] Maintainer reviews draft PR, release notes, known defects/limitations and exact

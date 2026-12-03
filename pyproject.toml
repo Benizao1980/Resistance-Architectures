@@ -8,9 +8,14 @@ version = "0.1.0a1"
 description = "Resistance Architecture Characterisation: retrospective annotation evidence QC and reporting"
 readme = "README.md"
 requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
-authors = [{name = "ResistArch contributors"}]
+authors = [{name = "Ben Pascoe"}]
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Benizao1980/Resistance-Architectures"
+"Creator ORCID" = "https://orcid.org/0000-0001-6376-5121"
 
 [project.optional-dependencies]
 test = ["pytest>=8"]

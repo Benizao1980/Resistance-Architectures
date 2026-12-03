@@ -23,6 +23,15 @@ def main():
              'empirical_spatial_validation':'NOT_PERFORMED','runs':[]}
     try:
         assert importlib.metadata.version('resistarch')==__version__,'installed/runtime version mismatch'
+        installed=importlib.metadata.metadata('resistarch')
+        zenodo=json.loads((examples.parent/'.zenodo.json').read_text())
+        creator=zenodo['creators'][0]
+        family,given=creator['name'].split(', ',1)
+        assert installed['Author']==given+' '+family,'creator metadata mismatch'
+        assert installed['License-Expression']==zenodo['license'],'licence metadata mismatch'
+        assert zenodo['version']==__version__,'deposit/runtime version mismatch'
+        assert not {'doi','publication_date'} & set(zenodo),'candidate must not invent publication identifiers/dates'
+        receipt.update(creator=installed['Author'],license_expression=installed['License-Expression'])
         def snapshots(root):
             return {str(p.relative_to(root)):hashlib.sha256(p.read_bytes()).hexdigest()
                     for p in sorted(root.rglob('*')) if p.is_file()}

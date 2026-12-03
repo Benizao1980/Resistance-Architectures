@@ -14,8 +14,10 @@
   separate MGE evidence and a frozen independently approved coordinate oracle.
   This does not block the explicitly synthetic-scoped preview preparation.
   No detection, biological mechanism, phenotype or prevalence validation claim.
-- No tag, public release, DOI or licence regrant. Final author/rights metadata
-  and exact candidate approval remain publication gates.
+- Owner confirms sole creator Dr Ben Pascoe, verified ORCID/affiliation and intended
+  GPL-3.0-or-later candidate metadata. Existing licence/notices unchanged; necessary
+  institutional/contributor permissions and exact candidate approval remain gates.
+- No tag, public release, DOI or publication date invented.
 
 ## 0.1.0.dev0 — Phase 1 foundation (unreleased)
 
