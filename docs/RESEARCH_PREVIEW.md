@@ -18,18 +18,25 @@ not repeat the completed empirical import/reporting assessment.
   repeatable product files. These are historical import/reporting results, not
   a fresh empirical validation of this candidate or of spatial functionality.
 
-## Publication blockers
+## Separate empirical gate
 
-1. Independent empirical spatial evaluation is incomplete. Supply exact approved
+Independent empirical spatial evaluation is incomplete. On 3 December 2026 the
+owner confirmed no approved spatial dataset is available and directed preview
+preparation to proceed independently. Issue #18 stays open and execution-gated;
+empirical validation is not a prerequisite for this explicitly synthetic-scoped
+research preview. Supply exact approved
    assembly and separate MGE/resistance annotation files, source rights and a
    primary/second-reviewer-approved pair oracle. The earlier two complete circular
    references must not be relabelled as linear. No new screening/caller run is
    authorised to fill this gap. Protocol: SPATIAL_EMPIRICAL_EVALUATION_PLAN.md.
-2. Confirm final software creator/contributor credits and exact existing licence
+
+## Publication decisions still required
+
+1. Confirm final software creator/contributor credits and exact existing licence
    interpretation for archival metadata. `ResistArch contributors` remains a
    conservative placeholder matching package metadata. Existing LICENSE and
    historical files are unchanged; no additional private code/resources transferred.
-3. Maintainer must review the exact candidate commit, artifacts/hashes, scope,
+2. Maintainer must review the exact candidate commit, artifacts/hashes, scope,
    remaining limitations and publication decision. This branch is not a release.
 
 ## DOI preparation

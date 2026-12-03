@@ -62,6 +62,9 @@ tutorial/script; historical archive is excluded from distributions. CFF1.2 schem
 validation and 26 local documentation-link checks pass. Existing licence, archive,
 illustrations, synthetic saved outputs and accepted empirical documents remain
 byte-identical. Spatial empirical, final metadata and publication gates stay open.
+Issue #18 stays execution-gated: no approved spatial dataset is available. The
+owner authorised software-preview preparation independently of that evaluation;
+synthetic-only spatial claims are mandatory, not an empirical completion claim.
 A checked installation item records the checks described here, not untested
 platforms or a published release. The integrated main Linux CI matrix is green;
 candidate hosted CI is recorded in its own PR.

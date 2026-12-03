@@ -12,6 +12,7 @@
   empirical validation. No schema or CLI contract changes are introduced.
 - Independent empirical spatial evaluation remains blocked on rights-cleared
   separate MGE evidence and a frozen independently approved coordinate oracle.
+  This does not block the explicitly synthetic-scoped preview preparation.
   No detection, biological mechanism, phenotype or prevalence validation claim.
 - No tag, public release, DOI or licence regrant. Final author/rights metadata
   and exact candidate approval remain publication gates.

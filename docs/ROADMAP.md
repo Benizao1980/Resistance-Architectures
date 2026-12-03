@@ -11,8 +11,8 @@ retained in [DEVELOPMENT_HISTORY.md](DEVELOPMENT_HISTORY.md).
 | Priority | Increment | Acceptance gate |
 |---|---|---|
 | P1 | Synthetic comparative genomic-neighbourhood views | Explicit anchor selection, common bp scale, reversible offset coordinates, separate missing/unresolved/boundary states; independent synthetic coordinate oracles |
-| P2 | Independent empirical spatial evaluation | Separate resistance and MGE annotation evidence, exact assembly/role provenance, frozen reviewer-approved pair oracle, permissions and bounded execution plan |
-| P3 | v0.1.0 research preview candidate | Installation/distribution/citation/documentation checks, declared scope and limits, maintainer review; no automatic tag/release |
+| Gated | Independent empirical spatial evaluation (#18) | No approved dataset available; no execution/screening. Requires separate resistance/MGE evidence and reviewed provenance/oracle. |
+| Active | v0.1.0 research preview candidate (independent of #18) | Installation/distribution/citation/documentation checks, declared scope and limits, maintainer review; no automatic tag/release |
 
 The integrated P1 implementation supplies comparative TSV and editable SVG together,
 with five synthetic isolates, literal coordinate oracles and deterministic output
