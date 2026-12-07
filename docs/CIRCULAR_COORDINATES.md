@@ -4,6 +4,10 @@ This development branch extends the spatial/comparative interfaces, independentl
 of the frozen 0.1.0a1 candidate. No release, DOI work or empirical analysis is
 included. All sequences and records below are invented; closure is not inferred.
 
+![Conceptual circular coordinate representation](images/circular-coordinate-concept.svg)
+
+*The reference origin is not an assembly break. Two display fragments represent one annotation. Conceptual illustration, not empirical data or software output.*
+
 ## Run a comparison
 
 ```bash
