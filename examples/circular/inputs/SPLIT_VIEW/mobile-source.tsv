@@ -1,0 +1,2 @@
+evidence_id	sample_id	contig_id	start	end	strand	feature_kind	label	evidence_status	wraps_origin
+long	SPLIT_VIEW	SYN_CONTIG	650	350	-	IS	MGE_long	partial	True

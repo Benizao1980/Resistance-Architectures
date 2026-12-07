@@ -60,7 +60,7 @@ def test_integrity_bounds_partial_and_truncation(bundle):
 def test_invalid_inputs_fail(bundle,name,change):
     edit(bundle,name,change);assert not run(bundle)[2]['valid']
 
-@pytest.mark.parametrize('topology',['circular','unknown'])
+@pytest.mark.parametrize('topology',['unknown'])
 def test_unsupported_geometry_excluded(bundle,topology):
     edit(bundle,'context.json',lambda d:d['contigs'][0].update(topology=topology));p,x,r=run(bundle);assert r['valid'] and not p and len(x)==2
 

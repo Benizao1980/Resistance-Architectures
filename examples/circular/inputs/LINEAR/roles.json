@@ -1,0 +1,21 @@
+{
+  "roles": [
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "anchor",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "resistance_determinant",
+      "sample_id": "LINEAR",
+      "source_sha256": "28128ddac9ff47dac973244d93ba1af0f84f2dd45516f455fa6944622a61da3f"
+    },
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "near",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "mobile_element",
+      "sample_id": "LINEAR",
+      "source_sha256": "397c2c3f3b21d3936c07761a7aa7196ad5eedf123cdc38b54318c44b0e77bb7e"
+    }
+  ],
+  "schema_version": 1
+}

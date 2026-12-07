@@ -1,0 +1,17 @@
+{
+  "assembly_accession_version": "SYNTHETIC_RING_PLUS.1",
+  "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+  "contigs": [
+    {
+      "boundary": "known_closed",
+      "contig_id": "SYN_CONTIG",
+      "length": 1000,
+      "sequence_sha256": "c2e686823489ced2017f6059b8b239318b6364f6dcd835d0a519105a1eadd6e4",
+      "topology": "circular",
+      "topology_evidence": "Explicit invented fixture; not inferred from sequence"
+    }
+  ],
+  "coordinate_system": "1-based-inclusive",
+  "sample_id": "RING_PLUS",
+  "schema_version": 1
+}

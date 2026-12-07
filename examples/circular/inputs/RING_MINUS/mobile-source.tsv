@@ -1,0 +1,3 @@
+evidence_id	sample_id	contig_id	start	end	strand	feature_kind	label	evidence_status	wraps_origin
+near	RING_MINUS	SYN_CONTIG	31	60	+	IS	MGE_near	observed	False
+left	RING_MINUS	SYN_CONTIG	900	930	-	IS	MGE_left	observed	False

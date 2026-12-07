@@ -1,0 +1,29 @@
+{
+  "roles": [
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "anchor",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "resistance_determinant",
+      "sample_id": "SHIFTED",
+      "source_sha256": "a4e89db5412708328a335c3e10468510df5f411a8693bc61953848ac16580026"
+    },
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "near",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "mobile_element",
+      "sample_id": "SHIFTED",
+      "source_sha256": "5ad25b9de5ec8f04f9f735bc44390f1e96bfa74f4827983119a4645cc7aafb58"
+    },
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "left",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "mobile_element",
+      "sample_id": "SHIFTED",
+      "source_sha256": "5ad25b9de5ec8f04f9f735bc44390f1e96bfa74f4827983119a4645cc7aafb58"
+    }
+  ],
+  "schema_version": 1
+}

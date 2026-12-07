@@ -1,4 +1,4 @@
-"""Version-1 normalized evidence QC. Does not infer IS structure or function."""
+"""Versioned normalized evidence QC. Does not infer IS structure or function."""
 from __future__ import annotations
 from collections import Counter
 import hashlib
@@ -51,12 +51,13 @@ def inspect_bytes(raw):
         error('invalid_input', 'input', f'Supply readable UTF-8 JSON with unique keys ({type(exc).__name__}).')
         return report
     if not isinstance(data, dict):
-        error('invalid_root', 'input', 'Supply a version-1 evidence object.')
+        error('invalid_root', 'input', 'Supply a versioned normalized evidence object.')
         return report
     if set(data) - ROOT_FIELDS:
-        error('unknown_fields', 'input', 'Use only documented version-1 fields; functional claims are not supported.')
-    if type(data.get('schema_version')) is not int or data['schema_version'] != 1:
-        error('unsupported_schema', 'schema_version', 'Use integer schema_version=1.')
+        error('unknown_fields', 'input', 'Use only documented evidence fields; functional claims are not supported.')
+    schema = data.get('schema_version')
+    if type(schema) is not int or schema not in (1, 2):
+        error('unsupported_schema', 'schema_version', 'Use integer schema_version=1 or opt-in schema_version=2 with wraps_origin.')
     hold = data.get('scientific_hold')
     if hold not in ('HOLD', 'NOT_ASSESSED'):
         error('invalid_hold', 'scientific_hold', 'Declare HOLD or NOT_ASSESSED; this software cannot clear a scientific HOLD.')
@@ -89,7 +90,7 @@ def inspect_bytes(raw):
         location = f'observations[{i}]'
         if not isinstance(row, dict):
             error('invalid_row', location, 'Supply an observation object.'); continue
-        if set(row) != ROW_FIELDS:
+        if set(row) != (ROW_FIELDS | {'wraps_origin'} if schema == 2 else ROW_FIELDS):
             error('row_fields', location, 'Supply all documented observation fields and no additional claims.')
         for field in ('evidence_id','sample_id','label'):
             if not isinstance(row.get(field), str) or not row[field].strip():
@@ -106,15 +107,21 @@ def inspect_bytes(raw):
             error('feature_kind', location, 'Use IS, AMR or other as a supplied annotation category, not a phenotype.')
         if row.get('strand') not in ('+','-','unknown'):
             error('strand', location, 'Use +, - or unknown; no orientation is inferred.')
+        wrap = row.get('wraps_origin', False)
+        if schema == 2 and type(wrap) is not bool:
+            error('invalid_origin_wrap', location, 'Schema 2 requires boolean wraps_origin on every observation.')
         start, end, contig = row.get('start'), row.get('end'), row.get('contig_id')
         if start is None and end is None:
+            if wrap is not False:error('invalid_origin_wrap', location, 'Unlocated evidence cannot declare an origin wrap.')
             if contig is not None and (not isinstance(contig,str) or not contig.strip()):
                 error('contig_id', location, 'Supply a nonblank contig ID or null.')
             if status == 'observed':
                 error('missing_coordinates', location, 'Observed located evidence needs coordinates; use an explicit unresolved status otherwise.')
-        elif (type(start) is not int or type(end) is not int or start < 1 or end < start
+        elif (type(start) is not int or type(end) is not int or start < 1 or end < 1
+              or (start > end and not (schema == 2 and wrap is True))
+              or (start <= end and wrap is not False)
               or not isinstance(contig,str) or not contig.strip()):
-            error('invalid_coordinates', location, 'Require a contig ID and integer 1 <= start <= end; retain strand separately. No automatic swapping.')
+            error('invalid_coordinates', location, 'Require positive integer endpoints and a contig ID; schema 1 requires start <= end. Schema 2 start > end requires wraps_origin=true and verified circular context for geometry. Never swap endpoints.')
     report['summary'] = dict(records=len(rows), supplied_status_counts=dict(sorted(statuses.items())),
                              count_semantics='annotation records, not physical or functional IS copies')
     if not rows:

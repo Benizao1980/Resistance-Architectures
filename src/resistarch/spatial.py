@@ -1,4 +1,4 @@
-"""Linear same-contig annotation geometry; no functional interpretation."""
+"""Declared linear/circular annotation geometry; no functional interpretation."""
 import hashlib
 import json
 from pathlib import Path
@@ -6,11 +6,15 @@ from xml.sax.saxutils import escape
 from . import __version__
 from .evidence import inspect_bytes, _object, _constant
 from .reporting import _tsv
+from .circular import circular_geometry, segments
 
 
-def geometry(a, b, length, window):
+def geometry(a, b, length, window, topology='linear'):
     """A resistance interval, B mobile annotation: closed 1-based coordinates."""
+    if topology == 'circular':return circular_geometry(a,b,length,window)
+    if topology != 'linear':raise ValueError('geometry requires declared linear or circular topology')
     for r in (a,b):
+        if r.get('wraps_origin',False):raise ValueError('origin wrap requires declared closed circular topology')
         if type(r['start']) is not int or type(r['end']) is not int or not 1<=r['start']<=r['end']<=length:
             raise ValueError('invalid interval/bounds')
     overlap=max(0,min(a['end'],b['end'])-max(a['start'],b['start'])+1)
@@ -69,6 +73,7 @@ def load_bundle(evidence_paths,roles_path,context_path,fasta_path,config_path=No
             if not isinstance(cid,str) or cid in contigs or cid not in sequences:raise ValueError('duplicate/unmatched contig context')
             if type(row['length']) is not int or row['length']!=len(sequences[cid]) or row['sequence_sha256']!=hashlib.sha256(sequences[cid].encode()).hexdigest():raise ValueError('contig length/sequence digest mismatch')
             if row['topology'] not in ('linear','circular','unknown') or row['boundary'] not in ('known_closed','assembly_break','unknown') or not isinstance(row['topology_evidence'],str) or not row['topology_evidence'].strip():raise ValueError('invalid/undeclared topology or boundary')
+            if row['topology']=='circular' and row['boundary']!='known_closed':raise ValueError('circular topology requires known_closed boundary; assembly_break/unknown is incompatible')
             contigs[cid]=row
         if set(contigs)!=set(sequences):raise ValueError('exact FASTA/context contig match required')
         records={};tools={};qcs=[];file_hashes={}
@@ -82,6 +87,11 @@ def load_bundle(evidence_paths,roles_path,context_path,fasta_path,config_path=No
             data=_json(snapshot);tools[digest]=data['provenance']['source_tool'];file_hashes[str(Path(path).resolve())]=digest
             for row in data['observations']:
                 if row['sample_id']!=context['sample_id']:raise ValueError('single-sample context does not match evidence')
+                if row['start'] is not None and row['contig_id'] in contigs:
+                    c=contigs[row['contig_id']]
+                    segments(row,c['length'])
+                    if row.get('wraps_origin',False) and c['topology']!='circular':raise ValueError('origin wrap requires declared closed circular topology')
+                elif row.get('wraps_origin',False):raise ValueError('origin wrap needs a verified circular contig')
                 key=(digest,row['sample_id'],row['evidence_id']);records[key]=row
         receipt['evidence_qc']=sorted(qcs,key=lambda q:q['input_sha256'])
         if not isinstance(roles,dict) or set(roles)!={'schema_version','roles'} or type(roles['schema_version']) is not int or roles['schema_version']!=1 or not isinstance(roles['roles'],list):raise ValueError('invalid role manifest')
@@ -115,7 +125,7 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
             if row['contig_id'] not in contigs:exclude(key,'unknown_contig');continue
             c=contigs[row['contig_id']]
             if row['end']>c['length']:raise ValueError('annotation outside verified contig bounds')
-            if c['topology']!='linear':exclude(key,'unsupported_'+c['topology']+'_topology');continue
+            if c['topology'] not in ('linear','circular'):exclude(key,'unsupported_'+c['topology']+'_topology');continue
             usable[key]=row
         aa=[k for k in usable if mapping[k]['role']=='resistance_determinant'];bb=[k for k in usable if mapping[k]['role']=='mobile_element']
         if len(aa)*len(bb)>10000:raise ValueError('candidate pair limit 10000 exceeded; use an explicitly restricted input set')
@@ -126,7 +136,7 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
                 reason=None
                 if a['contig_id']!=b['contig_id']:reason='different_contig_distance_undefined'
                 else:
-                    c=contigs[a['contig_id']];g=geometry(a,b,c['length'],config['context_window'])
+                    c=contigs[a['contig_id']];g=geometry(a,b,c['length'],config['context_window'],c['topology'])
                     if config['max_gap'] is not None and g['gap_bp']>config['max_gap']:reason='outside_declared_window'
                 if reason:
                     exclusions.append(dict(source_sha256=ak[0],sample_id=ak[1],evidence_id=ak[2],partner_id=bk[0]+':'+bk[2],reason=reason));continue
@@ -136,18 +146,24 @@ def characterise(evidence_paths,roles_path,context_path,fasta_path,config_path):
                     pair[prefix+'_source_sha256']=key[0]
                     pair[prefix+'_role_provenance']=mapping[key]['provenance']
                     for side in ('left','right'):
-                        pair[prefix+'_'+side+'_context_truncated']=pair[prefix+'_'+side+'_clearance']<config['context_window'] and c['boundary']!='known_closed'
+                        pair[prefix+'_'+side+'_context_truncated']=c['topology']=='linear' and pair[prefix+'_'+side+'_clearance']<config['context_window'] and c['boundary']!='known_closed'
                 pair['boundary_status']=c['boundary'];pair['annotation_uncertainty']='retained_partial_or_unresolved_status' if any(r['evidence_status']!='observed' for r in (a,b)) else 'annotation_observations_only'
                 pairs.append(pair)
         receipt.update(valid=True,relationships=len(pairs),exclusions=len(exclusions),assembly_integrity='FASTA bytes, exact IDs, normalized uppercase sequence hashes and lengths verified',annotation_assembly_link='user declaration checked for consistency, not independently established',count_semantics='annotation pairs, not insertion events or physical copies')
         receipt['warnings'].append('Topology, boundary completeness and annotation-to-assembly links are supplied declarations; no closure or annotation correctness inferred.')
-        receipt['warnings'].append('Proximity/orientation is not insertion, regulatory action or phenotype. No cross-contig distance or circular geometry.')
+        if any(c['topology']=='circular' for c in contigs.values()):
+            receipt['warnings'].append('Circular geometry uses the minimum of two directional gaps; equal arcs are ambiguous. Clockwise means increasing reference coordinates, not biological direction. No cross-contig distance or closure inference.')
+        else:
+            receipt['warnings'].append('Proximity/orientation is not insertion, regulatory action or phenotype. No cross-contig distance or circular geometry.')
         return pairs,exclusions,receipt
     except (OSError,ValueError,TypeError,KeyError,RecursionError) as exc:
         receipt['valid']=False;receipt['errors'].append(str(exc));return [],[],receipt
 
 
 def context_svg(pairs):
+    if any(p.get('contig_topology')=='circular' for p in pairs):
+        from .topology_svg import topology_context_svg
+        return topology_context_svg(pairs)
     width=1000;height=90+150*len(pairs)
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="{height*.18}mm" viewBox="0 0 {width} {height}">','<rect width="100%" height="100%" fill="white"/>','<g font-family="Arial, sans-serif" fill="#263238">','<text x="24" y="28" font-size="20">Supplied annotation context (linear contigs only)</text>','<text x="24" y="52" font-size="13">Exact coordinates; panel scales vary • proximity is not function • boundaries are not inferred</text>']
     for i,p in enumerate(pairs):
@@ -174,6 +190,11 @@ def write_relationships(evidence,roles,context,fasta,config,output,figure=False)
             for prefix in ('resistance','mobile'):
                 base += [prefix+'_'+k for k in ('left_clearance','right_clearance','evidence_id','start','end','strand','label','evidence_status','source_sha256','role_provenance','left_context_truncated','right_context_truncated')]
             base += ['boundary_status','annotation_uncertainty']
+            if any(p.get('contig_topology')=='circular' for p in pairs):
+                base += ['contig_topology','distance_convention','clockwise_gap_bp','counterclockwise_gap_bp','shortest_arc_direction','direction_ambiguous','resistance_wraps_origin','mobile_wraps_origin']
+                for p in pairs:
+                    p.setdefault('contig_topology','linear')
+                    p.setdefault('distance_convention','linear_inter_feature_gap')
             _tsv(directory/'relationships.tsv',base,pairs)
             _tsv(directory/'exclusions.tsv',['source_sha256','sample_id','evidence_id','partner_id','reason'],exclusions)
             if figure:(directory/'context.svg').write_text(context_svg(pairs),encoding='utf8')

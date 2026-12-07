@@ -1,0 +1,429 @@
+{
+  "alignment": "offset = native coordinate - selected anchor start; native strand retained",
+  "annotation_versions": {
+    "SyntheticMobile": [
+      "1",
+      "SYNTHETIC_NO_DATABASE"
+    ],
+    "SyntheticResistance": [
+      "1",
+      "SYNTHETIC_NO_DATABASE"
+    ]
+  },
+  "biological_validation": "NOT_ASSESSED",
+  "circular_display": "one anchor-centred revolution at most; canonical signed start offsets, explicit lifted display fragments, native strands retained",
+  "coordinate_system": "1-based-inclusive; offsets signed and inclusive",
+  "errors": [],
+  "excluded_records": 0,
+  "flank_bp": 180,
+  "manifest_sha256": "6e449329bf57522e13d0ba82e0c7c68dc35d90861fa903482f5e65245564d1b1",
+  "output_sha256": {
+    "comparative.tsv": "1a26b540b0a4088dc193b6d3b448ed5119b0db6090b064c8a770e606212fd2ea",
+    "exclusions.tsv": "8e2c401c6319c280e197dbabe1c7f555fad961d463de13e9ed37cac2c0a64bab",
+    "fragments.tsv": "9560b6da34c21758521dfdaa6bdeb46aaa30178851402bef4a9f3c2096c82a9d",
+    "neighbourhoods.svg": "b0c7f30bbb35dd11fdda4c4d3271314defa959410f55b9eb9f81c54ffb010ca9",
+    "panels.tsv": "ef01b17b4540126d0eeb9bd73cdd01a8e5a57a21de1879018fa409027b395261"
+  },
+  "panel_count": 5,
+  "panels": [
+    {
+      "bundle_validation": {
+        "biological_validation": "NOT_ASSESSED",
+        "configuration": {
+          "context_window": 180,
+          "max_gap": null
+        },
+        "errors": [],
+        "evidence_qc": [
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "02c56d02dd6819627d515406f739d8681436b074ca3f1c1e2c106a4e9c125530",
+              "source_tool": "SyntheticResistance",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "28128ddac9ff47dac973244d93ba1af0f84f2dd45516f455fa6944622a61da3f",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          },
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "c041e38e1c30c7cd9d749a195c2890691e08e3f23d5cdf24ad1a96e91d8a453b",
+              "source_tool": "SyntheticMobile",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "397c2c3f3b21d3936c07761a7aa7196ad5eedf123cdc38b54318c44b0e77bb7e",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          }
+        ],
+        "input_hashes": {
+          "assembly_context": "56a45563c3257acb43c0034c29060cfa27e73721063aeca645828751c0bdc304",
+          "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+          "config": "a8d1f4f31ae0f55f7cfe4dd2c4769ecac7db5bc1b71d4a55f09104b6fbb80991",
+          "roles": "8dc5ae1f47675afb2e416fdceb228817fcad9c42e366ba13ad4e352dec91e371"
+        },
+        "phenotype_prediction": "NOT_PERFORMED",
+        "schema_version": 1,
+        "scientific_hold": "HOLD",
+        "software_version": "0.1.0.dev1",
+        "valid": true,
+        "warnings": []
+      },
+      "sample_id": "LINEAR"
+    },
+    {
+      "bundle_validation": {
+        "biological_validation": "NOT_ASSESSED",
+        "configuration": {
+          "context_window": 180,
+          "max_gap": null
+        },
+        "errors": [],
+        "evidence_qc": [
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "1196b7df74439cf64c69465b45e1636edd73bfed321ea630265af0118eccd8a7",
+              "source_tool": "SyntheticMobile",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "9f9adb41a1d95433efa4e42aa22eeb8332960ea27e501bb6b37cfa4def95e360",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 2,
+              "supplied_status_counts": {
+                "observed": 2
+              }
+            },
+            "valid": true,
+            "warnings": []
+          },
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "2a8552391ea491edfa7ba90b669e17bbee0b024071f12ba65ec5c346d5b2130f",
+              "source_tool": "SyntheticResistance",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "dd039bbd2783c791c681755b44a2520c59941c72dd2f5c9dc266167236a6939d",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          }
+        ],
+        "input_hashes": {
+          "assembly_context": "42c0f52559f964e86a0da6eab778edef96ebbdd016e797bc4012d958344bb2db",
+          "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+          "config": "a8d1f4f31ae0f55f7cfe4dd2c4769ecac7db5bc1b71d4a55f09104b6fbb80991",
+          "roles": "7a5a1eb4ebf91069f50df70bb509f3d7f0d6fdebb427a9b5713c5b5e8928ddfa"
+        },
+        "phenotype_prediction": "NOT_PERFORMED",
+        "schema_version": 1,
+        "scientific_hold": "HOLD",
+        "software_version": "0.1.0.dev1",
+        "valid": true,
+        "warnings": []
+      },
+      "sample_id": "RING_MINUS"
+    },
+    {
+      "bundle_validation": {
+        "biological_validation": "NOT_ASSESSED",
+        "configuration": {
+          "context_window": 180,
+          "max_gap": null
+        },
+        "errors": [],
+        "evidence_qc": [
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "09da6099a002ddaac612589e0e0fb5d475c9c5cfedb64cbd463a380f6cccd0b4",
+              "source_tool": "SyntheticResistance",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "680c192bf1bc4f27ef69a3cdb182f6b484e37c4e3621027fbba774aad177c9a2",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          },
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "72665b719cf20cb776b22501d8ec5620a90d7b9540f9f43a11355a0ca6405bfe",
+              "source_tool": "SyntheticMobile",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 2,
+              "supplied_status_counts": {
+                "observed": 2
+              }
+            },
+            "valid": true,
+            "warnings": []
+          }
+        ],
+        "input_hashes": {
+          "assembly_context": "d7a049b4eb9b59c05ac8cf55cfab6da06a3edcb4a1894db7fcdaae76531b3dbd",
+          "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+          "config": "a8d1f4f31ae0f55f7cfe4dd2c4769ecac7db5bc1b71d4a55f09104b6fbb80991",
+          "roles": "52ca7aef7998b4a176a093f240d3913d70e5c895141ec2fc7812d95d23cf5590"
+        },
+        "phenotype_prediction": "NOT_PERFORMED",
+        "schema_version": 1,
+        "scientific_hold": "HOLD",
+        "software_version": "0.1.0.dev1",
+        "valid": true,
+        "warnings": []
+      },
+      "sample_id": "RING_PLUS"
+    },
+    {
+      "bundle_validation": {
+        "biological_validation": "NOT_ASSESSED",
+        "configuration": {
+          "context_window": 180,
+          "max_gap": null
+        },
+        "errors": [],
+        "evidence_qc": [
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "0cbc855b33627ad9eca067cf93a634c8542659db67667e90793049e508f1f47b",
+              "source_tool": "SyntheticMobile",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "5ad25b9de5ec8f04f9f735bc44390f1e96bfa74f4827983119a4645cc7aafb58",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 2,
+              "supplied_status_counts": {
+                "observed": 2
+              }
+            },
+            "valid": true,
+            "warnings": []
+          },
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "0566de76a8e17c829c88ccb02f135bdecf31d2525744a350565894f115847903",
+              "source_tool": "SyntheticResistance",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "a4e89db5412708328a335c3e10468510df5f411a8693bc61953848ac16580026",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          }
+        ],
+        "input_hashes": {
+          "assembly_context": "1c894b345a81e0657b36c36f4f5156d0b2851d0b0e52263c7c79bb42a6233d50",
+          "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+          "config": "a8d1f4f31ae0f55f7cfe4dd2c4769ecac7db5bc1b71d4a55f09104b6fbb80991",
+          "roles": "491a17591bb15de9e00bc247473aa60bf3dec1cbad4ddad52725c166fb90c4d5"
+        },
+        "phenotype_prediction": "NOT_PERFORMED",
+        "schema_version": 1,
+        "scientific_hold": "HOLD",
+        "software_version": "0.1.0.dev1",
+        "valid": true,
+        "warnings": []
+      },
+      "sample_id": "SHIFTED"
+    },
+    {
+      "bundle_validation": {
+        "biological_validation": "NOT_ASSESSED",
+        "configuration": {
+          "context_window": 180,
+          "max_gap": null
+        },
+        "errors": [],
+        "evidence_qc": [
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "54c04ff10d4ebbe4344b8812f559fdfae8e20647435b7a335c792a625eace95d",
+              "source_tool": "SyntheticResistance",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "0e7a81f9c4876d7beea8312524f4c19e5793bce65f1352b757b0caa478dda571",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "observed": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          },
+          {
+            "biological_validation": "NOT_ASSESSED",
+            "declared_provenance": {
+              "coordinate_system": "1-based-inclusive",
+              "database_version": "SYNTHETIC_NO_DATABASE",
+              "source_sha256": "5d642bbeee4ca610354142e4b462886ad757e1793bfd706d6b6154b64b007dcb",
+              "source_tool": "SyntheticMobile",
+              "source_version": "1"
+            },
+            "errors": [],
+            "input_sha256": "3e7067730ace0846dbcadb93568ddc7b1fa8e1f444b414b4401a4ea595e5e8b9",
+            "phenotype_prediction": "NOT_PERFORMED",
+            "report_schema_version": 1,
+            "scientific_hold": "HOLD",
+            "scope": "normalized_annotation_format_qc_only",
+            "software_version": "0.1.0.dev1",
+            "summary": {
+              "count_semantics": "annotation records, not physical or functional IS copies",
+              "records": 1,
+              "supplied_status_counts": {
+                "partial": 1
+              }
+            },
+            "valid": true,
+            "warnings": []
+          }
+        ],
+        "input_hashes": {
+          "assembly_context": "0d3d8ecc239c38655a0d5d848d405bd546f3a873042db73618b0bd3b757165a4",
+          "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+          "config": "a8d1f4f31ae0f55f7cfe4dd2c4769ecac7db5bc1b71d4a55f09104b6fbb80991",
+          "roles": "06d09fe9fddb8a77af4c64cb141446ddec41bfe598d42dbd7f50680a7e15f1c6"
+        },
+        "phenotype_prediction": "NOT_PERFORMED",
+        "schema_version": 1,
+        "scientific_hold": "HOLD",
+        "software_version": "0.1.0.dev1",
+        "valid": true,
+        "warnings": []
+      },
+      "sample_id": "SPLIT_VIEW"
+    }
+  ],
+  "phenotype_prediction": "NOT_PERFORMED",
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "software_version": "0.1.0.dev1",
+  "supplied_feature_records": 13,
+  "valid": true,
+  "visible_records": 13,
+  "warnings": [
+    "Anchor selection is user supplied; alignment does not establish homology or function.",
+    "Topology/boundary and annotation-to-assembly links are declarations, not independently established.",
+    "Missing/unplaced/other-contig/unsupported records are not biological absence.",
+    "No individual feature repositioning or strand reversal; clipping is a display operation only.",
+    "Circular origins are reference-coordinate seams, not assembly breaks. Split glyphs remain one evidence record; no duplicated base within a panel."
+  ]
+}

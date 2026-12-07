@@ -1,0 +1,37 @@
+{
+  "observations": [
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 60,
+      "evidence_id": "near",
+      "evidence_status": "observed",
+      "feature_kind": "IS",
+      "label": "MGE_near",
+      "sample_id": "RING_PLUS",
+      "start": 31,
+      "strand": "-",
+      "wraps_origin": false
+    },
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 930,
+      "evidence_id": "left",
+      "evidence_status": "observed",
+      "feature_kind": "IS",
+      "label": "MGE_left",
+      "sample_id": "RING_PLUS",
+      "start": 900,
+      "strand": "+",
+      "wraps_origin": false
+    }
+  ],
+  "provenance": {
+    "coordinate_system": "1-based-inclusive",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "72665b719cf20cb776b22501d8ec5620a90d7b9540f9f43a11355a0ca6405bfe",
+    "source_tool": "SyntheticMobile",
+    "source_version": "1"
+  },
+  "schema_version": 2,
+  "scientific_hold": "HOLD"
+}

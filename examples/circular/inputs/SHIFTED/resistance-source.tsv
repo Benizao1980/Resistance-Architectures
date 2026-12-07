@@ -1,0 +1,2 @@
+evidence_id	sample_id	contig_id	start	end	strand	feature_kind	label	evidence_status	wraps_origin
+anchor	SHIFTED	SYN_CONTIG	450	520	+	AMR	anchor_R	observed	False

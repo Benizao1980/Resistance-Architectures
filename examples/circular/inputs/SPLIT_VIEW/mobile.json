@@ -1,0 +1,25 @@
+{
+  "observations": [
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 350,
+      "evidence_id": "long",
+      "evidence_status": "partial",
+      "feature_kind": "IS",
+      "label": "MGE_long",
+      "sample_id": "SPLIT_VIEW",
+      "start": 650,
+      "strand": "-",
+      "wraps_origin": true
+    }
+  ],
+  "provenance": {
+    "coordinate_system": "1-based-inclusive",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "5d642bbeee4ca610354142e4b462886ad757e1793bfd706d6b6154b64b007dcb",
+    "source_tool": "SyntheticMobile",
+    "source_version": "1"
+  },
+  "schema_version": 2,
+  "scientific_hold": "HOLD"
+}

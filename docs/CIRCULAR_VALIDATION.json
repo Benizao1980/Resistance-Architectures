@@ -1,0 +1,25 @@
+{
+  "scope": "synthetic circular coordinate software only",
+  "base_commit": "f1507923c87b1beb204ad64853cb7c2622f8f846",
+  "branch": "codex/resistarch-circular-geometry-20261207",
+  "tests_passed": 183,
+  "literal_coordinate_cases": 13,
+  "independent_base_set_pair_cases": 2401,
+  "display_base_cases": 1331,
+  "checks": [
+    "schema1 strictness and schema2 explicit wraps",
+    "native endpoints/strands retained",
+    "closed circular topology consistency",
+    "two directional gaps and equal-arc direction ambiguity",
+    "overlap/containment and whole-circle intervals",
+    "unknown/mixed/cross-contig states",
+    "reference-origin marking and fragment counts",
+    "determinism and input preservation",
+    "old linear comparison products byte-identical",
+    "old linear pair snapshots byte-identical",
+    "actual 180mm synthetic SVGs inspected"
+  ],
+  "frozen_candidate": "86601005e9140afc309486ad198096f2db941bd6 unchanged",
+  "empirical_spatial_validation": "NOT_PERFORMED; issue18 open and execution-gated",
+  "release_zenodo_doi_work": "SUSPENDED"
+}

@@ -1,4 +1,19 @@
-# Normalized annotation evidence — schema 1
+# Normalized annotation evidence — schemas 1 and 2
+
+Schema 1 remains unchanged. Opt-in **schema 2** adds a required boolean
+`wraps_origin` to every observation. A located interval with `start > end` is
+accepted only with `wraps_origin: true`; `start <= end` requires false. Unlocated
+records require false. Standalone QC cannot establish assembly topology/closure
+or endpoint bounds. Spatial/comparative workflows additionally require matching,
+hash-verified assembly context, bounded endpoints and explicitly declared
+`circular` / `known_closed` topology for wrapped records. Neither endpoint nor
+strand is swapped. No adapter silently creates wraps from reversed endpoints.
+The existing AMRFinderPlus importer continues to produce schema 1 only.
+
+[Working circular example and coordinate conventions](CIRCULAR_COORDINATES.md).
+
+## Schema 1 — backwards-compatible contract
+
 
 `resistarch inspect` accepts one explicitly named local UTF-8 JSON file. This is a
 normalized format, **not** direct ISMapper/ISEScan/ISseeker/MobileElementFinder/
