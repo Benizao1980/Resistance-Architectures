@@ -87,6 +87,8 @@ def run(output):
     gd.draw(format='linear',pagesize=(180*mm,85*mm),fragments=1,start=0,end=1000,track_size=.55)
     gd.write(str(output/'genomediagram.svg'),'SVG')
     gv.set_scale_bar();fig=gv.plotfig(fast_render=False);fig.savefig(output/'pygenomeviz.svg',format='svg',metadata={'Date':None},bbox_inches='tight')
+    svg=output/'pygenomeviz.svg'
+    svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
     with (output/'coordinates.tsv').open('w',newline='') as handle:
         writer=csv.DictWriter(handle,fieldnames=['tool','sample','evidence_id','start','end','strand'],delimiter='\t',lineterminator='\n');writer.writeheader();writer.writerows(coordinate_rows)
     summary.update(selected_features=selected,coordinate_check_count=len(summary['input_coordinate_checks']),

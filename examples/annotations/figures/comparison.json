@@ -6,7 +6,7 @@
   "empirical_validation": "NOT_PERFORMED",
   "figure_sha256": {
     "genomediagram.svg": "704c43a690b4f1d6fadc16f1e926d7e27415a2282d6fa89fae628d0c6e9e7ccd",
-    "pygenomeviz.svg": "7ae51aec70fd5e8a1282e11dc72f0b0bdc7b013208f540c244d8a6048b24e002",
+    "pygenomeviz.svg": "a53a754f9f8330a6d0c3c5725b74e14958c79fe76412275c51833d5810e1e93f",
     "resistarch-native.svg": "6da600fdebe3d77f0cb3f0336bb89edb01de67bb1dd6b89e36fe7108865a54f5"
   },
   "input_coordinate_checks": [
