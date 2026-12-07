@@ -5,9 +5,11 @@
   "coordinate_conventions": "source GenBank1-based; Biopython/visualizer objects0-based-half-open; ResistArch1-based-inclusive; original circular parts retained",
   "empirical_validation": "NOT_PERFORMED",
   "figure_sha256": {
-    "genomediagram.svg": "704c43a690b4f1d6fadc16f1e926d7e27415a2282d6fa89fae628d0c6e9e7ccd",
-    "pygenomeviz.svg": "a53a754f9f8330a6d0c3c5725b74e14958c79fe76412275c51833d5810e1e93f",
-    "resistarch-native.svg": "6da600fdebe3d77f0cb3f0336bb89edb01de67bb1dd6b89e36fe7108865a54f5"
+    "comparison/neighbourhoods.svg": "5e6aea48dfde7b47c8eb42bdd59b93b2539268b7590349a19e461774bd933d3a",
+    "genomediagram.svg": "14cc94f46ebc9e59fafe9a49a677ab1e995e23a9df59fd19a84b7fce48f2cedd",
+    "pygenomeviz.svg": "a8948cad6b449f71ee2dbbf8d78a05c589baca121fdaa818a6d7b66c9754b68f",
+    "resistarch-native.svg": "99c5c38dac500da13ebf207e72111c1c66f3b907177165f89c9413c8d051ab17",
+    "side-by-side.svg": "7cc059cea9ddf2c6e09639f6c79909dd10eb36dc666f0e9607e5d225d9cf82cf"
   },
   "input_coordinate_checks": [
     {

@@ -51,6 +51,12 @@ def main(argv=None):
             parser.exit(2,f'Cannot create new annotation outputs ({type(exc).__name__}).\n')
         print(('PASS' if receipt['valid'] else 'FAIL')+' — standard annotation import only; no caller or biological interpretation.')
         for error in receipt['errors']:print(error)
+        if receipt['valid']:
+            print(f"Imported {receipt['feature_records']} feature records; {receipt['normalized_records']} spatial records; {receipt['unresolved_locations']} unresolved locations.")
+            print(f"Inspect {Path(output)/'inventory.json'} and {Path(output)/'receipt.json'}.")
+            for warning in receipt['warnings']:print('Warning: '+warning)
+            if args.role_map is None:
+                print('For spatial analysis, review role-map-template.json, assign only evidence-supported roles, then reimport with --role-map into a new directory.')
         return 0 if receipt['valid'] else 1
     if args.command == 'compare':
         from .comparative import write_comparison

@@ -1,99 +1,95 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE svg
-  PUBLIC '-//W3C//DTD SVG 1.0//EN'
-  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
-<svg width="510.236220472441" height="240.9448818897638" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 240" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
-	<title>...</title>
-	<desc>...</desc>
-	<clipPath id="clip">
-		<rect x="0" y="0" width="510.236220472441" height="240.9448818897638"/>
-	</clipPath>
-	<g id="group" transform="scale(1,-1) translate(0,-240)" style="clip-path: url(#clip)">
-		<g transform="">
-			<polygon points="25.51181 44.84587, 484.2657 44.84587, 484.2657 98.51634, 25.51181 98.51634" style="stroke: rgb(96%,96%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
-			<polygon points="25.51181 142.4285, 484.2657 142.4285, 484.2657 196.099, 25.51181 196.099" style="stroke: rgb(96%,96%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,96%,96%); fill-rule: evenodd;"/>
-			<polygon points="71.3872 90.46577, 103.845 90.46577, 103.845 98.51634, 117.2626 85.09872, 103.845 71.6811, 103.845 79.73167, 71.3872 79.73167" style="stroke: rgb(14%,48%,54%); stroke-linecap: round; stroke-width: 1; fill: rgb(14%,48%,54%); fill-rule: evenodd;"/>
-			<polygon points="460.8692 90.46577, 470.848 90.46577, 470.848 98.51634, 484.2657 85.09872, 470.848 71.6811, 470.848 79.73167, 460.8692 79.73167" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;"/>
-			<polygon points="25.51181 90.46577, 25.51181 98.51634, 34.68689 85.09872, 25.51181 71.6811, 25.51181 79.73167" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;"/>
-			<polygon points="71.3872 188.0484, 103.845 188.0484, 103.845 196.099, 117.2626 182.6814, 103.845 169.2638, 103.845 177.3144, 71.3872 177.3144" style="stroke: rgb(14%,48%,54%); stroke-linecap: round; stroke-width: 1; fill: rgb(14%,48%,54%); fill-rule: evenodd;"/>
-			<polygon points="209.0133 161.2132, 176.5556 161.2132, 176.5556 169.2638, 163.138 155.8462, 176.5556 142.4285, 176.5556 150.4791, 209.0133 150.4791" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;"/>
-			<path d="M 484.265656,44.845866 L 484.265656,98.516339 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 25.511811,71.681102 L 484.265656,71.681102 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 25.511811,44.845866 L 25.511811,98.516339 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 117.26258,71.681102 L 117.26258,85.09872 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 209.013349,71.681102 L 209.013349,85.09872 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 300.764118,71.681102 L 300.764118,85.09872 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 392.514887,71.681102 L 392.514887,85.09872 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 71.387195,71.681102 L 71.387195,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 117.26258,71.681102 L 117.26258,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 163.137964,71.681102 L 163.137964,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 209.013349,71.681102 L 209.013349,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 254.888733,71.681102 L 254.888733,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 300.764118,71.681102 L 300.764118,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 346.639502,71.681102 L 346.639502,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 392.514887,71.681102 L 392.514887,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 438.390271,71.681102 L 438.390271,79.731673 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 484.265656,142.428543 L 484.265656,196.099016 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 25.511811,169.26378 L 484.265656,169.26378 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 25.511811,142.428543 L 25.511811,196.099016 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 117.26258,169.26378 L 117.26258,182.681398 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 209.013349,169.26378 L 209.013349,182.681398 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 300.764118,169.26378 L 300.764118,182.681398 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 392.514887,169.26378 L 392.514887,182.681398 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 71.387195,169.26378 L 71.387195,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 117.26258,169.26378 L 117.26258,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 163.137964,169.26378 L 163.137964,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 209.013349,169.26378 L 209.013349,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 254.888733,169.26378 L 254.888733,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 300.764118,169.26378 L 300.764118,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 346.639502,169.26378 L 346.639502,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 392.514887,169.26378 L 392.514887,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<path d="M 438.390271,169.26378 L 438.390271,177.31435 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,117.26258,85.09872)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">200</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,209.013349,85.09872)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">400</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,300.764118,85.09872)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">600</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,392.514887,85.09872)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">800</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,117.26258,182.681398)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">200</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,209.013349,182.681398)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">400</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,300.764118,182.681398)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">600</text>
-			</g>
-			<g transform=" matrix(0.707107,0.707107,-0.707107,0.707107,392.514887,182.681398)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 6px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">800</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,71.387195,98.516339)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">alpha</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,460.86921,98.516339)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">wrap_plus</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,25.511811,98.516339)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">wrap_plus</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,71.387195,196.099016)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">alpha</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,163.137964,196.099016)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 7px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">generic beta</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,25,44.845866)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(60%,60%,60%); stroke:none;" transform="translate(0,0) scale(1,-1)">circular / source axis</text>
-			</g>
-			<g transform=" matrix(1,0,-0,1,25,142.428543)">
-				<text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(60%,60%,60%); stroke:none;" transform="translate(0,0) scale(1,-1)">linear / source axis</text>
-			</g>
-		</g>
-	</g>
-</svg>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="510.236220472441" height="184.25196850393704" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 184" version="1.0" fill-rule="evenodd">
+	<ns0:rect width="100%" height="100%" fill="white" /><ns0:title>...</ns0:title>
+	<ns0:desc>...</ns0:desc>
+	<ns0:clipPath id="clip">
+		<ns0:rect x="0" y="0" width="510.236220472441" height="184.25196850393704" />
+	</ns0:clipPath>
+	<ns0:g id="group" transform="scale(1,-1) translate(0,-184)" style="clip-path: url(#clip)">
+		<ns0:g transform="">
+			<ns0:polygon points="25.51181 34.2939, 484.2657 34.2939, 484.2657 75.33602, 25.51181 75.33602" style="stroke: rgb(96%,96%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,96%,96%); fill-rule: evenodd;" />
+			<ns0:polygon points="25.51181 108.9159, 484.2657 108.9159, 484.2657 149.9581, 25.51181 149.9581" style="stroke: rgb(96%,96%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,96%,96%); fill-rule: evenodd;" />
+			<ns0:polygon points="71.3872 69.1797, 107.002 69.1797, 107.002 75.33602, 117.2626 65.07549, 107.002 54.81496, 107.002 60.97128, 71.3872 60.97128" style="stroke: rgb(14%,48%,54%); stroke-linecap: round; stroke-width: 1; fill: rgb(14%,48%,54%); fill-rule: evenodd;" />
+			<ns0:polygon points="209.0133 48.65864, 173.3985 48.65864, 173.3985 54.81496, 163.138 44.55443, 173.3985 34.2939, 173.3985 40.45022, 209.0133 40.45022" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;" />
+			<ns0:polygon points="71.3872 143.8018, 107.002 143.8018, 107.002 149.9581, 117.2626 139.6975, 107.002 129.437, 107.002 135.5933, 71.3872 135.5933" style="stroke: rgb(14%,48%,54%); stroke-linecap: round; stroke-width: 1; fill: rgb(14%,48%,54%); fill-rule: evenodd;" />
+			<ns0:polygon points="460.8692 143.8018, 474.0051 143.8018, 474.0051 149.9581, 484.2657 139.6975, 474.0051 129.437, 474.0051 135.5933, 460.8692 135.5933" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;" />
+			<ns0:polygon points="25.51181 143.8018, 25.51181 149.9581, 34.68689 139.6975, 25.51181 129.437, 25.51181 135.5933" style="stroke: rgb(53%,42%,65%); stroke-linecap: round; stroke-width: 1; fill: rgb(53%,42%,65%); fill-rule: evenodd;" />
+			<ns0:path d="M 484.265656,34.293898 L 484.265656,75.336024 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 25.511811,54.814961 L 484.265656,54.814961 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 25.511811,34.293898 L 25.511811,75.336024 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 117.26258,54.814961 L 117.26258,65.075492 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 209.013349,54.814961 L 209.013349,65.075492 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 300.764118,54.814961 L 300.764118,65.075492 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 392.514887,54.814961 L 392.514887,65.075492 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 71.387195,54.814961 L 71.387195,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 117.26258,54.814961 L 117.26258,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 163.137964,54.814961 L 163.137964,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 209.013349,54.814961 L 209.013349,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 254.888733,54.814961 L 254.888733,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 300.764118,54.814961 L 300.764118,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 346.639502,54.814961 L 346.639502,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 392.514887,54.814961 L 392.514887,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 438.390271,54.814961 L 438.390271,60.97128 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 484.265656,108.915945 L 484.265656,149.958071 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 25.511811,129.437008 L 484.265656,129.437008 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 25.511811,108.915945 L 25.511811,149.958071 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 117.26258,129.437008 L 117.26258,139.697539 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 209.013349,129.437008 L 209.013349,139.697539 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 300.764118,129.437008 L 300.764118,139.697539 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 392.514887,129.437008 L 392.514887,139.697539 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 71.387195,129.437008 L 71.387195,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 117.26258,129.437008 L 117.26258,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 163.137964,129.437008 L 163.137964,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 209.013349,129.437008 L 209.013349,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 254.888733,129.437008 L 254.888733,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 300.764118,129.437008 L 300.764118,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 346.639502,129.437008 L 346.639502,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 392.514887,129.437008 L 392.514887,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:path d="M 438.390271,129.437008 L 438.390271,135.593327 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;" />
+			<ns0:g transform=" matrix(1,0,-0,1,117.26258,65.075492)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">200</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,209.013349,65.075492)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">400</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,300.764118,65.075492)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">600</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,392.514887,65.075492)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">800</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,117.26258,139.697539)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">200</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,209.013349,139.697539)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">400</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,300.764118,139.697539)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">600</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,392.514887,139.697539)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">800</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,71.387195,75.336024)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">alpha</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,163.137964,75.336024)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">B</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,71.387195,149.958071)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">alpha</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,460.86921,149.958071)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">wrap_plus</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,25.511811,149.958071)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,0) scale(1,-1)">wrap_plus</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,25,34.293898)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 9px;fill: rgb(14%,19%,21%); stroke:none;" transform="translate(0,0) scale(1,-1)">linear</ns0:text>
+			</ns0:g>
+			<ns0:g transform=" matrix(1,0,-0,1,25,108.915945)">
+				<ns0:text x="0" y="0" style="font-family: Helvetica; font-size: 9px;fill: rgb(14%,19%,21%); stroke:none;" transform="translate(0,0) scale(1,-1)">circular</ns0:text>
+			</ns0:g>
+		</ns0:g>
+	</ns0:g>
+</ns0:svg>

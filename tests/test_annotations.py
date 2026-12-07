@@ -147,6 +147,8 @@ def test_no_amrfinder_mobile_role_and_no_output_overwrite(bundle,tmp_path):
     assert not import_annotations(**args)[1]['valid']
     args=[sys.executable,'-m','resistarch','import-annotations','--input',str(bundle/'circular/annotations.gb'),'--format','genbank','--sample-id','S','--assembly-id','SYN','--output-dir',str(tmp_path/'out')]
     run=subprocess.run(args,cwd=tmp_path,capture_output=True,text=True);assert run.returncode==0,run.stdout+run.stderr
+    assert 'Imported 7 feature records; 6 spatial records; 0 unresolved locations.' in run.stdout
+    assert 'role-map-template.json' in run.stdout and 'provenance is incomplete' in run.stdout
     assert subprocess.run(args,cwd=tmp_path,capture_output=True).returncode==2
 
 

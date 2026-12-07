@@ -59,6 +59,15 @@ Observed means an imported coordinate-bearing annotation record, not confirmed
 biological presence or function. GFF3 partial declarations remain partial;
 unsupported locations remain not-assessed.
 
+## The simplest input choice
+
+If you already have a sequence-containing GenBank file, start with the single-file
+command above. GFF3 needs the matching FASTA as a second file. You do not need to
+prepare evidence JSON, contig-length tables or context JSON manually: the importer
+creates them. First inspect the catalogue; only assign roles if you need spatial
+analysis and have supporting evidence. Unknown caller/database versions can remain
+unknown; topology must never be guessed.
+
 ## Preparing a spatial comparison
 
 1. Import once and inspect `inventory.json`, `receipt.json` and `role-map-template.json`.
@@ -109,9 +118,18 @@ synthetic checks do not validate biological detection or real-data spatial accur
 - Eight selected format/feature coordinate checks passed in the viewer comparison.
   SVGs were visually inspected for readability and origin-fragment presentation.
   This is an input/location-object audit, not independent viewer pixel verification.
-- Existing hosted Python 3.10/3.12/3.14 checks are preserved. Optional parser tests
-  explicitly skip if extras are missing. The connected OAuth credential lacks
-  workflow-write scope; a maintainer must apply
-  `docs/ci/annotation-extras.patch` to install extras after wheel installation.
-  Until then hosted success covers the core suite, not these parser checks.
+- Hosted parser-inclusive Python 3.10/3.12/3.14 runs at `4ac7791` each passed
+  **213/213 tests**, with Biopython 1.88 and gffutils 0.14 installed. The actual
+  logs confirm execution, not a skipped parser module.
   No new caller execution or empirical assessment was performed.
+
+## Integration review update
+
+The maintainer corrected the workflow at `4ac7791`; hosted parser testing is now
+active and verified. `docs/ci/tests.yml.example` mirrors the corrected structure.
+`docs/ci/annotation-extras.patch` is the historical repair diff for the superseded
+`0be1dc2` edit; it is already applied and must not be reapplied.
+The four SVGs have been reviewed together and refined; see the example review table.
+No annotation evidence or interval geometry changed. The importer now prints record
+counts, incomplete-provenance warnings, catalogue paths and the next role-template
+step. The targeted installed-wheel parser/CLI tests pass 30/30 after that change.
