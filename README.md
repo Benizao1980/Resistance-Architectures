@@ -12,7 +12,7 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 
 ## What does it do?
 
-- Imports existing coordinate-bearing AMRFinderPlus 4.2.7 annotation tables.
+- Imports existing AMRFinderPlus tables, GenBank and GFF3 annotations.
 - Checks input hashes, contig identifiers and coordinate bounds.
 - Aligns neighbourhoods across isolates at explicitly selected anchors, with one genomic scale.
 - Keeps partial, ambiguous and unresolved evidence visible rather than treating it as absence.
@@ -37,6 +37,11 @@ The implemented linear/declared-circular workflow describes distance, orientatio
 *Five invented isolates aligned at selected anchor starts. Native strands are retained;
 hatching marks unavailable assembly context, dashed features uncertain evidence and
 slashes display clipping. These are annotation comparisons, not inferred homology or mechanisms.*
+
+Standard annotation files can be imported offline with the optional
+`annotations` dependencies. Native coordinates, strands and source qualifiers
+are retained; biological roles require explicit evidence.
+[Import guide and working synthetic viewer comparison](docs/ANNOTATION_INTEROPERABILITY.md).
 
 ## What has been checked?
 

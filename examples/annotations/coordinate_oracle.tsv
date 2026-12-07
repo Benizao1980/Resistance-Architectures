@@ -1,0 +1,10 @@
+topology	evidence_id	start	end	strand	wraps_origin
+linear	ann000002	101	200	+	False
+linear	ann000003	301	400	-	False
+linear	ann000004	401	450	+	False
+linear	ann000005	900	950	+	False
+circular	ann000002	101	200	+	False
+circular	ann000003	301	400	-	False
+circular	ann000004	401	450	+	False
+circular	ann000005	950	20	+	True
+circular	ann000006	980	10	-	True

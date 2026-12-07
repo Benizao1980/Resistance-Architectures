@@ -10,3 +10,4 @@ recursive-include examples *.fna
 recursive-include examples *.md
 recursive-include evaluation *.tsv
 recursive-include examples/circular *.py
+recursive-include examples/annotations *.py *.gb *.gff3 *.txt

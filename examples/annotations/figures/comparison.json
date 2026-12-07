@@ -1,0 +1,81 @@
+{
+  "alignment_or_annotation_callers": "NOT_RUN",
+  "compound_display": "GenomeDiagram native CompoundLocation parts; pyGenomeViz public add_features on copied original simple parts with explicit part labels; no exon/intron model, no alignment links",
+  "coordinate_check_count": 8,
+  "coordinate_conventions": "source GenBank1-based; Biopython/visualizer objects0-based-half-open; ResistArch1-based-inclusive; original circular parts retained",
+  "empirical_validation": "NOT_PERFORMED",
+  "figure_sha256": {
+    "genomediagram.svg": "704c43a690b4f1d6fadc16f1e926d7e27415a2282d6fa89fae628d0c6e9e7ccd",
+    "pygenomeviz.svg": "7ae51aec70fd5e8a1282e11dc72f0b0bdc7b013208f540c244d8a6048b24e002",
+    "resistarch-native.svg": "6da600fdebe3d77f0cb3f0336bb89edb01de67bb1dd6b89e36fe7108865a54f5"
+  },
+  "input_coordinate_checks": [
+    {
+      "agreement": true,
+      "evidence_id": "ann000002",
+      "format": "genbank",
+      "sample": "SYN_LINEAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000003",
+      "format": "genbank",
+      "sample": "SYN_LINEAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000002",
+      "format": "gff3",
+      "sample": "SYN_LINEAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000003",
+      "format": "gff3",
+      "sample": "SYN_LINEAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000002",
+      "format": "genbank",
+      "sample": "SYN_CIRCULAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000005",
+      "format": "genbank",
+      "sample": "SYN_CIRCULAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000002",
+      "format": "gff3",
+      "sample": "SYN_CIRCULAR"
+    },
+    {
+      "agreement": true,
+      "evidence_id": "ann000005",
+      "format": "gff3",
+      "sample": "SYN_CIRCULAR"
+    }
+  ],
+  "scope": "generic synthetic annotation interoperability only",
+  "scope_limits": "input/location-object audit and visual inspection; not external-renderer pixel equivalence, independent empirical validation or annotation correctness",
+  "selected_features": {
+    "SYN_CIRCULAR": [
+      "ann000002",
+      "ann000005"
+    ],
+    "SYN_LINEAR": [
+      "ann000002",
+      "ann000003"
+    ]
+  },
+  "versions": {
+    "biopython": "1.88",
+    "gffutils": "0.14",
+    "matplotlib": "3.11.2",
+    "pygenomeviz": "1.7.0",
+    "reportlab": "5.1.3"
+  }
+}
