@@ -20,6 +20,10 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 
 The implemented linear/declared-circular workflow describes distance, orientation, adjacency and overlap between supplied resistance and mobile-element annotations, while retaining boundary uncertainty. It requires separate mobile-element evidence; AMRFinderPlus annotations alone are not mobile-element calls.
 
+![Conceptual diagram showing an origin-spanning annotation on a closed circular replicon and two fragments on its native coordinate axis](docs/images/circular-coordinate-concept.svg)
+
+*Circular coordinate representation. The reference origin is not an assembly break; two display fragments represent one annotation. Conceptual illustration, not empirical data or software output.*
+
 ![Synthetic reporting example showing observed, partial, ambiguous and not-assessed annotation records](docs/images/synthetic-inventory.svg)
 
 *Synthetic reporting example, not real isolate data.*
