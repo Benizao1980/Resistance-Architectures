@@ -2,6 +2,8 @@
 from pathlib import Path
 import csv,hashlib,json,shutil,subprocess,sys
 import pytest
+pytest.importorskip("Bio", reason="optional annotation parser tests require resistarch[annotations]")
+pytest.importorskip("gffutils", reason="optional annotation parser tests require resistarch[annotations]")
 from resistarch.annotations import import_annotations,write_annotations
 from resistarch.spatial import load_bundle,characterise
 from resistarch.evidence import inspect_bytes

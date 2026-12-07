@@ -109,5 +109,9 @@ synthetic checks do not validate biological detection or real-data spatial accur
 - Eight selected format/feature coordinate checks passed in the viewer comparison.
   SVGs were visually inspected for readability and origin-fragment presentation.
   This is an input/location-object audit, not independent viewer pixel verification.
-- Hosted Python 3.10/3.12/3.14 checks are configured; consult the draft PR for their
-  actual status. No new caller execution or empirical assessment was performed.
+- Existing hosted Python 3.10/3.12/3.14 checks are preserved. Optional parser tests
+  explicitly skip if extras are missing. The connected OAuth credential lacks
+  workflow-write scope; a maintainer must apply
+  `docs/ci/annotation-extras.patch` to install extras after wheel installation.
+  Until then hosted success covers the core suite, not these parser checks.
+  No new caller execution or empirical assessment was performed.
