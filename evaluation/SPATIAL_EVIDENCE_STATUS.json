@@ -1,0 +1,49 @@
+{
+  "scope": "metadata/format review only; no datasets acquired or analysed",
+  "cases_admitted": 0,
+  "empirical_spatial_execution": "NOT_PERFORMED",
+  "figure_readability_on_real_evidence": "NOT_ASSESSED",
+  "permissions": "NOT_CONFIRMED",
+  "coordinate_oracle": "NOT_SUPPLIED",
+  "primary_review": "NOT_SUPPLIED",
+  "second_review": "NOT_SUPPLIED",
+  "prior_import_reporting_approval_extended": false,
+  "resources": [
+    {
+      "name": "Existing saved AMRFinderPlus outputs and first_reference_inputs_20261201.json",
+      "status": "NOT_A_COMPLETE_SPATIAL_BUNDLE",
+      "gap": "no separate approved MGE interval artifact; no new spatial permission/oracle; original assessment frozen"
+    },
+    {
+      "name": "GenBank/RefSeq/INSDC reference feature annotation",
+      "status": "POTENTIALLY_ADMISSIBLE_NOT_VERIFIED",
+      "sources": [
+        "https://www.insdc.org/submitting-standards/feature-table/",
+        "https://www.ncbi.nlm.nih.gov/genbank/about/",
+        "https://www.ncbi.nlm.nih.gov/nuccore/NC_016846.1"
+      ],
+      "access_failure": "nucleotide record returned browser challenge; exact feature presence/record bytes not verified",
+      "gap": "need saved versioned native mobile_element interval artifact, assembly/origin match, hashes and permissions/review"
+    },
+    {
+      "name": "HS11286 publication and ICEberg resource description",
+      "status": "LEAD_ONLY_NOT_AN_ORACLE",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3302456/",
+        "https://pubmed.ncbi.nlm.nih.gov/22009673/"
+      ],
+      "gap": "published accessions/element descriptions do not supply this case's frozen native interval export or approved coordinate oracle; current database record/version and data terms not verified"
+    },
+    {
+      "name": "ISfinder",
+      "status": "INSUFFICIENT_ALONE_RIGHTS_GATE",
+      "sources": [
+        "https://isfinder.biotoul.fr/about.php",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1347377/"
+      ],
+      "gap": "element reference is not a verified genome-specific interval; database download/redistribution restricted; no download or mapping performed"
+    }
+  ],
+  "no_caller_screening_or_import_reporting_rerun": true,
+  "release_zenodo_doi_work": "SUSPENDED"
+}
