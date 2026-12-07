@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="79.56mm" viewBox="0 0 1000 442" data-bp-scale="0.800000000000">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#263238">
+<text x="24" y="30" font-size="23">Supplied annotation coordinates and topology</text>
+<text x="24" y="55" font-size="14">Native strands retained · one bp scale · circle ends join at reference origin</text>
+<text x="24" y="78" font-size="14">Teal: resistance · purple: mobile evidence · gold: origin seam, not assembly break</text>
+<text x="24" y="112" font-size="15">SYN_CIRCULAR · declared closed circle · separated · gap 80 bp</text>
+<path d="M120 206H920.0000" stroke="#63747c"/>
+<path d="M120.0000 122V206" stroke="#b18b35" stroke-dasharray="2 3"/>
+<path d="M920.0000 122V206" stroke="#b18b35" stroke-dasharray="2 3"/>
+<text x="120" y="224" font-size="12">1</text>
+<text x="920.0000" y="224" text-anchor="end" font-size="12">1000 bp</text>
+<polygon points="200.0000,130.0000 272.0000,130.0000 280.0000,142.0000 272.0000,154.0000 200.0000,154.0000" fill="#247b8a" stroke="#247b8a" data-role="resistance" data-segment-start="101" data-segment-end="200" data-native-start="101" data-native-end="200" data-strand="+"><title>alpha; native 101..200; strand +</title></polygon>
+<polygon points="879.2000,165.0000 920.0000,165.0000 920.0000,189.0000 879.2000,189.0000" fill="#896ca7" stroke="#896ca7" data-role="mobile" data-segment-start="950" data-segment-end="1000" data-native-start="950" data-native-end="20" data-strand="+"><title>wrap_plus; native 950..20; strand +</title></polygon>
+<polygon points="120.0000,165.0000 130.6667,165.0000 136.0000,177.0000 130.6667,189.0000 120.0000,189.0000" fill="#896ca7" stroke="#896ca7" data-role="mobile" data-segment-start="1" data-segment-end="20" data-native-start="950" data-native-end="20" data-strand="+"><title>wrap_plus; native 950..20; strand +</title></polygon>
+<text x="120" y="247" font-size="12">R 101..200 (+); M 950..20 (+); arc: counterclockwise</text>
+<text x="24" y="270" font-size="15">SYN_LINEAR · linear contig · separated · gap 100 bp</text>
+<path d="M120 364H920.0000" stroke="#63747c"/>
+<text x="120" y="382" font-size="12">1</text>
+<text x="920.0000" y="382" text-anchor="end" font-size="12">1000 bp</text>
+<polygon points="200.0000,288.0000 272.0000,288.0000 280.0000,300.0000 272.0000,312.0000 200.0000,312.0000" fill="#247b8a" stroke="#247b8a" data-role="resistance" data-segment-start="101" data-segment-end="200" data-native-start="101" data-native-end="200" data-strand="+"><title>alpha; native 101..200; strand +</title></polygon>
+<polygon points="368.0000,323.0000 440.0000,323.0000 440.0000,347.0000 368.0000,347.0000 360.0000,335.0000" fill="#896ca7" stroke="#896ca7" data-role="mobile" data-segment-start="301" data-segment-end="400" data-native-start="301" data-native-end="400" data-strand="-"><title>B; native 301..400; strand -</title></polygon>
+<text x="120" y="405" font-size="12">R 101..200 (+); M 301..400 (-); arc: linear</text>
+</g></svg>

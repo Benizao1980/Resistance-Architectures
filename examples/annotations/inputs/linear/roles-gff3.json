@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "annotation_sha256": "4d2e48b9998dd520941b7f9d1a5f5616f79f9b30af869436b8f233dfe3f804be",
+  "assembly_sha256": "b7763e8a717a0f98f16690c5875ebcb6dc425f4727bf8c34d5461561b4fb0b2c",
+  "assignments": {
+    "ann000002": {
+      "role": "resistance_determinant",
+      "provenance": "Explicit synthetic anchor role; not biological evidence"
+    },
+    "ann000003": {
+      "role": "mobile_element",
+      "provenance": "Explicit synthetic comparison role; not biological evidence"
+    },
+    "ann000005": {
+      "role": "mobile_element",
+      "provenance": "Explicit synthetic comparison role; not biological evidence"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+##gff-version 3
+##sequence-region SYN_CIRCULAR.1 1 1000
+SYN_CIRCULAR.1	Synthetic	region	1	1000	.	+	.	ID=region;Is_circular=true
+SYN_CIRCULAR.1	Synthetic	gene	101	200	.	+	.	ID=A;Name=alpha;Note=first%20note,second%20note
+SYN_CIRCULAR.1	Synthetic	CDS	301	400	.	-	1	ID=B;Parent=gene_B;Name=generic%20beta;Dbxref=SYN:1,SYN:2
+SYN_CIRCULAR.1	Synthetic	misc_feature	401	450	.	+	.	ID=C;Name=gamma;Note=semi%3B%20comma%2C%20equals%3D%20and%20spaces
+SYN_CIRCULAR.1	Synthetic	misc_feature	950	1020	.	+	.	ID=W;Name=wrap_plus
+SYN_CIRCULAR.1	Synthetic	misc_feature	980	1010	.	-	.	ID=V;Name=wrap_minus
+SYN_CIRCULAR.1	Synthetic	gene	301	400	.	-	.	ID=gene_B;Name=beta;locus_tag=B
