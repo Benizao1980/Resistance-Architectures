@@ -1,0 +1,14 @@
+case	length	a_start	a_end	a_strand	b_start	b_end	b_strand	overlap_bp	gap_bp	clockwise_gap_bp	counterclockwise_gap_bp	shortest_arc_direction	resistance_contains_mobile	mobile_contains_resistance	relative_position
+across_origin	1000	950	20	+	31	60	-	0	10	10	889	clockwise	False	False	downstream_by_coordinates
+reverse_anchor	1000	950	20	-	31	60	+	0	10	10	889	clockwise	False	False	upstream_by_coordinates
+counterclockwise	1000	950	20	+	900	930	+	0	19	879	19	counterclockwise	False	False	upstream_by_coordinates
+overlap_at_origin	1000	980	20	+	10	40	+	11	0			overlap	False	False	unresolved
+wrapped_containment	1000	980	40	+	990	10	-	21	0			overlap	True	False	unresolved
+two_overlap_components	10	8	4	+	3	9	+	4	0			overlap	False	False	unresolved
+shorter_back_arc	1000	100	199	+	700	749	-	0	350	500	350	counterclockwise	False	False	upstream_by_coordinates
+equal_arcs	1000	1	10	+	501	510	-	0	490	490	490	equal_arcs	False	False	ambiguous_equal_arcs
+origin_adjacency	1000	990	1000	+	1	9	-	0	0	0	980	clockwise	False	False	downstream_by_coordinates
+single_base_at_seam	1000	1000	1000	+	1	1	+	0	0	0	998	clockwise	False	False	downstream_by_coordinates
+whole_circle	1000	1	1000	+	123	150	-	28	0			overlap	True	False	unresolved
+wrapped_whole_circle	1000	2	1	+	123	150	-	28	0			overlap	True	False	unresolved
+split_display	1000	500	520	+	650	350	-	0	129	129	149	clockwise	False	False	downstream_by_coordinates

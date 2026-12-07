@@ -1,0 +1,25 @@
+{
+  "observations": [
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 520,
+      "evidence_id": "anchor",
+      "evidence_status": "observed",
+      "feature_kind": "AMR",
+      "label": "anchor_R",
+      "sample_id": "SHIFTED",
+      "start": 450,
+      "strand": "+",
+      "wraps_origin": false
+    }
+  ],
+  "provenance": {
+    "coordinate_system": "1-based-inclusive",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "0566de76a8e17c829c88ccb02f135bdecf31d2525744a350565894f115847903",
+    "source_tool": "SyntheticResistance",
+    "source_version": "1"
+  },
+  "schema_version": 2,
+  "scientific_hold": "HOLD"
+}

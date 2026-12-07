@@ -1,14 +1,19 @@
-"""Explicit-anchor comparative views of supplied linear annotation evidence."""
+"""Explicit-anchor comparative views of declared linear/circular annotation evidence."""
 from pathlib import Path
 import hashlib
 import json
+import textwrap
 from xml.sax.saxutils import escape
 from . import __version__
 from .spatial import load_bundle, geometry, _json
 from .reporting import _tsv
+from .circular import display_fragments
 
 FEATURE_FIELDS=['sample_id','assembly_accession_version','assembly_sha256','contig_id','source_sha256','evidence_id','label','role','evidence_status','native_start','native_end','native_strand','anchor_source_sha256','anchor_evidence_id','anchor_native_start','offset_start','offset_end','display_start','display_end','clipped_left','clipped_right','view_state','relationship','gap_bp','overlap_bp','relative_position','orientation']
 PANEL_FIELDS=['sample_id','anchor_evidence_id','anchor_source_sha256','anchor_label','anchor_native_start','anchor_native_end','anchor_native_strand','contig_id','contig_length','boundary','available_start','available_end','context_limited_left','context_limited_right','uncertain_boundary_left','uncertain_boundary_right','panel_state','supplied_records','visible_records','omitted_records','unresolved_role_records','located_mobile_records']
+CIRCULAR_FEATURE_FIELDS=['contig_topology','wraps_origin','display_fragment_count','clockwise_gap_bp','counterclockwise_gap_bp','shortest_arc_direction','direction_ambiguous']
+CIRCULAR_PANEL_FIELDS=['contig_topology','origin_offset','origin_visible']
+FRAGMENT_FIELDS=['sample_id','source_sha256','evidence_id','fragment_index','offset_start','offset_end','display_start','display_end','clipped_left','clipped_right']
 EXCLUSION_FIELDS=['sample_id','source_sha256','evidence_id','reason']
 
 
@@ -52,13 +57,15 @@ def compare_manifest(manifest_path,flank=750):
                 a=dict(a,evidence=str(anchor_path))
             parsed.append((sample,a,files))
         if sum(f.stat().st_size for f in paths)>100000000:raise ValueError('cohort input budget exceeds100MB')
-        features=[];panels=[];excluded=[];versions={}
+        features=[];panels=[];excluded=[];versions={};fragments=[];has_circular=False;topologies={};native_wraps={}
         for sample,selection,files in sorted(parsed,key=lambda x:x[0]):
             bundle,qc=load_bundle(*files,config={'max_gap':None,'context_window':flank})
             if qc['scientific_hold']=='HOLD':receipt['scientific_hold']='HOLD'
             receipt['panels'].append(dict(sample_id=sample,bundle_validation=qc))
             if bundle is None:raise ValueError('invalid panel '+sample+': '+'; '.join(qc['errors']))
             records,mapping,context,contigs=(bundle[k] for k in ('records','mapping','context','contigs'))
+            topologies.update({(sample,cid):c['topology'] for cid,c in contigs.items()})
+            if any(c['topology']=='circular' for c in contigs.values()):has_circular=True
             if context['sample_id']!=sample:raise ValueError('panel/context sample identifier mismatch')
             if len(records)>200:raise ValueError('panel exceeds200supplied records; restrict inputs explicitly')
             for item in qc['evidence_qc']:
@@ -77,10 +84,18 @@ def compare_manifest(manifest_path,flank=750):
             cid=anchor['contig_id'];c=contigs.get(cid);state='aligned'
             if anchor['start'] is None:state='anchor_unlocated'
             elif c is None:state='anchor_unknown_contig'
-            elif c['topology']!='linear':state='unsupported_'+c['topology']+'_topology'
+            elif c['topology'] not in ('linear','circular'):state='unsupported_'+c['topology']+'_topology'
             start=anchor['start'];length=c['length'] if c else None
             left=1-start if state=='aligned' else None;right=length-start if state=='aligned' else None
+            circular=state=='aligned' and c['topology']=='circular'
+            if circular:
+                if 2*flank+1>length:raise ValueError('circular comparison window exceeds one revolution; reduce --flank')
+                left,right=-flank,flank
+                has_circular=True
             panel=dict(sample_id=sample,anchor_evidence_id=key[2],anchor_source_sha256=key[0],anchor_label=anchor['label'],anchor_native_start=start,anchor_native_end=anchor['end'],anchor_native_strand=anchor['strand'],contig_id=cid,contig_length=length,boundary=c['boundary'] if c else 'unknown',available_start=left,available_end=right,context_limited_left=left>-flank if left is not None else None,context_limited_right=right<flank if right is not None else None,uncertain_boundary_left=(left>-flank and c['boundary']!='known_closed') if left is not None else None,uncertain_boundary_right=(right<flank and c['boundary']!='known_closed') if right is not None else None,panel_state=state,supplied_records=len(records),visible_records=0,omitted_records=0,unresolved_role_records=0,located_mobile_records=0)
+            if circular:
+                origin=((1-start+flank)%length)-flank
+                panel.update(contig_topology='circular',origin_offset=origin if origin<=flank else None,origin_visible=origin<=flank)
             for k,r in sorted(records.items()):
                 role=mapping.get(k,{}).get('role','unresolved');view='visible'
                 if role=='unresolved':panel['unresolved_role_records']+=1
@@ -90,20 +105,47 @@ def compare_manifest(manifest_path,flank=750):
                 else:
                     a,b=r['start']-start,r['end']-start
                     if b<-flank or a>flank:view='outside_display_window'
+                parts=None
+                if circular and r['start'] is not None and r['contig_id']==cid:
+                    ca,cb,parts=display_fragments(r,start,length,flank)
+                    view='visible' if parts else 'outside_display_window'
                 located=view=='visible';a=r['start']-start if state=='aligned' and r['start'] is not None and r['contig_id']==cid else None;b=r['end']-start if a is not None else None
                 row=dict(sample_id=sample,assembly_accession_version=context['assembly_accession_version'],assembly_sha256=context['assembly_sha256'],contig_id=r['contig_id'],source_sha256=k[0],evidence_id=k[2],label=r['label'],role=role,evidence_status=r['evidence_status'],native_start=r['start'],native_end=r['end'],native_strand=r['strand'],anchor_source_sha256=key[0],anchor_evidence_id=key[2],anchor_native_start=start,offset_start=a,offset_end=b,display_start=max(-flank,a) if located else None,display_end=min(flank,b) if located else None,clipped_left=(a<-flank) if located else None,clipped_right=(b>flank) if located else None,view_state=view,relationship=None,gap_bp=None,overlap_bp=None,relative_position=None,orientation=None)
+                if circular:
+                    row.update(contig_topology=contigs.get(r['contig_id'],{}).get('topology','unknown'),wraps_origin=r.get('wraps_origin',False),display_fragment_count=len(parts or []))
+                    if parts is not None:
+                        row.update(offset_start=ca,offset_end=cb,display_start=None,display_end=None,clipped_left=None,clipped_right=None)
+                        if len(parts)==1:
+                            for field in ('display_start','display_end','clipped_left','clipped_right'):row[field]=parts[0][field]
+                        for index,part in enumerate(parts,1):
+                            fragments.append(dict(sample_id=sample,source_sha256=k[0],evidence_id=k[2],fragment_index=index,**part))
                 if state=='aligned' and a is not None and role=='mobile_element':
-                    g=geometry(anchor,r,length,flank)
+                    g=geometry(anchor,r,length,flank,c['topology'])
                     for field in ('relationship','gap_bp','overlap_bp','relative_position','orientation'):row[field]=g[field]
+                    if circular:
+                        for field in ('clockwise_gap_bp','counterclockwise_gap_bp','shortest_arc_direction','direction_ambiguous'):row[field]=g[field]
                     panel['located_mobile_records']+=1
                 if located:panel['visible_records']+=1
                 else:panel['omitted_records']+=1;excluded.append(dict(sample_id=sample,source_sha256=k[0],evidence_id=k[2],reason=view))
+                native_wraps[(sample,k[0],k[2])]=r.get('wraps_origin',False)
                 features.append(row)
             panels.append(panel)
         features.sort(key=lambda r:(r['sample_id'],r['native_start'] is None,r['native_start'] or 0,r['source_sha256'],r['evidence_id']))
         receipt.update(valid=True,panel_count=len(panels),supplied_feature_records=len(features),visible_records=sum(p['visible_records'] for p in panels),excluded_records=len(excluded),annotation_versions={k:list(v) for k,v in sorted(versions.items())})
         receipt['warnings']=['Anchor selection is user supplied; alignment does not establish homology or function.','Topology/boundary and annotation-to-assembly links are declarations, not independently established.','Missing/unplaced/other-contig/unsupported records are not biological absence.','No individual feature repositioning or strand reversal; clipping is a display operation only.']
-        return dict(features=features,panels=panels,excluded=excluded,title=title),receipt
+        result=dict(features=features,panels=panels,excluded=excluded,title=title)
+        if has_circular:
+            for row in features:
+                row.setdefault('contig_topology',topologies.get((row['sample_id'],row['contig_id']),'unknown'))
+                row.setdefault('wraps_origin',native_wraps[(row['sample_id'],row['source_sha256'],row['evidence_id'])])
+                row.setdefault('display_fragment_count',1 if row['view_state']=='visible' else 0)
+                if row['contig_topology']!='circular' and row['view_state']=='visible':
+                    fragments.append(dict(sample_id=row['sample_id'],source_sha256=row['source_sha256'],evidence_id=row['evidence_id'],fragment_index=1,**{k:row[k] for k in ('offset_start','offset_end','display_start','display_end','clipped_left','clipped_right')}))
+            for panel in panels:panel.setdefault('contig_topology',topologies.get((panel['sample_id'],panel['contig_id']),'unknown'))
+            result.update(circular=True,fragments=sorted(fragments,key=lambda r:(r['sample_id'],r['source_sha256'],r['evidence_id'],r['fragment_index'])))
+            receipt['circular_display']='one anchor-centred revolution at most; canonical signed start offsets, explicit lifted display fragments, native strands retained'
+            receipt['warnings'].append('Circular origins are reference-coordinate seams, not assembly breaks. Split glyphs remain one evidence record; no duplicated base within a panel.')
+        return result,receipt
     except (OSError,ValueError,TypeError,KeyError,RecursionError) as exc:
         receipt['valid']=False;receipt['errors'].append(str(exc));return None,receipt
 
@@ -115,10 +157,17 @@ def comparative_svg(data,flank):
     y=148;layouts=[]
     for p in data['panels']:
         lanes=[];items=[]
-        for r in (r for r in data['features'] if r['sample_id']==p['sample_id'] and r['view_state']=='visible'):
+        visible=[r for r in data['features'] if r['sample_id']==p['sample_id'] and r['view_state']=='visible']
+        if p.get('contig_topology')=='circular':
+            visible=[dict(r,**{k:v for k,v in part.items() if k not in ('sample_id','source_sha256','evidence_id')})
+                     for r in visible for part in data['fragments']
+                     if (r['sample_id'],r['source_sha256'],r['evidence_id'])==(part['sample_id'],part['source_sha256'],part['evidence_id'])]
+            visible.sort(key=lambda r:(r['display_start'],r['source_sha256'],r['evidence_id']))
+        for r in visible:
             center=(x(r['display_start'])+x(r['display_end']+1))/2
-            label=r['label']+(' · '+r['evidence_status'] if r['evidence_status']!='observed' else '')
-            chunks=[label[i:i+16] for i in range(0,len(label),16)];extent=max(map(len,chunks))*14
+            label=r['label']+(f' [{r["fragment_index"]}/{r["display_fragment_count"]}]' if r.get('display_fragment_count',0)>1 else '')+(' · '+r['evidence_status'] if r['evidence_status']!='observed' else '')
+            chunks=textwrap.wrap(label,width=16,break_on_hyphens=False) if p.get('contig_topology')=='circular' else [label[i:i+16] for i in range(0,len(label),16)]
+            extent=max(map(len,chunks))*14
             label_x=max(left+extent/2,min(right-extent/2,center))
             lo=min(x(r['display_start']),label_x-extent/2);hi=max(x(r['display_end']+1),label_x+extent/2)
             lane=next((i for i,last in enumerate(lanes) if lo>=last-0.00001),len(lanes))
@@ -152,7 +201,11 @@ def comparative_svg(data,flank):
             lo=max(-flank,p['available_start']);hi=min(flank,p['available_end'])
             for a,b in [(-flank,lo),(hi+1,flank+1)]:
                 if b>a:out.append(f'<rect x="{x(a):.4f}" y="{yy+5}" width="{(b-a)*scale:.4f}" height="{h-47}" fill="url(#unavailable)"/>')
-            for boundary,offset in [('left',p['available_start']),('right',p['available_end']+1)]:
+            boundaries=[] if p.get('contig_topology')=='circular' else [('left',p['available_start']),('right',p['available_end']+1)]
+            if p.get('origin_visible'):
+                origin=x(p['origin_offset'])
+                out.append(f'<path data-origin-offset="{p["origin_offset"]}" d="M{origin:.4f} {yy}V{yy+34}M{origin:.4f} {bottom-10}V{bottom}" stroke="#b18b35" stroke-dasharray="2 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>')
+            for boundary,offset in boundaries:
                 if -flank<=offset<=flank+1:
                     dash=' stroke-dasharray="4 3"' if p['boundary']!='known_closed' else ''
                     out.append(f'<path d="M{x(offset):.4f} {yy+5}V{bottom}" stroke="#8b969d"{dash}><title>{boundary} contig boundary; {p["boundary"]}</title></path>')
@@ -172,7 +225,7 @@ def comparative_svg(data,flank):
                     if cut:out.append(f'<path d="M{xxcut-4:.4f} {cy-3}l8 20M{xxcut-1:.4f} {cy-3}l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>')
                 if abs(label_x-(xx+end)/2)>1:out.append(f'<path d="M{(xx+end)/2:.4f} {cy+15}L{label_x:.4f} {cy+19}" stroke="#a5adb5" fill="none"/>')
                 for j,c in enumerate(chunks):out.append(f'<text x="{label_x:.4f}" y="{cy+30+j*16}" text-anchor="middle" font-size="14">{escape(c)}</text>')
-            boundary=p['boundary'].replace('_',' ')
+            boundary=('closed circle; gold ticks = origin' if p.get('origin_visible') else 'closed circle; origin outside view') if p.get('contig_topology')=='circular' else p['boundary'].replace('_',' ')
             note=f'{boundary}; omitted/unplaced: {p["omitted_records"]}'
             if not p['located_mobile_records']:note+='; no located mobile annotation supplied'
             out.append(f'<text x="{left}" y="{bottom+19}" font-size="14">{escape(note)}</text>')
@@ -193,8 +246,10 @@ def write_comparison(manifest,output,flank=750):
         except ValueError as exc:
             receipt['valid']=False;receipt['errors'].append(str(exc));data=None
     if data is not None:
-        _tsv(directory/'comparative.tsv',FEATURE_FIELDS,data['features'])
-        _tsv(directory/'panels.tsv',PANEL_FIELDS,data['panels'])
+        circular=data.get('circular',False)
+        _tsv(directory/'comparative.tsv',FEATURE_FIELDS+(CIRCULAR_FEATURE_FIELDS if circular else []),data['features'])
+        _tsv(directory/'panels.tsv',PANEL_FIELDS+(CIRCULAR_PANEL_FIELDS if circular else []),data['panels'])
+        if circular:_tsv(directory/'fragments.tsv',FRAGMENT_FIELDS,data['fragments'])
         _tsv(directory/'exclusions.tsv',EXCLUSION_FIELDS,data['excluded'])
         (directory/'neighbourhoods.svg').write_text(svg,encoding='utf8')
         receipt['output_sha256']={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(directory.iterdir())}

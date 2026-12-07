@@ -1,0 +1,15 @@
+sample_id	source_sha256	evidence_id	fragment_index	offset_start	offset_end	display_start	display_end	clipped_left	clipped_right
+LINEAR	28128ddac9ff47dac973244d93ba1af0f84f2dd45516f455fa6944622a61da3f	anchor	1	0	20	0	20	False	False
+LINEAR	397c2c3f3b21d3936c07761a7aa7196ad5eedf123cdc38b54318c44b0e77bb7e	near	1	31	50	31	50	False	False
+RING_MINUS	9f9adb41a1d95433efa4e42aa22eeb8332960ea27e501bb6b37cfa4def95e360	left	1	-50	-20	-50	-20	False	False
+RING_MINUS	9f9adb41a1d95433efa4e42aa22eeb8332960ea27e501bb6b37cfa4def95e360	near	1	81	110	81	110	False	False
+RING_MINUS	dd039bbd2783c791c681755b44a2520c59941c72dd2f5c9dc266167236a6939d	anchor	1	0	70	0	70	False	False
+RING_PLUS	680c192bf1bc4f27ef69a3cdb182f6b484e37c4e3621027fbba774aad177c9a2	anchor	1	0	70	0	70	False	False
+RING_PLUS	93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752	left	1	-50	-20	-50	-20	False	False
+RING_PLUS	93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752	near	1	81	110	81	110	False	False
+SHIFTED	5ad25b9de5ec8f04f9f735bc44390f1e96bfa74f4827983119a4645cc7aafb58	left	1	-50	-20	-50	-20	False	False
+SHIFTED	5ad25b9de5ec8f04f9f735bc44390f1e96bfa74f4827983119a4645cc7aafb58	near	1	81	110	81	110	False	False
+SHIFTED	a4e89db5412708328a335c3e10468510df5f411a8693bc61953848ac16580026	anchor	1	0	70	0	70	False	False
+SPLIT_VIEW	0e7a81f9c4876d7beea8312524f4c19e5793bce65f1352b757b0caa478dda571	anchor	1	0	20	0	20	False	False
+SPLIT_VIEW	3e7067730ace0846dbcadb93568ddc7b1fa8e1f444b414b4401a4ea595e5e8b9	long	1	-850	-150	-180	-150	True	False
+SPLIT_VIEW	3e7067730ace0846dbcadb93568ddc7b1fa8e1f444b414b4401a4ea595e5e8b9	long	2	150	850	150	180	False	True

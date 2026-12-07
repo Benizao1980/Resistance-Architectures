@@ -18,7 +18,11 @@ ResistArch is an open-source Python project for exploring these questions. It gr
 - Keeps partial, ambiguous and unresolved evidence visible rather than treating it as absence.
 - Produces reproducible QC reports and record-, isolate- and cohort-level inventories (TSV and editable SVG).
 
-The implemented linear-contig workflow describes distance, orientation, adjacency and overlap between supplied resistance and mobile-element annotations, while retaining boundary uncertainty. It requires separate mobile-element evidence; AMRFinderPlus annotations alone are not mobile-element calls.
+The implemented linear/declared-circular workflow describes distance, orientation, adjacency and overlap between supplied resistance and mobile-element annotations, while retaining boundary uncertainty. It requires separate mobile-element evidence; AMRFinderPlus annotations alone are not mobile-element calls.
+
+![Conceptual diagram showing an origin-spanning annotation on a closed circular replicon and two fragments on its native coordinate axis](docs/images/circular-coordinate-concept.svg)
+
+*Circular coordinate representation. The reference origin is not an assembly break; two display fragments represent one annotation. Conceptual illustration, not empirical data or software output.*
 
 ![Synthetic reporting example showing observed, partial, ambiguous and not-assessed annotation records](docs/images/synthetic-inventory.svg)
 
@@ -94,8 +98,10 @@ resistarch relationships \
 ```
 
 Outputs include relationship/exclusion TSV, a hashed receipt and editable SVG.
-This increment handles one sample/assembly per invocation and linear contigs;
-circular and cross-contig distances remain undefined/unsupported.
+Each relationships invocation handles one sample/assembly. Declared closed
+circular contigs and explicit origin-spanning annotations are supported on this
+development branch; cross-contig distances remain undefined.
+[Working circular examples and coordinate conventions](docs/CIRCULAR_COORDINATES.md).
 
 Try comparing five synthetic neighbourhoods:
 
@@ -113,6 +119,7 @@ and an editable SVG. Each isolate has an explicit anchor; the default view is
 - [Evidence format](docs/EVIDENCE_SCHEMA.md)
 - [Annotation reports](docs/REPORTING.md)
 - [Spatial workflow and limitations](docs/LINEAR_RELATIONSHIPS.md)
+- [Circular coordinates and illustrated synthetic examples](docs/CIRCULAR_COORDINATES.md)
 - [Comparative neighbourhoods and working example](docs/COMPARATIVE.md)
 - [Independent spatial evaluation plan](docs/SPATIAL_EMPIRICAL_EVALUATION_PLAN.md)
 - [Research-preview requirements](docs/V010_RESEARCH_PREVIEW.md)

@@ -1,0 +1,25 @@
+{
+  "observations": [
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 520,
+      "evidence_id": "anchor",
+      "evidence_status": "observed",
+      "feature_kind": "AMR",
+      "label": "anchor_R",
+      "sample_id": "SPLIT_VIEW",
+      "start": 500,
+      "strand": "+",
+      "wraps_origin": false
+    }
+  ],
+  "provenance": {
+    "coordinate_system": "1-based-inclusive",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "54c04ff10d4ebbe4344b8812f559fdfae8e20647435b7a335c792a625eace95d",
+    "source_tool": "SyntheticResistance",
+    "source_version": "1"
+  },
+  "schema_version": 2,
+  "scientific_hold": "HOLD"
+}

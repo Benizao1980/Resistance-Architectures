@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="title desc">
+<title id="title">Circular coordinate representation</title>
+<desc id="desc">A teal annotation crosses the gold reference origin on a closed replicon. On a native linear axis it appears as two fragments of the same annotation, not two annotations or an assembly break. Conceptual, not to scale.</desc>
+<rect width="720" height="470" rx="14" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#263238" text-anchor="middle">
+<text x="360" y="38" font-size="23" font-weight="600">Circular coordinate representation</text>
+<circle cx="360" cy="184" r="110" fill="none" stroke="#a0a8ae" stroke-width="14"/>
+<path d="M295.34 95.01 A110 110 0 0 1 424.66 95.01" fill="none" stroke="#247b8a" stroke-width="24"/>
+<path d="M360 48 V89" stroke="#b47d22" stroke-width="3" stroke-dasharray="5 4"/>
+<path d="M345 51 H375" stroke="#b47d22" stroke-width="3"/>
+<text x="404" y="63" font-size="16" text-anchor="start" fill="#795215">Reference origin</text>
+<text x="360" y="181" font-size="22">Closed</text>
+<text x="360" y="206" font-size="22">replicon</text>
+<path d="M360 304 V340 M350 330 L360 340 L370 330" fill="none" stroke="#667680" stroke-width="2.5"/>
+<text x="382" y="324" font-size="16" text-anchor="start" fill="#566773">Native coordinate axis</text>
+<line x1="65" x2="655" y1="365" y2="365" stroke="#a0a8ae" stroke-width="5"/>
+<rect x="65" y="352" width="59" height="26" rx="2" fill="#247b8a"/>
+<rect x="596" y="352" width="59" height="26" rx="2" fill="#247b8a"/>
+<line x1="65" x2="65" y1="348" y2="382" stroke="#b47d22" stroke-width="2.5"/>
+<line x1="655" x2="655" y1="348" y2="382" stroke="#b47d22" stroke-width="2.5"/>
+<text x="65" y="401" text-anchor="start" font-size="17">1</text>
+<text x="655" y="401" text-anchor="end" font-size="17">L</text>
+<path d="M94 352 V344 H626 V352" fill="none" stroke="#247b8a" stroke-width="1.8" stroke-dasharray="6 5"/>
+<text x="360" y="420" font-size="19" font-weight="600">Two display fragments — one annotation</text>
+<text x="360" y="447" font-size="15" fill="#566773">Reference origin, not an assembly break · Conceptual, not to scale</text>
+</g>
+</svg>

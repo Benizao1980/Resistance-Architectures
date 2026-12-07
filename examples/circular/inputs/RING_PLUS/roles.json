@@ -1,0 +1,29 @@
+{
+  "roles": [
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "anchor",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "resistance_determinant",
+      "sample_id": "RING_PLUS",
+      "source_sha256": "680c192bf1bc4f27ef69a3cdb182f6b484e37c4e3621027fbba774aad177c9a2"
+    },
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "near",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "mobile_element",
+      "sample_id": "RING_PLUS",
+      "source_sha256": "93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752"
+    },
+    {
+      "assembly_sha256": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+      "evidence_id": "left",
+      "provenance": "Explicit invented role; no biological claim",
+      "role": "mobile_element",
+      "sample_id": "RING_PLUS",
+      "source_sha256": "93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752"
+    }
+  ],
+  "schema_version": 1
+}

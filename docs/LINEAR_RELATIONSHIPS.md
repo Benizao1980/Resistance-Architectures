@@ -1,4 +1,7 @@
-# Linear annotation relationships — first implementation
+# Linear annotation relationships
+
+This linear contract is unchanged. [Declared circular coordinates](CIRCULAR_COORDINATES.md)
+are an opt-in extension using the same CLI and assembly-context interface.
 
 Implements a bounded subset of SPATIAL_RELATIONSHIPS_SPEC.md. One sample and one
 explicit assembly FASTA per invocation; repeat independent invocations for a
@@ -48,8 +51,7 @@ candidate pairs retained; no nearest-only pruning or overlap deduplication.
 including original intervals/strands/statuses, assembly/source digests, role
 provenance, overlap/gap, genomic side, strand-relative position/orientation,
 containment flags, boundary clearances and context-truncation flags.
-`exclusions.tsv` explains unknown roles/locations/contigs, unsupported circular or
-unknown topology, different-contig pairs (distance undefined), and window censoring.
+`exclusions.tsv` explains unknown roles/locations/contigs, unknown topology, different-contig pairs (distance undefined), and window censoring.
 Missing positions do not become zero-distance pairs. Unknown strand can retain a
 valid distance while orientation/relative position remain unresolved.
 

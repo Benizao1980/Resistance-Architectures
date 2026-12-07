@@ -1,0 +1,87 @@
+{
+  "annotation_assembly_link": "user declaration checked for consistency, not independently established",
+  "assembly_integrity": "FASTA bytes, exact IDs, normalized uppercase sequence hashes and lengths verified",
+  "biological_validation": "NOT_ASSESSED",
+  "configuration": {
+    "context_window": 180,
+    "max_gap": null
+  },
+  "count_semantics": "annotation pairs, not insertion events or physical copies",
+  "errors": [],
+  "evidence_qc": [
+    {
+      "biological_validation": "NOT_ASSESSED",
+      "declared_provenance": {
+        "coordinate_system": "1-based-inclusive",
+        "database_version": "SYNTHETIC_NO_DATABASE",
+        "source_sha256": "09da6099a002ddaac612589e0e0fb5d475c9c5cfedb64cbd463a380f6cccd0b4",
+        "source_tool": "SyntheticResistance",
+        "source_version": "1"
+      },
+      "errors": [],
+      "input_sha256": "680c192bf1bc4f27ef69a3cdb182f6b484e37c4e3621027fbba774aad177c9a2",
+      "phenotype_prediction": "NOT_PERFORMED",
+      "report_schema_version": 1,
+      "scientific_hold": "HOLD",
+      "scope": "normalized_annotation_format_qc_only",
+      "software_version": "0.1.0.dev1",
+      "summary": {
+        "count_semantics": "annotation records, not physical or functional IS copies",
+        "records": 1,
+        "supplied_status_counts": {
+          "observed": 1
+        }
+      },
+      "valid": true,
+      "warnings": []
+    },
+    {
+      "biological_validation": "NOT_ASSESSED",
+      "declared_provenance": {
+        "coordinate_system": "1-based-inclusive",
+        "database_version": "SYNTHETIC_NO_DATABASE",
+        "source_sha256": "72665b719cf20cb776b22501d8ec5620a90d7b9540f9f43a11355a0ca6405bfe",
+        "source_tool": "SyntheticMobile",
+        "source_version": "1"
+      },
+      "errors": [],
+      "input_sha256": "93740eeb6fb551077b34b7b8ed0e64fe8ccd4487ae9ccd36bd1ef806c6111752",
+      "phenotype_prediction": "NOT_PERFORMED",
+      "report_schema_version": 1,
+      "scientific_hold": "HOLD",
+      "scope": "normalized_annotation_format_qc_only",
+      "software_version": "0.1.0.dev1",
+      "summary": {
+        "count_semantics": "annotation records, not physical or functional IS copies",
+        "records": 2,
+        "supplied_status_counts": {
+          "observed": 2
+        }
+      },
+      "valid": true,
+      "warnings": []
+    }
+  ],
+  "exclusions": 0,
+  "input_hashes": {
+    "assembly_context": "d7a049b4eb9b59c05ac8cf55cfab6da06a3edcb4a1894db7fcdaae76531b3dbd",
+    "assembly_fasta": "daa2316987084628b945aaa2022b569bd704ffb994c6b071de60bfd6c250ec21",
+    "config": "c64812908e18bf8f09538f2eaccdf8dd827f3239724bdc2b8c6a1cfb7fa25200",
+    "roles": "52ca7aef7998b4a176a093f240d3913d70e5c895141ec2fc7812d95d23cf5590"
+  },
+  "output_sha256": {
+    "context.svg": "d0010f0fc1b70ba8eeeadfb66db611631ee7e21988383c5ff34c2666e8bc87a3",
+    "exclusions.tsv": "d2c5980e8f85bf8ba43fdb1965c022f6c7bb558dcfa0123cc1cba7505d68d8e2",
+    "relationships.tsv": "4dba9f2defe446e58643b297374697d0e7257638977157a40bc9d482c5c642ab"
+  },
+  "phenotype_prediction": "NOT_PERFORMED",
+  "relationships": 2,
+  "schema_version": 1,
+  "scientific_hold": "HOLD",
+  "software_version": "0.1.0.dev1",
+  "valid": true,
+  "warnings": [
+    "Topology, boundary completeness and annotation-to-assembly links are supplied declarations; no closure or annotation correctness inferred.",
+    "Circular geometry uses the minimum of two directional gaps; equal arcs are ambiguous. Clockwise means increasing reference coordinates, not biological direction. No cross-contig distance or closure inference."
+  ]
+}

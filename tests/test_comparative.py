@@ -91,13 +91,13 @@ def test_amrfinder_cannot_be_silent_mobile_evidence(bundle):
     rewrite_evidence(bundle,'SYN_A','mobile',lambda d:d['provenance'].update(source_tool='AMRFinderPlus'))
     assert not compare_manifest(bundle/'cohort.json')[1]['valid']
 
-def test_unsupported_circular_anchor_panel_is_explicit(bundle,tmp_path):
-    edit(bundle/'SYN_A/context.json',lambda d:d['contigs'][0].update(topology='circular'))
+def test_unknown_topology_anchor_panel_is_explicit(bundle,tmp_path):
+    edit(bundle/'SYN_A/context.json',lambda d:d['contigs'][0].update(topology='unknown'))
     data,r=compare_manifest(bundle/'cohort.json');assert r['valid']
-    assert next(p for p in data['panels'] if p['sample_id']=='SYN_A')['panel_state']=='unsupported_circular_topology'
+    assert next(p for p in data['panels'] if p['sample_id']=='SYN_A')['panel_state']=='unsupported_unknown_topology'
     assert all(r['offset_start'] is None for r in data['features'] if r['sample_id']=='SYN_A')
     write_comparison(bundle/'cohort.json',tmp_path/'figure')
-    assert 'unsupported circular topology' in (tmp_path/'figure/neighbourhoods.svg').read_text()
+    assert 'unsupported unknown topology' in (tmp_path/'figure/neighbourhoods.svg').read_text()
 
 def test_unknown_role_is_not_automatically_mobile(bundle):
     edit(bundle/'SYN_A/roles.json',lambda d:d['roles'].pop(1))

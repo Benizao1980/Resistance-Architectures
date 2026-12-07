@@ -120,7 +120,7 @@ def write_report(inputs,samples,output,figure=False):
     if data is not None:
         try:
             svg=svg_inventory(data['isolates']) if figure else None
-            _tsv(directory/'records.tsv',['sample_id','evidence_id','source_sha256','contig_id','start','end','strand','feature_kind','label','evidence_status'],data['records'])
+            _tsv(directory/'records.tsv',['sample_id','evidence_id','source_sha256','contig_id','start','end','strand','feature_kind','label','evidence_status'] + (['wraps_origin'] if any('wraps_origin' in r for r in data['records']) else []),data['records'])
             _tsv(directory/'isolates.tsv',['sample_id','inventory_state','records',*STATUSES,'unresolved_location_records'],data['isolates'])
             _tsv(directory/'cohort.tsv',['feature_kind','label','evidence_status','records','isolates_with_records'],data['cohort'])
             if svg is not None: (directory/'inventory.svg').write_text(svg,encoding='utf8')

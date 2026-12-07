@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="162.00mm" viewBox="0 0 1000 900" data-bp-scale="1.939058171745">
+<title>Comparative supplied-annotation neighbourhoods</title>
+<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>
+<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#263238">
+<text x="24" y="32" font-size="24">Synthetic circular and linear neighbourhoods</text>
+<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>
+<rect x="24" y="78" width="14" height="14" fill="#247b8a"/>
+<text x="46" y="90" font-size="14">Resistance annotation</text>
+<rect x="344" y="78" width="14" height="14" fill="#896ca7"/>
+<text x="366" y="90" font-size="14">Mobile annotation</text>
+<rect x="664" y="78" width="14" height="14" fill="#a5adb5"/>
+<text x="686" y="90" font-size="14">Other / unresolved role</text>
+<text x="24" y="117" font-size="14">Dashed: uncertain evidence · Hatching: unavailable context · Slashes: display cut · Flat glyph: unknown strand</text>
+<g data-sample="LINEAR">
+<text x="24" y="173" font-size="18">LINEAR</text>
+<text x="24" y="196" font-size="14">anchor strand +</text>
+<rect x="707.9224" y="153" width="252.0776" height="93" fill="url(#unavailable)"/>
+<path d="M707.9224 153V258" stroke="#8b969d" stroke-dasharray="4 3"><title>right contig boundary; assembly_break</title></path>
+<path d="M609.0305 148V258" stroke="#8b969d" stroke-dasharray="3 4"/>
+<polygon points="609.0305,166.0000 641.7507,166.0000 649.7507,173.0000 641.7507,180.0000 609.0305,180.0000" fill="#247b8a" stroke="#247b8a" stroke-width="1.3" data-evidence-id="anchor" data-native-start="950" data-native-end="970" data-offset-start="0" data-offset-end="20" data-strand="+"><title>anchor: anchor_R; native 950..970; strand +; observed</title></polygon>
+<text x="629.3906" y="196" text-anchor="middle" font-size="14">anchor_R</text>
+<polygon points="677.1413,210.0000 707.9224,210.0000 707.9224,224.0000 677.1413,224.0000 669.1413,217.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="near" data-native-start="981" data-native-end="1000" data-offset-start="31" data-offset-end="50" data-strand="-"><title>near: MGE_near; native 981..1000; strand -; observed</title></polygon>
+<text x="688.5319" y="240" text-anchor="middle" font-size="14">MGE_near</text>
+<text x="260" y="277" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 280H960" stroke="#dce1e4"/></g>
+<g data-sample="RING_MINUS">
+<text x="24" y="313" font-size="18">RING_MINUS</text>
+<text x="24" y="336" font-size="14">anchor strand -</text>
+<path data-origin-offset="51" d="M707.9224 288V322M707.9224 388V398" stroke="#b18b35" stroke-dasharray="2 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>
+<path d="M609.0305 288V398" stroke="#8b969d" stroke-dasharray="3 4"/>
+<polygon points="520.0776,306.0000 572.1884,306.0000 572.1884,320.0000 520.0776,320.0000 512.0776,313.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="left" data-native-start="900" data-native-end="930" data-offset-start="-50" data-offset-end="-20" data-strand="-"><title>left: MGE_left; native 900..930; strand -; observed</title></polygon>
+<text x="542.1330" y="336" text-anchor="middle" font-size="14">MGE_left</text>
+<polygon points="617.0305,306.0000 746.7036,306.0000 746.7036,320.0000 617.0305,320.0000 609.0305,313.0000" fill="#247b8a" stroke="#247b8a" stroke-width="1.3" data-evidence-id="anchor" data-native-start="950" data-native-end="20" data-offset-start="0" data-offset-end="70" data-strand="-"><title>anchor: anchor_R; native 950..20; strand -; observed</title></polygon>
+<text x="677.8670" y="336" text-anchor="middle" font-size="14">anchor_R</text>
+<polygon points="766.0942,350.0000 816.2659,350.0000 824.2659,357.0000 816.2659,364.0000 766.0942,364.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="near" data-native-start="31" data-native-end="60" data-offset-start="81" data-offset-end="110" data-strand="+"><title>near: MGE_near; native 31..60; strand +; observed</title></polygon>
+<text x="795.1801" y="380" text-anchor="middle" font-size="14">MGE_near</text>
+<text x="260" y="417" font-size="14">closed circle; gold ticks = origin; omitted/unplaced: 0</text>
+<path d="M260 420H960" stroke="#dce1e4"/></g>
+<g data-sample="RING_PLUS">
+<text x="24" y="453" font-size="18">RING_PLUS</text>
+<text x="24" y="476" font-size="14">anchor strand +</text>
+<path data-origin-offset="51" d="M707.9224 428V462M707.9224 528V538" stroke="#b18b35" stroke-dasharray="2 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>
+<path d="M609.0305 428V538" stroke="#8b969d" stroke-dasharray="3 4"/>
+<polygon points="512.0776,446.0000 564.1884,446.0000 572.1884,453.0000 564.1884,460.0000 512.0776,460.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="left" data-native-start="900" data-native-end="930" data-offset-start="-50" data-offset-end="-20" data-strand="+"><title>left: MGE_left; native 900..930; strand +; observed</title></polygon>
+<text x="542.1330" y="476" text-anchor="middle" font-size="14">MGE_left</text>
+<polygon points="609.0305,446.0000 738.7036,446.0000 746.7036,453.0000 738.7036,460.0000 609.0305,460.0000" fill="#247b8a" stroke="#247b8a" stroke-width="1.3" data-evidence-id="anchor" data-native-start="950" data-native-end="20" data-offset-start="0" data-offset-end="70" data-strand="+"><title>anchor: anchor_R; native 950..20; strand +; observed</title></polygon>
+<text x="677.8670" y="476" text-anchor="middle" font-size="14">anchor_R</text>
+<polygon points="774.0942,490.0000 824.2659,490.0000 824.2659,504.0000 774.0942,504.0000 766.0942,497.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="near" data-native-start="31" data-native-end="60" data-offset-start="81" data-offset-end="110" data-strand="-"><title>near: MGE_near; native 31..60; strand -; observed</title></polygon>
+<text x="795.1801" y="520" text-anchor="middle" font-size="14">MGE_near</text>
+<text x="260" y="557" font-size="14">closed circle; gold ticks = origin; omitted/unplaced: 0</text>
+<path d="M260 560H960" stroke="#dce1e4"/></g>
+<g data-sample="SHIFTED">
+<text x="24" y="593" font-size="18">SHIFTED</text>
+<text x="24" y="616" font-size="14">anchor strand +</text>
+<path d="M609.0305 568V678" stroke="#8b969d" stroke-dasharray="3 4"/>
+<polygon points="512.0776,586.0000 564.1884,586.0000 572.1884,593.0000 564.1884,600.0000 512.0776,600.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="left" data-native-start="400" data-native-end="430" data-offset-start="-50" data-offset-end="-20" data-strand="+"><title>left: MGE_left; native 400..430; strand +; observed</title></polygon>
+<text x="542.1330" y="616" text-anchor="middle" font-size="14">MGE_left</text>
+<polygon points="609.0305,586.0000 738.7036,586.0000 746.7036,593.0000 738.7036,600.0000 609.0305,600.0000" fill="#247b8a" stroke="#247b8a" stroke-width="1.3" data-evidence-id="anchor" data-native-start="450" data-native-end="520" data-offset-start="0" data-offset-end="70" data-strand="+"><title>anchor: anchor_R; native 450..520; strand +; observed</title></polygon>
+<text x="677.8670" y="616" text-anchor="middle" font-size="14">anchor_R</text>
+<polygon points="774.0942,630.0000 824.2659,630.0000 824.2659,644.0000 774.0942,644.0000 766.0942,637.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" data-evidence-id="near" data-native-start="531" data-native-end="560" data-offset-start="81" data-offset-end="110" data-strand="-"><title>near: MGE_near; native 531..560; strand -; observed</title></polygon>
+<text x="795.1801" y="660" text-anchor="middle" font-size="14">MGE_near</text>
+<text x="260" y="697" font-size="14">closed circle; origin outside view; omitted/unplaced: 0</text>
+<path d="M260 700H960" stroke="#dce1e4"/></g>
+<g data-sample="SPLIT_VIEW">
+<text x="24" y="733" font-size="18">SPLIT_VIEW</text>
+<text x="24" y="756" font-size="14">anchor strand +</text>
+<path d="M609.0305 708V790" stroke="#8b969d" stroke-dasharray="3 4"/>
+<polygon points="260.0000,726.0000 320.1108,726.0000 320.1108,740.0000 260.0000,740.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="long" data-native-start="650" data-native-end="350" data-offset-start="-850" data-offset-end="-150" data-strand="-"><title>long: MGE_long; native 650..350; strand -; partial</title></polygon>
+<path d="M256.0000 723l8 20M259.0000 723l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>
+<path d="M290.0554 741L372.0000 745" stroke="#a5adb5" fill="none"/>
+<text x="372.0000" y="756" text-anchor="middle" font-size="14">MGE_long [1/2] ·</text>
+<text x="372.0000" y="772" text-anchor="middle" font-size="14">partial</text>
+<polygon points="609.0305,726.0000 641.7507,726.0000 649.7507,733.0000 641.7507,740.0000 609.0305,740.0000" fill="#247b8a" stroke="#247b8a" stroke-width="1.3" data-evidence-id="anchor" data-native-start="500" data-native-end="520" data-offset-start="0" data-offset-end="20" data-strand="+"><title>anchor: anchor_R; native 500..520; strand +; observed</title></polygon>
+<text x="629.3906" y="756" text-anchor="middle" font-size="14">anchor_R</text>
+<polygon points="907.8892,726.0000 960.0000,726.0000 960.0000,740.0000 907.8892,740.0000 899.8892,733.0000" fill="#896ca7" stroke="#896ca7" stroke-width="1.3" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="long" data-native-start="650" data-native-end="350" data-offset-start="150" data-offset-end="850" data-strand="-"><title>long: MGE_long; native 650..350; strand -; partial</title></polygon>
+<path d="M956.0000 723l8 20M959.0000 723l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>
+<path d="M929.9446 741L848.0000 745" stroke="#a5adb5" fill="none"/>
+<text x="848.0000" y="756" text-anchor="middle" font-size="14">MGE_long [2/2] ·</text>
+<text x="848.0000" y="772" text-anchor="middle" font-size="14">partial</text>
+<text x="260" y="809" font-size="14">closed circle; origin outside view; omitted/unplaced: 0</text>
+<path d="M260 812H960" stroke="#dce1e4"/></g>
+<path d="M260 828H960" stroke="#53646b"/>
+<path d="M260.0000 828v6" stroke="#53646b"/>
+<text x="260.0000" y="852" text-anchor="middle" font-size="14">-180</text>
+<path d="M434.5152 828v6" stroke="#53646b"/>
+<text x="434.5152" y="852" text-anchor="middle" font-size="14">-90</text>
+<path d="M609.0305 828v6" stroke="#53646b"/>
+<text x="609.0305" y="852" text-anchor="middle" font-size="14">+0</text>
+<path d="M783.5457 828v6" stroke="#53646b"/>
+<text x="783.5457" y="852" text-anchor="middle" font-size="14">+90</text>
+<path d="M958.0609 828v6" stroke="#53646b"/>
+<text x="958.0609" y="852" text-anchor="middle" font-size="14">+180</text>
+<text x="610.0" y="878" text-anchor="middle" font-size="16">bp from selected anchor start · one scale for every isolate</text></g></svg>

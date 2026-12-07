@@ -44,9 +44,8 @@ scale; negative-strand anchors are **not** reversed. Only label lanes move
 vertically. Alignment is an explicit visual reference, not evidence of homology.
 
 Features remain in the tables even when outside the window, on another contig or
-unlocated. These cases are separately identified in the exclusion table. Circular
-or unknown-topology anchor contigs get an unpositioned panel, never invented linear
-geometry. Boundary hatching means unavailable context, not absent genes. Partial,
+unlocated. These cases are separately identified in the exclusion table. Unknown-topology anchor contigs get an unpositioned panel. Declared closed
+circular contigs use the explicit modular-coordinate extension below. Boundary hatching means unavailable context, not absent genes. Partial,
 ambiguous and unresolved-role records remain distinct. No supplied mobile records
 means unassessed absence. Existing scientific HOLDs propagate to the receipt.
 
@@ -81,3 +80,27 @@ The rendered example has been inspected for readability, but human figure review
 remains welcome. Independent empirical spatial evaluation is still pending.
 The accepted two-reference import/reporting evaluation is unchanged and does not
 validate this new spatial comparison or biological detection.
+
+## Circular and mixed-topology comparisons
+
+[Working circular examples](CIRCULAR_COORDINATES.md) use the same manifest and
+anchor interface. Explicit circular/known_closed context is required; origin wraps
+use opt-in evidence schema2. Every view uses a common bp scale with native strands
+retained. Gold ticks mark native coordinate1, not an assembly break. A closed circle
+has no end truncation; linear controls retain their real boundary uncertainty.
+
+The view window must satisfy `2*flank+1 <= contig_length` for each circular panel.
+An oversized circular window fails with an actionable request to reduce `--flank`;
+it never repeats a revolution or silently changes panel scales. Canonical circular
+start offsets are the nearest signed modular offsets (exact antipodal starts use
++L/2), with end=start+inclusive arc length-1. These are display conventions, not a
+preferred biological direction. The original endpoints/wrap declarations remain.
+
+When circular panels are present, additional topology/wrap/fragment-count and
+directional-distance columns are included, and `fragments.tsv` records every
+visible fragment with its evidence/source key, offsets and clipping flags,
+including a single fragment for each visible linear annotation in a mixed view.
+A feature can appear at both view edges but remains one record in comparative.tsv
+and all annotation counts. Its numbered glyphs refer to that one annotation. For
+multiple display fragments, scalar display fields are blank; use fragments.tsv.
+All-linear output headers, receipts and figures remain unchanged.

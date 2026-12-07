@@ -1,0 +1,76 @@
+{
+  "panels": [
+    {
+      "anchor": {
+        "evidence": "RING_PLUS/resistance.json",
+        "evidence_id": "anchor"
+      },
+      "assembly_context": "RING_PLUS/context.json",
+      "assembly_fasta": "RING_PLUS/assembly.fna",
+      "evidence": [
+        "RING_PLUS/resistance.json",
+        "RING_PLUS/mobile.json"
+      ],
+      "roles": "RING_PLUS/roles.json",
+      "sample_id": "RING_PLUS"
+    },
+    {
+      "anchor": {
+        "evidence": "SHIFTED/resistance.json",
+        "evidence_id": "anchor"
+      },
+      "assembly_context": "SHIFTED/context.json",
+      "assembly_fasta": "SHIFTED/assembly.fna",
+      "evidence": [
+        "SHIFTED/resistance.json",
+        "SHIFTED/mobile.json"
+      ],
+      "roles": "SHIFTED/roles.json",
+      "sample_id": "SHIFTED"
+    },
+    {
+      "anchor": {
+        "evidence": "RING_MINUS/resistance.json",
+        "evidence_id": "anchor"
+      },
+      "assembly_context": "RING_MINUS/context.json",
+      "assembly_fasta": "RING_MINUS/assembly.fna",
+      "evidence": [
+        "RING_MINUS/resistance.json",
+        "RING_MINUS/mobile.json"
+      ],
+      "roles": "RING_MINUS/roles.json",
+      "sample_id": "RING_MINUS"
+    },
+    {
+      "anchor": {
+        "evidence": "SPLIT_VIEW/resistance.json",
+        "evidence_id": "anchor"
+      },
+      "assembly_context": "SPLIT_VIEW/context.json",
+      "assembly_fasta": "SPLIT_VIEW/assembly.fna",
+      "evidence": [
+        "SPLIT_VIEW/resistance.json",
+        "SPLIT_VIEW/mobile.json"
+      ],
+      "roles": "SPLIT_VIEW/roles.json",
+      "sample_id": "SPLIT_VIEW"
+    },
+    {
+      "anchor": {
+        "evidence": "LINEAR/resistance.json",
+        "evidence_id": "anchor"
+      },
+      "assembly_context": "LINEAR/context.json",
+      "assembly_fasta": "LINEAR/assembly.fna",
+      "evidence": [
+        "LINEAR/resistance.json",
+        "LINEAR/mobile.json"
+      ],
+      "roles": "LINEAR/roles.json",
+      "sample_id": "LINEAR"
+    }
+  ],
+  "schema_version": 1,
+  "title": "Synthetic circular and linear neighbourhoods"
+}

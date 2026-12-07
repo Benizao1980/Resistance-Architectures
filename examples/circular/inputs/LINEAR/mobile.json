@@ -1,0 +1,25 @@
+{
+  "observations": [
+    {
+      "contig_id": "SYN_CONTIG",
+      "end": 1000,
+      "evidence_id": "near",
+      "evidence_status": "observed",
+      "feature_kind": "IS",
+      "label": "MGE_near",
+      "sample_id": "LINEAR",
+      "start": 981,
+      "strand": "-",
+      "wraps_origin": false
+    }
+  ],
+  "provenance": {
+    "coordinate_system": "1-based-inclusive",
+    "database_version": "SYNTHETIC_NO_DATABASE",
+    "source_sha256": "c041e38e1c30c7cd9d749a195c2890691e08e3f23d5cdf24ad1a96e91d8a453b",
+    "source_tool": "SyntheticMobile",
+    "source_version": "1"
+  },
+  "schema_version": 2,
+  "scientific_hold": "HOLD"
+}
