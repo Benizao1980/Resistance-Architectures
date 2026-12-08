@@ -1,0 +1,26 @@
+{
+  "base_commit": "023671567c11a1b233527194ccadf3bda250ba31",
+  "new_historical_format_support": "not implemented without approved actual schema",
+  "reviewer_mapping": "provisional topics only; approved current comment text/IDs not supplied",
+  "scope": "synthetic input and workflow preservation only; not biological or empirical spatial validation",
+  "selected_output_sha256": {
+    "isolates.tsv": "2e5ca8fe18a52f04113f6cec72e4f256eac3c7d2c06a92e0f7deba3bde53e71b",
+    "source_records.tsv": "ac88c4b393e5a933644a281e4e303e78559a3728c72750498f098a28e057c361",
+    "unresolved.tsv": "42edc9ddf79e75fadaac147dc73c8c80051cbe7ad963716d5ac6fd25f8e296d3"
+  },
+  "synthetic_example": {
+    "hold": "HOLD",
+    "input_sha256": "73a6dacb066870d8712c5072eece036d0cb001dccd3623775f90cb165c3be85d",
+    "issue_rows": 8,
+    "normalized_records": 6,
+    "records_with_issues": 6,
+    "source_feature_records": 7
+  },
+  "tests": {
+    "installed_wheel_passed": 253,
+    "outside_checkout": true,
+    "python": "3.14",
+    "source_passed": 253,
+    "source_path_override": false
+  }
+}

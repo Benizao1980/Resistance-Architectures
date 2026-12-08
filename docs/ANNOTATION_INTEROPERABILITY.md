@@ -133,3 +133,11 @@ The four SVGs have been reviewed together and refined; see the example review ta
 No annotation evidence or interval geometry changed. The importer now prints record
 counts, incomplete-provenance warnings, catalogue paths and the next role-template
 step. The targeted installed-wheel parser/CLI tests pass 30/30 after that change.
+
+## Optional source-linked inventories
+
+Add `--report` to the import command to generate QC, a complete source-feature
+TSV, unresolved issues and the existing descriptive inventories automatically.
+The explicit sample ID supplies the roster; no intermediate JSON/roster preparation
+is required. [Workflow and bundle comparison shortcut](../examples/workflow/README.md).
+No new historical format is accepted or inferred by this option.

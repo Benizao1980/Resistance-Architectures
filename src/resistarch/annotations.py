@@ -249,13 +249,48 @@ def import_annotations(input_path,format_name,sample_id,assembly_id,*,fasta_path
     return None,receipt
 
 
-def write_annotations(output,**kwargs):
+def _write_annotation_report(directory,data,receipt,sample_id):
+    """Source catalogue and existing inventory reporter; never adjudicate roles."""
+    from .reporting import _tsv,write_report
+    evidence_path=directory/'evidence.json'
+    observations={row['evidence_id']:row for row in data['evidence']['observations']}
+    roles={row['evidence_id']:row['role'] for row in data['roles']['roles']}
+    records=[];unresolved=[]
+    for feature in data['inventory']['features']:
+        eid=feature['evidence_id'];row=observations.get(eid,{})
+        records.append(dict(evidence_id=eid,contig_id=feature['seqid'],source_record_id=feature.get('source_id'),
+            source_feature_type=feature['type'],normalization_state=feature['normalization_state'],
+            evidence_status=row.get('evidence_status'),role=roles.get(eid),start=row.get('start'),end=row.get('end'),
+            strand=row.get('strand'),wraps_origin=row.get('wraps_origin'),unresolved_reason=feature.get('unresolved_reason'),
+            original_location=feature.get('parser_location'),
+            original_parts_json=json.dumps(feature['parts'],sort_keys=True,ensure_ascii=False,separators=(',',':')),
+            qualifiers_json=json.dumps(feature['qualifiers'],sort_keys=True,ensure_ascii=False,separators=(',',':')),
+            source_line=feature.get('source_line')))
+        issues=[]
+        if row:
+            if row['start'] is None:issues.append(('location_unresolved',feature.get('unresolved_reason') or 'No exact supported interval'))
+            if row['evidence_status']!='observed':issues.append(('annotation_'+row['evidence_status'],feature.get('unresolved_reason') or 'Supplied annotation status'))
+            if roles[eid]=='unresolved':issues.append(('role_unresolved','No evidence-supported biological role supplied'))
+        for issue,detail in issues:unresolved.append(dict(evidence_id=eid,issue=issue,detail=detail))
+    _tsv(directory/'source_records.tsv',['evidence_id','contig_id','source_record_id','source_feature_type','normalization_state','evidence_status','role','start','end','strand','wraps_origin','unresolved_reason','original_location','original_parts_json','qualifiers_json','source_line'],records)
+    _tsv(directory/'unresolved.tsv',['evidence_id','issue','detail'],unresolved)
+    _tsv(directory/'samples.tsv',['sample_id'],[dict(sample_id=sample_id)])
+    (directory/'qc.json').write_bytes(_dump(inspect_bytes(evidence_path.read_bytes())))
+    report=write_report([evidence_path],directory/'samples.tsv',directory/'report')
+    receipt['reporting']=dict(valid=report['valid'],source_feature_records=len(records),issue_rows=len(unresolved),
+        records_with_issues=len({row['evidence_id'] for row in unresolved}),issue_semantics='multiple issues can describe one source record; role uncertainty is separate from annotation status')
+    if not report['valid']:
+        receipt['valid']=False;receipt['errors'].extend(report['errors'])
+
+
+def write_annotations(output,report=False,**kwargs):
     directory=Path(output);directory.mkdir()
     data,receipt=import_annotations(**kwargs)
     if data is not None:
         (directory/'assembly.fna').write_bytes(data['assembly'])
         for name in ('context','evidence','roles','inventory'):(directory/(name+'.json')).write_bytes(_dump(data[name]))
         (directory/'role-map-template.json').write_bytes(_dump(data['role_template']))
-        receipt['output_sha256']={p.name:_sha(p.read_bytes()) for p in sorted(directory.iterdir())}
+        if report:_write_annotation_report(directory,data,receipt,kwargs['sample_id'])
+        receipt['output_sha256']={p.relative_to(directory).as_posix():_sha(p.read_bytes()) for p in sorted(directory.rglob('*')) if p.is_file()}
     (directory/'receipt.json').write_bytes(_dump(receipt))
     return receipt
