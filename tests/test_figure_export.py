@@ -47,3 +47,11 @@ def test_established_library_svg_with_internal_css_exports(tmp_path):
     source=Path(__file__).resolve().parents[1]/'examples/annotations/figures/pygenomeviz.svg'
     r=export_figure(source,tmp_path/'out')
     assert r['valid'],r
+
+
+def test_explicit_page_height_and_fractional_pixels_are_preserved(tmp_path):
+    from PIL import Image
+    p=tmp_path/'page.svg';p.write_bytes(SVG.replace(b'viewBox=',b'width="180mm" height="121mm" viewBox='))
+    r=export_figure(p,tmp_path/'out',['png'])
+    assert r['valid'] and r['height_mm']==pytest.approx(121)
+    with Image.open(tmp_path/'out/figure.png') as image:assert list(image.size)==r['png_pixels']

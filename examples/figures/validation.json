@@ -4,7 +4,7 @@
   "installed_wheel_tests": {
     "failed": 0,
     "outside_checkout": true,
-    "passed": 232,
+    "passed": 233,
     "source_path_override": false
   },
   "legacy_default": "byte-identical regression retained",
@@ -17,6 +17,7 @@
   "optional_export": {
     "cairo": "1.18.6",
     "cairosvg": "2.9.1",
+    "explicit_page_height_and_fractional_pixel_rounding_checked": true,
     "pdf_dimensions_and_text_checked": true,
     "pdf_rendered_and_visually_reviewed": true,
     "png_dpi": [
@@ -26,6 +27,7 @@
     "png_resolution_metadata_checked": true
   },
   "python": "3.14",
+  "python_grammar": "production modules parse with Python 3.10 grammar",
   "scientific_tables": "byte-identical across palettes, dimensions and label densities; horizontal glyph/native attributes invariant",
   "scope": "synthetic visual-layout and export tests only"
 }

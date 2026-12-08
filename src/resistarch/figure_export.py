@@ -51,14 +51,21 @@ def export_figure(input_path, output, formats=None, width_mm=None, dpi=300):
                     # Pattern/clip references are local only; all actual fetches are denied too.
                     if re.search(r'url\(\s*[\'"]?#[\w-]+[\'"]?\s*\)',value,re.I) is None:
                         raise ValueError('external CSS resources are not supported')
-        pixels=round(width_mm/25.4*dpi);height=round(pixels*box[3]/box[2])
+        ratio=box[3]/box[2]
+        native_width=re.fullmatch(r'([0-9]+(?:\.[0-9]+)?)mm',root.get('width',''))
+        native_height=re.fullmatch(r'([0-9]+(?:\.[0-9]+)?)mm',root.get('height',''))
+        if native_width and native_height and float(native_width[1])>0:
+            ratio=float(native_height[1])/float(native_width[1])
+        if not math.isfinite(ratio) or ratio<=0:raise ValueError('invalid SVG page aspect ratio')
+        pixels=round(width_mm/25.4*dpi);height=round(pixels*ratio)
         if ('png' in formats and pixels*height>40000000) or height<1:raise ValueError('export exceeds 40 megapixels; reduce width/dpi or label density')
-        receipt.update(formats=formats,png_pixels=[pixels,height],height_mm=width_mm*box[3]/box[2],background='white',font_scope='locally installed fonts; environment-dependent substitution possible')
+        receipt.update(formats=formats,png_pixels=[pixels,height],height_mm=width_mm*ratio,background='white',font_scope='locally installed fonts; environment-dependent substitution possible')
         products={}
         for fmt in formats:
             backend=PNGSurface if fmt=='png' else PDFSurface
             content=backend.convert(bytestring=raw,url_fetcher=_deny_resource,
                 dpi=dpi if fmt=='png' else 72,output_width=pixels if fmt=='png' else width_mm/25.4*72,
+                output_height=height if fmt=='png' else width_mm/25.4*72*ratio,
                 background_color='white',unsafe=False)
             if fmt=='png':
                 with Image.open(io.BytesIO(content)) as image:

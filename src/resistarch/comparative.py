@@ -194,7 +194,7 @@ def comparative_svg(data,flank,style=None):
     natural_height=height*style['width_mm']/1000
     page_height=style['height_mm'] or natural_height
     if page_height<natural_height:raise ValueError('height_mm is too small for the dense layout; increase height, reduce labels or use a smaller label size')
-    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{style['width_mm']}mm" height="{page_height:.2f}mm" viewBox="0 0 1000 {height}" data-bp-scale="{scale:.12f}">',
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{style["width_mm"]}mm" height="{page_height:.2f}mm" viewBox="0 0 1000 {height}" data-bp-scale="{scale:.12f}">',
       '<title>Comparative supplied-annotation neighbourhoods</title>',
       '<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>',
       '<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>',
