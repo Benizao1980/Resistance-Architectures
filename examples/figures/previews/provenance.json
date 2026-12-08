@@ -1,0 +1,56 @@
+{
+  "base_commit": "26c10e4d671b93c462e948f6f02ce8347d16a819",
+  "dense_records": 75,
+  "generator_sha256": "c054459fbc9df32b71b75d265a997907e4dceac1cd9293afef558547715f78ec",
+  "presets": {
+    "earth-anchors": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 16,
+        "labels": "anchors",
+        "palette": "earth",
+        "width_mm": 180
+      },
+      "svg_sha256": "e3f84a68d6c1e6e40c29f66c03ad52bc6c076da2897af905bdbd46e39e7e9bbb"
+    },
+    "muted-all": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 18,
+        "labels": "all",
+        "palette": "muted",
+        "width_mm": 240
+      },
+      "svg_sha256": "8831c19a5c7968424e5500c62a85d901cd64a3a2ca61502149a4ebc096a8845f"
+    },
+    "muted-none": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": null,
+        "label_wrap": 16,
+        "labels": "none",
+        "palette": "muted",
+        "width_mm": 180
+      },
+      "svg_sha256": "4052cbc5ffffe064196b733d8531123bf353ed5c8b04d8dff41808e0e96db793"
+    },
+    "muted-overview": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 16,
+        "labels": "all",
+        "palette": "muted",
+        "width_mm": 180
+      },
+      "svg_sha256": "a61b5c8e9a142e346e05ef16eaf070005111dbe678852e7d884948b666bc4f0b"
+    }
+  },
+  "scope": "generic synthetic rendering only; not empirical validation"
+}

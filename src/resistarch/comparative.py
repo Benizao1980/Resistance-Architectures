@@ -8,6 +8,7 @@ from . import __version__
 from .spatial import load_bundle, geometry, _json
 from .reporting import _tsv
 from .circular import display_fragments
+from .figure_style import normalize_style, PALETTES
 
 FEATURE_FIELDS=['sample_id','assembly_accession_version','assembly_sha256','contig_id','source_sha256','evidence_id','label','role','evidence_status','native_start','native_end','native_strand','anchor_source_sha256','anchor_evidence_id','anchor_native_start','offset_start','offset_end','display_start','display_end','clipped_left','clipped_right','view_state','relationship','gap_bp','overlap_bp','relative_position','orientation']
 PANEL_FIELDS=['sample_id','anchor_evidence_id','anchor_source_sha256','anchor_label','anchor_native_start','anchor_native_end','anchor_native_strand','contig_id','contig_length','boundary','available_start','available_end','context_limited_left','context_limited_right','uncertain_boundary_left','uncertain_boundary_right','panel_state','supplied_records','visible_records','omitted_records','unresolved_role_records','located_mobile_records']
@@ -150,8 +151,13 @@ def compare_manifest(manifest_path,flank=750):
         receipt['valid']=False;receipt['errors'].append(str(exc));return None,receipt
 
 
-def comparative_svg(data,flank):
+def comparative_svg(data,flank,style=None):
     """Shared scale; disjoint label lanes may move vertically, never genomically."""
+    styled=bool(style)
+    style=normalize_style(style)
+    colors=PALETTES[style['palette']]
+    font=14 if style['label_size_pt'] is None else style['label_size_pt']*1000*25.4/(style['width_mm']*72)
+    wrap=style['label_wrap']
     left,right=260,960;scale=(right-left)/(2*flank+1)
     def x(v):return left+(v+flank)*scale
     y=148;layouts=[]
@@ -163,31 +169,39 @@ def comparative_svg(data,flank):
                      for r in visible for part in data['fragments']
                      if (r['sample_id'],r['source_sha256'],r['evidence_id'])==(part['sample_id'],part['source_sha256'],part['evidence_id'])]
             visible.sort(key=lambda r:(r['display_start'],r['source_sha256'],r['evidence_id']))
+        if styled:visible.sort(key=lambda r:(r['display_start'],r['source_sha256'],r['evidence_id'],r.get('fragment_index',0)))
         for r in visible:
             center=(x(r['display_start'])+x(r['display_end']+1))/2
             label=r['label']+(f' [{r["fragment_index"]}/{r["display_fragment_count"]}]' if r.get('display_fragment_count',0)>1 else '')+(' · '+r['evidence_status'] if r['evidence_status']!='observed' else '')
-            chunks=textwrap.wrap(label,width=16,break_on_hyphens=False) if p.get('contig_topology')=='circular' else [label[i:i+16] for i in range(0,len(label),16)]
-            extent=max(map(len,chunks))*14
+            show_label=style['labels']=='all' or (style['labels']=='anchors' and (r['source_sha256'],r['evidence_id'])==(p['anchor_source_sha256'],p['anchor_evidence_id']))
+            chunks=textwrap.wrap(label,width=wrap,break_on_hyphens=False) if show_label else []
+            if not styled and p.get('contig_topology')!='circular':chunks=[label[i:i+16] for i in range(0,len(label),16)]
+            extent=max(map(len,chunks),default=0)*font
             label_x=max(left+extent/2,min(right-extent/2,center))
             lo=min(x(r['display_start']),label_x-extent/2);hi=max(x(r['display_end']+1),label_x+extent/2)
             lane=next((i for i,last in enumerate(lanes) if lo>=last-0.00001),len(lanes))
             if lane==len(lanes):lanes.append(hi)
             else:lanes[lane]=hi
             items.append((r,lane,label_x,chunks))
-        lane_height=max([42]+[28+16*len(item[3]) for item in items])
+        lane_height=max([42]+[(40+font*.35+(font+2)*len(item[3]) if styled and item[3] else 28+16*len(item[3])) for item in items])
+        if styled:
+            lane_height=[max([26]+[(40+font*.35+(font+2)*len(item[3]) if item[3] else 26) for item in items if item[1]==lane]) for lane in range(len(lanes))]
         labels=[p['sample_id'][i:i+12] for i in range(0,len(p['sample_id']),12)]
-        h=max(100,52+max(1,len(lanes))*lane_height,48+len(labels)*18)
+        h=max(100,52+(sum(lane_height) if styled else max(1,len(lanes))*lane_height),48+len(labels)*18)
         layouts.append((p,y,h,lane_height,items,labels));y+=h
     height=y+80
     if height>20000:raise ValueError('figure too tall; restrict the explicit cohort or use shorter display labels')
-    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="{height*.18:.2f}mm" viewBox="0 0 1000 {height}" data-bp-scale="{scale:.12f}">',
+    natural_height=height*style['width_mm']/1000
+    page_height=style['height_mm'] or natural_height
+    if page_height<natural_height:raise ValueError('height_mm is too small for the dense layout; increase height, reduce labels or use a smaller label size')
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{style['width_mm']}mm" height="{page_height:.2f}mm" viewBox="0 0 1000 {height}" data-bp-scale="{scale:.12f}">',
       '<title>Comparative supplied-annotation neighbourhoods</title>',
       '<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>',
       '<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>',
-      '<rect width="100%" height="100%" fill="white"/>','<g font-family="Arial, sans-serif" fill="#263238">',
+      '<rect width="100%" height="100%" fill="white"/>',f'<g font-family="{style["font_family"]}" fill="#263238">',
       f'<text x="24" y="32" font-size="24">{escape(data["title"])}</text>',
       '<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>']
-    for i,(label,color) in enumerate([('Resistance annotation','#247b8a'),('Mobile annotation','#896ca7'),('Other / unresolved role','#a5adb5')]):
+    for i,(label,color) in enumerate(list(zip(('Resistance annotation','Mobile annotation','Other / unresolved role'),colors))):
         xx=24+320*i;out.extend([f'<rect x="{xx}" y="78" width="14" height="14" fill="{color}"/>',f'<text x="{xx+22}" y="90" font-size="14">{label}</text>'])
     out.append('<text x="24" y="117" font-size="14">Dashed: uncertain evidence · Hatching: unavailable context · Slashes: display cut · Flat glyph: unknown strand</text>')
     for p,yy,h,lh,items,labels in layouts:
@@ -211,20 +225,23 @@ def comparative_svg(data,flank):
                     out.append(f'<path d="M{x(offset):.4f} {yy+5}V{bottom}" stroke="#8b969d"{dash}><title>{boundary} contig boundary; {p["boundary"]}</title></path>')
             out.append(f'<path d="M{x(0):.4f} {yy}V{bottom}" stroke="#8b969d" stroke-dasharray="3 4"/>')
             for r,lane,label_x,chunks in items:
-                xx=x(r['display_start']);end=x(r['display_end']+1);cy=yy+18+lane*lh;tip=min(8,(end-xx)/3)
+                xx=x(r['display_start']);end=x(r['display_end']+1);cy=yy+18+(sum(lh[:lane]) if styled else lane*lh);tip=min(8,(end-xx)/3)
                 strand=r['native_strand'];show_tip=(strand=='+' and not r['clipped_right']) or (strand=='-' and not r['clipped_left'])
                 if show_tip and strand=='+':points=[(xx,cy),(end-tip,cy),(end,cy+7),(end-tip,cy+14),(xx,cy+14)]
                 elif show_tip and strand=='-':points=[(xx+tip,cy),(end,cy),(end,cy+14),(xx+tip,cy+14),(xx,cy+7)]
                 else:points=[(xx,cy),(end,cy),(end,cy+14),(xx,cy+14)]
-                color='#247b8a' if r['role']=='resistance_determinant' else ('#896ca7' if r['role']=='mobile_element' else '#a5adb5')
+                color=colors[0] if r['role']=='resistance_determinant' else (colors[1] if r['role']=='mobile_element' else colors[2])
                 uncertain=r['evidence_status']!='observed' or r['role']=='unresolved' or strand=='unknown'
                 dash=' stroke-dasharray="4 3" fill-opacity="0.55"' if uncertain else ''
                 coords=' '.join(f'{a:.4f},{b:.4f}' for a,b in points)
                 out.append(f'<polygon points="{coords}" fill="{color}" stroke="{color}" stroke-width="1.3"{dash} data-evidence-id="{escape(r["evidence_id"],{chr(34):"&quot;"})}" data-native-start="{r["native_start"]}" data-native-end="{r["native_end"]}" data-offset-start="{r["offset_start"]}" data-offset-end="{r["offset_end"]}" data-strand="{strand}"><title>{escape(r["evidence_id"]+": "+r["label"])}; native {r["native_start"]}..{r["native_end"]}; strand {strand}; {r["evidence_status"]}</title></polygon>')
                 for cut,xxcut in [(r['clipped_left'],xx),(r['clipped_right'],end)]:
                     if cut:out.append(f'<path d="M{xxcut-4:.4f} {cy-3}l8 20M{xxcut-1:.4f} {cy-3}l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>')
-                if abs(label_x-(xx+end)/2)>1:out.append(f'<path d="M{(xx+end)/2:.4f} {cy+15}L{label_x:.4f} {cy+19}" stroke="#a5adb5" fill="none"/>')
-                for j,c in enumerate(chunks):out.append(f'<text x="{label_x:.4f}" y="{cy+30+j*16}" text-anchor="middle" font-size="14">{escape(c)}</text>')
+                if chunks and abs(label_x-(xx+end)/2)>1:out.append(f'<path d="M{(xx+end)/2:.4f} {cy+15}L{label_x:.4f} {cy+19}" stroke="#a5adb5" fill="none"/>')
+                for j,c in enumerate(chunks):
+                    label_y=f'{cy+18+font+j*(font+2):.4f}' if styled else str(cy+30+j*16)
+                    label_font=f'{font:.4f}' if styled else '14'
+                    out.append(f'<text x="{label_x:.4f}" y="{label_y}" text-anchor="middle" font-size="{label_font}">{escape(c)}</text>')
             boundary=('closed circle; gold ticks = origin' if p.get('origin_visible') else 'closed circle; origin outside view') if p.get('contig_topology')=='circular' else p['boundary'].replace('_',' ')
             note=f'{boundary}; omitted/unplaced: {p["omitted_records"]}'
             if not p['located_mobile_records']:note+='; no located mobile annotation supplied'
@@ -237,12 +254,13 @@ def comparative_svg(data,flank):
     return '\n'.join(out)+'\n'
 
 
-def write_comparison(manifest,output,flank=750):
+def write_comparison(manifest,output,flank=750,style=None):
     directory=Path(output);directory.mkdir()
     data,receipt=compare_manifest(manifest,flank)
     if data is not None:
         try:
-            svg=comparative_svg(data,flank)
+            svg=comparative_svg(data,flank,style)
+            if style:receipt['figure_style']=normalize_style(style)
         except ValueError as exc:
             receipt['valid']=False;receipt['errors'].append(str(exc));data=None
     if data is not None:

@@ -41,7 +41,29 @@ def main(argv=None):
     comparison.add_argument('--manifest',required=True)
     comparison.add_argument('--output-dir',required=True)
     comparison.add_argument('--flank',type=int,default=750,help='Shared display flank in bp (default750); not a biological proximity threshold')
+    comparison.add_argument('--palette',choices=('classic','muted','earth'))
+    comparison.add_argument('--labels',choices=('all','anchors','none'),help='Label density only; feature glyphs/tables remain complete')
+    comparison.add_argument('--width-mm',type=float)
+    comparison.add_argument('--height-mm',type=float,help='Optional minimum page height; never compresses dense labels')
+    comparison.add_argument('--label-size',type=float,help='Feature label size in points')
+    comparison.add_argument('--label-wrap',type=int,help='Maximum characters per label line')
+    comparison.add_argument('--font-family')
+    export=commands.add_parser('export-figure',help='Offline PDF/PNG export of a self-contained SVG; optional CairoSVG')
+    export.add_argument('--input',required=True)
+    export.add_argument('--output-dir',required=True)
+    export.add_argument('--format',choices=('pdf','png'),action='append',dest='formats',help='Repeat; defaults to both')
+    export.add_argument('--width-mm',type=float,help='Defaults to SVG width in mm, or 180 mm when unspecified')
+    export.add_argument('--dpi',type=int,choices=(300,600),default=300)
     args = parser.parse_args(argv)
+    if args.command == 'export-figure':
+        from .figure_export import export_figure
+        try:
+            receipt=export_figure(args.input,args.output_dir,args.formats,args.width_mm,args.dpi)
+        except OSError as exc:
+            parser.exit(2,f'Choose a new writable export directory ({type(exc).__name__}).\n')
+        print(('PASS' if receipt['valid'] else 'FAIL')+' — figure export only; scientific coordinates unchanged.')
+        for error in receipt['errors']:print(error)
+        return 0 if receipt['valid'] else 1
     if args.command == 'import-annotations':
         from .annotations import write_annotations
         options=vars(args).copy();options.pop('command');output=options.pop('output_dir');options['input_path']=options.pop('input')
@@ -61,7 +83,9 @@ def main(argv=None):
     if args.command == 'compare':
         from .comparative import write_comparison
         try:
-            receipt=write_comparison(args.manifest,args.output_dir,args.flank)
+            style={k:getattr(args,k) for k in ('palette','labels','width_mm','height_mm','label_wrap','font_family') if getattr(args,k) is not None}
+            if args.label_size is not None:style['label_size_pt']=args.label_size
+            receipt=write_comparison(args.manifest,args.output_dir,args.flank,style)
         except OSError as exc:
             parser.exit(2,f'Cannot create complete new comparison outputs ({type(exc).__name__}).\n')
         print(('PASS' if receipt['valid'] else 'FAIL')+' — supplied annotation neighbourhoods; no homology/function inferred.')

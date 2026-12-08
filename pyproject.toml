@@ -13,6 +13,7 @@ authors = [{name = "ResistArch contributors"}]
 dependencies = []
 
 [project.optional-dependencies]
+export = ["cairosvg>=2.9,<3"]
 annotations = ["biopython>=1.85,<2", "gffutils>=0.13,<0.15"]
 test = ["pytest>=8"]
 
