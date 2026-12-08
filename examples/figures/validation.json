@@ -1,6 +1,18 @@
 {
   "core_without_extras": "styled comparison succeeds; missing export produces actionable receipt",
   "date": "2026-12-08",
+  "hosted_tests": {
+    "corroborating_push_run": 48103980741,
+    "maintainer_workflow_commit": "2ae8a00af00626aea597a44d8a0f5d3f133ac34d",
+    "passed_per_version": 233,
+    "python": [
+      "3.10",
+      "3.12",
+      "3.14"
+    ],
+    "run": 48103999349,
+    "scope": "annotation and export extras installed; full suite, not skipped export module"
+  },
   "installed_wheel_tests": {
     "failed": 0,
     "outside_checkout": true,
@@ -11,7 +23,6 @@
   "limitations": [
     "all-label dense proof is intentionally tall, not a journal panel",
     "font substitution and PDF timestamps may vary across environments",
-    "hosted export coverage requires maintainer docs/ci/export-extras.patch; local optional exports tested",
     "synthetic functionality is not empirical spatial validation"
   ],
   "optional_export": {

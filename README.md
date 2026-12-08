@@ -63,6 +63,10 @@ These checks test import and reporting preservation, not spatial accuracy or
 biological detection. Two examples do not establish general performance.
 [Exact scope, denominators and limitations](docs/evaluation/TWO_REFERENCE_MILESTONE.md).
 
+[Scientific applicability and limits](docs/SCIENTIFIC_SCOPE.md) explain how these
+capabilities relate to saved manuscript evidence. Independent empirical spatial
+validation remains outstanding.
+
 ## Getting started
 
 Requires Python 3.10 or later.

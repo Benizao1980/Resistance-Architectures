@@ -1,6 +1,15 @@
 # ResistArch architecture and reusable components
 
-## Implemented Phase 1
+## Current implementation
+
+The dependency-free core now includes evidence QC, offline AMRFinderPlus import,
+descriptive inventories, linear/circular spatial relationships and explicit-anchor
+comparative views. Optional Biopython/gffutils adapters import standard annotations;
+optional CairoSVG exports figures. See [scientific applicability](SCIENTIFIC_SCOPE.md)
+for current capabilities, validation scope and interoperability limits. The sections
+below retain the original Phase 1 design checkpoint, not current feature status.
+
+## Implemented Phase 1 (historical checkpoint)
 
 ```text
 explicit normalized annotation JSON

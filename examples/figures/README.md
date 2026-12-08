@@ -78,3 +78,11 @@ selection and exports PDF plus 300 dpi PNG for all views, and 600 dpi PNG for th
 three compact views. It deliberately avoids the oversized 600 dpi full-label
 proof. Only small SVGs/provenance are committed; binary exports are generated
 locally. These are readability/export tests, not empirical spatial validation.
+
+## Hosted export validation
+
+The maintainer workflow correction at `2ae8a00` installs both optional extras.
+Hosted Python 3.10/3.12/3.14 jobs pass all 233 tests, including actual PDF/PNG
+conversion; export tests are not skipped. `docs/ci/export-extras.patch` is retained
+as the already-applied historical patch and must not be reapplied. This confirms
+software functionality, not empirical spatial or biological accuracy.
