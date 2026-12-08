@@ -23,6 +23,7 @@ def main(argv=None):
     annotations.add_argument('--assembly-fasta',dest='fasta_path')
     annotations.add_argument('--topology',choices=('linear','circular','unknown'),default='unknown',help='Explicit fallback only; cannot contradict source topology')
     annotations.add_argument('--feature-id',dest='feature_ids',action='append',help='Explicit source-bound inventory ID to include; repeat, never automatic downsampling')
+    annotations.add_argument('--report',action='store_true',help='Also write source-record table, QC, unresolved issues and descriptive inventories; no manual roster')
     annotations.add_argument('--role-map',help='Optional JSON keyed by generated evidence IDs; no automatic biological roles')
     for field in ('source-tool','source-version','database-version'):
         annotations.add_argument('--'+field,default='unknown')
@@ -38,7 +39,10 @@ def main(argv=None):
         spatial.add_argument('--'+field,required=True)
     spatial.add_argument('--figure',action='store_true')
     comparison = commands.add_parser('compare', help='Explicit-anchor comparative linear/circular neighbourhoods, tables and editable SVG')
-    comparison.add_argument('--manifest',required=True)
+    comparison_inputs=comparison.add_mutually_exclusive_group(required=True)
+    comparison_inputs.add_argument('--manifest')
+    comparison_inputs.add_argument('--bundle',dest='bundles',action='append',help='Imported bundle directory; repeat for 2-50 samples, with explicit anchors')
+    comparison.add_argument('--anchor',nargs=2,action='append',metavar=('SAMPLE','EVIDENCE_ID'),help='Explicit anchor per bundle; never inferred')
     comparison.add_argument('--output-dir',required=True)
     comparison.add_argument('--flank',type=int,default=750,help='Shared display flank in bp (default750); not a biological proximity threshold')
     comparison.add_argument('--palette',choices=('classic','muted','earth'))
@@ -79,6 +83,7 @@ def main(argv=None):
             print(f"Imported {receipt['feature_records']} feature records; {receipt['normalized_records']} spatial records; {receipt['unresolved_locations']} unresolved locations.")
             print(f"Inspect {Path(output)/'inventory.json'} and {Path(output)/'receipt.json'}.")
             for warning in receipt['warnings']:print('Warning: '+warning)
+            if args.report:print('Source records: source_records.tsv; unresolved issues: unresolved.tsv; inventories: report/.')
             if args.role_map is None:
                 print('For spatial analysis, review role-map-template.json, assign only evidence-supported roles, then reimport with --role-map into a new directory.')
         return 0 if receipt['valid'] else 1
@@ -87,7 +92,12 @@ def main(argv=None):
         try:
             style={k:getattr(args,k) for k in ('palette','labels','width_mm','height_mm','label_wrap','font_family','show_title','show_legend','show_footnotes') if getattr(args,k) is not None}
             if args.label_size is not None:style['label_size_pt']=args.label_size
-            receipt=write_comparison(args.manifest,args.output_dir,args.flank,style)
+            if args.bundles:
+                from .workflow import write_bundle_comparison
+                receipt=write_bundle_comparison(args.bundles,args.anchor,args.output_dir,args.flank,style)
+            else:
+                if args.anchor:parser.error('--anchor belongs with --bundle; manifest anchors are already explicit')
+                receipt=write_comparison(args.manifest,args.output_dir,args.flank,style)
         except OSError as exc:
             parser.exit(2,f'Cannot create complete new comparison outputs ({type(exc).__name__}).\n')
         print(('PASS' if receipt['valid'] else 'FAIL')+' — supplied annotation neighbourhoods; no homology/function inferred.')

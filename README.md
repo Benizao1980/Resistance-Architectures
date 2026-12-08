@@ -67,6 +67,10 @@ biological detection. Two examples do not establish general performance.
 capabilities relate to saved manuscript evidence. Independent empirical spatial
 validation remains outstanding.
 
+[Single-command annotation inventories and bundle comparisons](examples/workflow/README.md)
+reduce manual JSON preparation. [Manuscript applicability and evidence requirements](docs/MANUSCRIPT_APPLICABILITY.md)
+separate supported reporting from missing inputs and biological interpretation.
+
 ## Getting started
 
 Requires Python 3.10 or later.
