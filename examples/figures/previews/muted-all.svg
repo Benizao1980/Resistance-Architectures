@@ -1,0 +1,282 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240mm" height="728.94mm" viewBox="0 0 1000 3037.259259259259" data-bp-scale="0.776914539401">
+<title>Comparative supplied-annotation neighbourhoods</title>
+<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>
+<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#263238">
+<text x="24" y="32" font-size="24">Generic dense annotation neighbourhoods</text>
+<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>
+<rect x="24" y="78" width="14" height="14" fill="#4f7f86"/>
+<text x="46" y="90" font-size="14">Resistance annotation</text>
+<rect x="344" y="78" width="14" height="14" fill="#8b789a"/>
+<text x="366" y="90" font-size="14">Mobile annotation</text>
+<rect x="664" y="78" width="14" height="14" fill="#a4a9ae"/>
+<text x="686" y="90" font-size="14">Other / unresolved role</text>
+<text x="24" y="117" font-size="14">Dashed: uncertain · Hatching: unavailable · Slashes: display cut · Flat: unknown strand · Gold: origin</text>
+<g data-sample="DENSE_A">
+<text x="24" y="163" font-size="18">DENSE_A</text>
+<text x="24" y="186" font-size="14">anchor strand +</text>
+<path data-guide="anchor" d="M609.6115 138V1013.9166666666665" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="415.3829,156.0000 469.5361,156.0000 477.5361,163.0000 469.5361,170.0000 415.3829,170.0000" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f00" data-native-start="1251" data-native-end="1330" data-offset-start="-250" data-offset-end="-171" data-strand="+"><title>f00: generic feature 00 overlapping annotation; native 1251..1330; strand +; observed</title></polygon>
+<text x="446.4595" y="185.7593" text-anchor="middle" font-size="11.7593">generic feature 00</text>
+<text x="446.4595" y="199.5185" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="446.4595" y="213.2778" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="444.3596,227.3935 498.5128,227.3935 498.5128,241.3935 444.3596,241.3935 436.3596,234.3935" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f01" data-native-start="1278" data-native-end="1357" data-offset-start="-223" data-offset-end="-144" data-strand="-"><title>f01: generic feature 01; native 1278..1357; strand -; observed</title></polygon>
+<text x="467.4362" y="257.1528" text-anchor="middle" font-size="11.7593">generic feature 01</text>
+<polygon points="457.3363,298.7870 511.4895,298.7870 519.4895,305.7870 511.4895,312.7870 457.3363,312.7870" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f02" data-native-start="1305" data-native-end="1384" data-offset-start="-196" data-offset-end="-117" data-strand="+"><title>f02: generic feature 02; native 1305..1384; strand +; partial</title></polygon>
+<text x="488.4129" y="328.5463" text-anchor="middle" font-size="11.7593">generic feature 02</text>
+<text x="488.4129" y="342.3056" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="486.3130,356.4213 540.4661,356.4213 540.4661,370.4213 486.3130,370.4213 478.3130,363.4213" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f03" data-native-start="1332" data-native-end="1411" data-offset-start="-169" data-offset-end="-90" data-strand="-"><title>f03: generic feature 03; native 1332..1411; strand -; ambiguous</title></polygon>
+<text x="509.3896" y="386.1806" text-anchor="middle" font-size="11.7593">generic feature 03</text>
+<text x="509.3896" y="399.9398" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="499.2897,414.0556 553.4428,414.0556 561.4428,421.0556 553.4428,428.0556 499.2897,428.0556" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f04" data-native-start="1359" data-native-end="1438" data-offset-start="-142" data-offset-end="-63" data-strand="+"><title>f04: generic feature 04 overlapping annotation; native 1359..1438; strand +; observed</title></polygon>
+<text x="530.3663" y="443.8148" text-anchor="middle" font-size="11.7593">generic feature 04</text>
+<text x="530.3663" y="457.5741" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="530.3663" y="471.3333" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="520.2664,485.4491 582.4195,485.4491 582.4195,499.4491 520.2664,499.4491" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f05" data-native-start="1386" data-native-end="1465" data-offset-start="-115" data-offset-end="-36" data-strand="unknown"><title>f05: generic feature 05; native 1386..1465; strand unknown; observed</title></polygon>
+<text x="551.3430" y="515.2083" text-anchor="middle" font-size="11.7593">generic feature 05</text>
+<polygon points="541.2431,556.8426 595.3962,556.8426 603.3962,563.8426 595.3962,570.8426 541.2431,570.8426" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f06" data-native-start="1413" data-native-end="1492" data-offset-start="-88" data-offset-end="-9" data-strand="+"><title>f06: generic feature 06; native 1413..1492; strand +; partial</title></polygon>
+<text x="572.3196" y="586.6019" text-anchor="middle" font-size="11.7593">generic feature 06</text>
+<text x="572.3196" y="600.3611" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="570.2198,614.4769 624.3729,614.4769 624.3729,628.4769 570.2198,628.4769 562.2198,621.4769" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f07" data-native-start="1440" data-native-end="1519" data-offset-start="-61" data-offset-end="18" data-strand="-"><title>f07: generic feature 07; native 1440..1519; strand -; ambiguous</title></polygon>
+<text x="593.2963" y="644.2361" text-anchor="middle" font-size="11.7593">generic feature 07</text>
+<text x="593.2963" y="657.9954" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="583.1964,672.1111 637.3496,672.1111 645.3496,679.1111 637.3496,686.1111 583.1964,686.1111" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f08" data-native-start="1467" data-native-end="1546" data-offset-start="-34" data-offset-end="45" data-strand="+"><title>f08: generic feature 08 overlapping annotation; native 1467..1546; strand +; observed</title></polygon>
+<text x="614.2730" y="701.8704" text-anchor="middle" font-size="11.7593">generic feature 08</text>
+<text x="614.2730" y="715.6296" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="614.2730" y="729.3889" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="612.1731,743.5046 666.3263,743.5046 666.3263,757.5046 612.1731,757.5046 604.1731,750.5046" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f09" data-native-start="1494" data-native-end="1573" data-offset-start="-7" data-offset-end="72" data-strand="-"><title>f09: generic feature 09; native 1494..1573; strand -; observed</title></polygon>
+<text x="635.2497" y="773.2639" text-anchor="middle" font-size="11.7593">generic feature 09</text>
+<polygon points="609.6115,156.0000 679.3030,156.0000 687.3030,163.0000 679.3030,170.0000 609.6115,170.0000" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="1501" data-native-end="1600" data-offset-start="0" data-offset-end="99" data-strand="+"><title>anchor: selected anchor; native 1501..1600; strand +; observed</title></polygon>
+<text x="648.4573" y="185.7593" text-anchor="middle" font-size="11.7593">selected anchor</text>
+<polygon points="625.1498,787.3796 679.3030,787.3796 687.3030,794.3796 679.3030,801.3796 625.1498,801.3796" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f10" data-native-start="1521" data-native-end="1600" data-offset-start="20" data-offset-end="99" data-strand="+"><title>f10: generic feature 10; native 1521..1600; strand +; partial</title></polygon>
+<text x="656.2264" y="817.1389" text-anchor="middle" font-size="11.7593">generic feature 10</text>
+<text x="656.2264" y="830.8981" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="654.1265,845.0139 708.2797,845.0139 708.2797,859.0139 654.1265,859.0139 646.1265,852.0139" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f11" data-native-start="1548" data-native-end="1627" data-offset-start="47" data-offset-end="126" data-strand="-"><title>f11: generic feature 11; native 1548..1627; strand -; ambiguous</title></polygon>
+<text x="677.2031" y="874.7731" text-anchor="middle" font-size="11.7593">generic feature 11</text>
+<text x="677.2031" y="888.5324" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="667.1032,227.3935 721.2564,227.3935 729.2564,234.3935 721.2564,241.3935 667.1032,241.3935" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f12" data-native-start="1575" data-native-end="1654" data-offset-start="74" data-offset-end="153" data-strand="+"><title>f12: generic feature 12 overlapping annotation; native 1575..1654; strand +; observed</title></polygon>
+<text x="698.1798" y="257.1528" text-anchor="middle" font-size="11.7593">generic feature 12</text>
+<text x="698.1798" y="270.9120" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="698.1798" y="284.6713" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="696.0799,298.7870 750.2331,298.7870 750.2331,312.7870 696.0799,312.7870 688.0799,305.7870" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f13" data-native-start="1602" data-native-end="1681" data-offset-start="101" data-offset-end="180" data-strand="-"><title>f13: generic feature 13; native 1602..1681; strand -; observed</title></polygon>
+<text x="719.1565" y="328.5463" text-anchor="middle" font-size="11.7593">generic feature 13</text>
+<polygon points="709.0566,356.4213 763.2098,356.4213 771.2098,363.4213 763.2098,370.4213 709.0566,370.4213" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f14" data-native-start="1629" data-native-end="1708" data-offset-start="128" data-offset-end="207" data-strand="+"><title>f14: generic feature 14; native 1629..1708; strand +; partial</title></polygon>
+<text x="740.1332" y="386.1806" text-anchor="middle" font-size="11.7593">generic feature 14</text>
+<text x="740.1332" y="399.9398" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="738.0333,414.0556 792.1865,414.0556 792.1865,428.0556 738.0333,428.0556 730.0333,421.0556" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f15" data-native-start="1656" data-native-end="1735" data-offset-start="155" data-offset-end="234" data-strand="-"><title>f15: generic feature 15; native 1656..1735; strand -; ambiguous</title></polygon>
+<text x="761.1099" y="443.8148" text-anchor="middle" font-size="11.7593">generic feature 15</text>
+<text x="761.1099" y="457.5741" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="751.0100,485.4491 805.1632,485.4491 813.1632,492.4491 805.1632,499.4491 751.0100,499.4491" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f16" data-native-start="1683" data-native-end="1762" data-offset-start="182" data-offset-end="261" data-strand="+"><title>f16: generic feature 16 overlapping annotation; native 1683..1762; strand +; observed</title></polygon>
+<text x="782.0866" y="515.2083" text-anchor="middle" font-size="11.7593">generic feature 16</text>
+<text x="782.0866" y="528.9676" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="782.0866" y="542.7269" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="779.9867,556.8426 834.1398,556.8426 834.1398,570.8426 779.9867,570.8426 771.9867,563.8426" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f17" data-native-start="1710" data-native-end="1789" data-offset-start="209" data-offset-end="288" data-strand="-"><title>f17: generic feature 17; native 1710..1789; strand -; observed</title></polygon>
+<text x="803.0633" y="586.6019" text-anchor="middle" font-size="11.7593">generic feature 17</text>
+<polygon points="792.9634,614.4769 847.1165,614.4769 855.1165,621.4769 847.1165,628.4769 792.9634,628.4769" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f18" data-native-start="1737" data-native-end="1816" data-offset-start="236" data-offset-end="315" data-strand="+"><title>f18: generic feature 18; native 1737..1816; strand +; partial</title></polygon>
+<text x="824.0400" y="644.2361" text-anchor="middle" font-size="11.7593">generic feature 18</text>
+<text x="824.0400" y="657.9954" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="821.9401,156.0000 876.0932,156.0000 876.0932,170.0000 821.9401,170.0000 813.9401,163.0000" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f19" data-native-start="1764" data-native-end="1843" data-offset-start="263" data-offset-end="342" data-strand="-"><title>f19: generic feature 19; native 1764..1843; strand -; ambiguous</title></polygon>
+<text x="845.0166" y="185.7593" text-anchor="middle" font-size="11.7593">generic feature 19</text>
+<text x="845.0166" y="199.5185" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="834.9168,672.1111 889.0699,672.1111 897.0699,679.1111 889.0699,686.1111 834.9168,686.1111" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f20" data-native-start="1791" data-native-end="1870" data-offset-start="290" data-offset-end="369" data-strand="+"><title>f20: generic feature 20 overlapping annotation; native 1791..1870; strand +; observed</title></polygon>
+<path d="M865.9933 687.1111111111111L854.1667 691.1111111111111" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="701.8704" text-anchor="middle" font-size="11.7593">generic feature 20</text>
+<text x="854.1667" y="715.6296" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="854.1667" y="729.3889" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="863.8935,743.5046 918.0466,743.5046 918.0466,757.5046 863.8935,757.5046 855.8935,750.5046" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f21" data-native-start="1818" data-native-end="1897" data-offset-start="317" data-offset-end="396" data-strand="-"><title>f21: generic feature 21; native 1818..1897; strand -; observed</title></polygon>
+<path d="M886.9700 758.5046296296297L854.1667 762.5046296296297" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="773.2639" text-anchor="middle" font-size="11.7593">generic feature 21</text>
+<polygon points="876.8701,902.6481 931.0233,902.6481 939.0233,909.6481 931.0233,916.6481 876.8701,916.6481" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f22" data-native-start="1845" data-native-end="1924" data-offset-start="344" data-offset-end="423" data-strand="+"><title>f22: generic feature 22; native 1845..1924; strand +; partial</title></polygon>
+<path d="M907.9467 917.6481481481482L854.1667 921.6481481481482" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="932.4074" text-anchor="middle" font-size="11.7593">generic feature 22</text>
+<text x="854.1667" y="946.1667" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="905.8468,960.2824 960.0000,960.2824 960.0000,974.2824 905.8468,974.2824 897.8468,967.2824" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f23" data-native-start="1872" data-native-end="1951" data-offset-start="371" data-offset-end="450" data-strand="-"><title>f23: generic feature 23; native 1872..1951; strand -; ambiguous</title></polygon>
+<path d="M928.9234 975.2824074074074L854.1667 979.2824074074074" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="990.0417" text-anchor="middle" font-size="11.7593">generic feature 23</text>
+<text x="854.1667" y="1003.8009" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<text x="260" y="1032.9166666666665" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 1035.9166666666665H960" stroke="#dce1e4"/></g>
+<g data-sample="DENSE_B">
+<text x="24" y="1068.9166666666665" font-size="18">DENSE_B</text>
+<text x="24" y="1091.9166666666665" font-size="14">anchor strand +</text>
+<path data-origin-offset="-39" d="M579.3119 1043.9166666666665V1919.833333333333" stroke="#986b1b" stroke-width="1.8" stroke-dasharray="3 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>
+<path data-guide="anchor" d="M609.6115 1043.9166666666665V1919.833333333333" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="415.3829,1061.9167 469.5361,1061.9167 477.5361,1068.9167 469.5361,1075.9167 415.3829,1075.9167" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f00" data-native-start="3790" data-native-end="3869" data-offset-start="-250" data-offset-end="-171" data-strand="+"><title>f00: generic feature 00 overlapping annotation; native 3790..3869; strand +; observed</title></polygon>
+<text x="446.4595" y="1091.6759" text-anchor="middle" font-size="11.7593">generic feature 00</text>
+<text x="446.4595" y="1105.4352" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="446.4595" y="1119.1944" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="444.3596,1133.3102 498.5128,1133.3102 498.5128,1147.3102 444.3596,1147.3102 436.3596,1140.3102" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f01" data-native-start="3817" data-native-end="3896" data-offset-start="-223" data-offset-end="-144" data-strand="-"><title>f01: generic feature 01; native 3817..3896; strand -; observed</title></polygon>
+<text x="467.4362" y="1163.0694" text-anchor="middle" font-size="11.7593">generic feature 01</text>
+<polygon points="457.3363,1204.7037 511.4895,1204.7037 519.4895,1211.7037 511.4895,1218.7037 457.3363,1218.7037" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f02" data-native-start="3844" data-native-end="3923" data-offset-start="-196" data-offset-end="-117" data-strand="+"><title>f02: generic feature 02; native 3844..3923; strand +; partial</title></polygon>
+<text x="488.4129" y="1234.4630" text-anchor="middle" font-size="11.7593">generic feature 02</text>
+<text x="488.4129" y="1248.2222" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="486.3130,1262.3380 540.4661,1262.3380 540.4661,1276.3380 486.3130,1276.3380 478.3130,1269.3380" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f03" data-native-start="3871" data-native-end="3950" data-offset-start="-169" data-offset-end="-90" data-strand="-"><title>f03: generic feature 03; native 3871..3950; strand -; ambiguous</title></polygon>
+<text x="509.3896" y="1292.0972" text-anchor="middle" font-size="11.7593">generic feature 03</text>
+<text x="509.3896" y="1305.8565" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="499.2897,1319.9722 553.4428,1319.9722 561.4428,1326.9722 553.4428,1333.9722 499.2897,1333.9722" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f04" data-native-start="3898" data-native-end="3977" data-offset-start="-142" data-offset-end="-63" data-strand="+"><title>f04: generic feature 04 overlapping annotation; native 3898..3977; strand +; observed</title></polygon>
+<text x="530.3663" y="1349.7315" text-anchor="middle" font-size="11.7593">generic feature 04</text>
+<text x="530.3663" y="1363.4907" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="530.3663" y="1377.2500" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="520.2664,1391.3657 582.4195,1391.3657 582.4195,1405.3657 520.2664,1405.3657" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f05" data-native-start="3925" data-native-end="4" data-offset-start="-115" data-offset-end="-36" data-strand="unknown"><title>f05: generic feature 05; native 3925..4; strand unknown; observed</title></polygon>
+<text x="551.3430" y="1421.1250" text-anchor="middle" font-size="11.7593">generic feature 05</text>
+<polygon points="541.2431,1462.7593 595.3962,1462.7593 603.3962,1469.7593 595.3962,1476.7593 541.2431,1476.7593" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f06" data-native-start="3952" data-native-end="31" data-offset-start="-88" data-offset-end="-9" data-strand="+"><title>f06: generic feature 06; native 3952..31; strand +; partial</title></polygon>
+<text x="572.3196" y="1492.5185" text-anchor="middle" font-size="11.7593">generic feature 06</text>
+<text x="572.3196" y="1506.2778" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="570.2198,1520.3935 624.3729,1520.3935 624.3729,1534.3935 570.2198,1534.3935 562.2198,1527.3935" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f07" data-native-start="3979" data-native-end="58" data-offset-start="-61" data-offset-end="18" data-strand="-"><title>f07: generic feature 07; native 3979..58; strand -; ambiguous</title></polygon>
+<text x="593.2963" y="1550.1528" text-anchor="middle" font-size="11.7593">generic feature 07</text>
+<text x="593.2963" y="1563.9120" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="583.1964,1578.0278 637.3496,1578.0278 645.3496,1585.0278 637.3496,1592.0278 583.1964,1592.0278" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f08" data-native-start="6" data-native-end="85" data-offset-start="-34" data-offset-end="45" data-strand="+"><title>f08: generic feature 08 overlapping annotation; native 6..85; strand +; observed</title></polygon>
+<text x="614.2730" y="1607.7870" text-anchor="middle" font-size="11.7593">generic feature 08</text>
+<text x="614.2730" y="1621.5463" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="614.2730" y="1635.3056" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="612.1731,1649.4213 666.3263,1649.4213 666.3263,1663.4213 612.1731,1663.4213 604.1731,1656.4213" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f09" data-native-start="33" data-native-end="112" data-offset-start="-7" data-offset-end="72" data-strand="-"><title>f09: generic feature 09; native 33..112; strand -; observed</title></polygon>
+<text x="635.2497" y="1679.1806" text-anchor="middle" font-size="11.7593">generic feature 09</text>
+<polygon points="609.6115,1061.9167 679.3030,1061.9167 687.3030,1068.9167 679.3030,1075.9167 609.6115,1075.9167" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="40" data-native-end="139" data-offset-start="0" data-offset-end="99" data-strand="+"><title>anchor: selected anchor; native 40..139; strand +; observed</title></polygon>
+<text x="648.4573" y="1091.6759" text-anchor="middle" font-size="11.7593">selected anchor</text>
+<polygon points="625.1498,1693.2963 679.3030,1693.2963 687.3030,1700.2963 679.3030,1707.2963 625.1498,1707.2963" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f10" data-native-start="60" data-native-end="139" data-offset-start="20" data-offset-end="99" data-strand="+"><title>f10: generic feature 10; native 60..139; strand +; partial</title></polygon>
+<text x="656.2264" y="1723.0556" text-anchor="middle" font-size="11.7593">generic feature 10</text>
+<text x="656.2264" y="1736.8148" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="654.1265,1750.9306 708.2797,1750.9306 708.2797,1764.9306 654.1265,1764.9306 646.1265,1757.9306" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f11" data-native-start="87" data-native-end="166" data-offset-start="47" data-offset-end="126" data-strand="-"><title>f11: generic feature 11; native 87..166; strand -; ambiguous</title></polygon>
+<text x="677.2031" y="1780.6898" text-anchor="middle" font-size="11.7593">generic feature 11</text>
+<text x="677.2031" y="1794.4491" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="667.1032,1133.3102 721.2564,1133.3102 729.2564,1140.3102 721.2564,1147.3102 667.1032,1147.3102" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f12" data-native-start="114" data-native-end="193" data-offset-start="74" data-offset-end="153" data-strand="+"><title>f12: generic feature 12 overlapping annotation; native 114..193; strand +; observed</title></polygon>
+<text x="698.1798" y="1163.0694" text-anchor="middle" font-size="11.7593">generic feature 12</text>
+<text x="698.1798" y="1176.8287" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="698.1798" y="1190.5880" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="696.0799,1204.7037 750.2331,1204.7037 750.2331,1218.7037 696.0799,1218.7037 688.0799,1211.7037" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f13" data-native-start="141" data-native-end="220" data-offset-start="101" data-offset-end="180" data-strand="-"><title>f13: generic feature 13; native 141..220; strand -; observed</title></polygon>
+<text x="719.1565" y="1234.4630" text-anchor="middle" font-size="11.7593">generic feature 13</text>
+<polygon points="709.0566,1262.3380 763.2098,1262.3380 771.2098,1269.3380 763.2098,1276.3380 709.0566,1276.3380" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f14" data-native-start="168" data-native-end="247" data-offset-start="128" data-offset-end="207" data-strand="+"><title>f14: generic feature 14; native 168..247; strand +; partial</title></polygon>
+<text x="740.1332" y="1292.0972" text-anchor="middle" font-size="11.7593">generic feature 14</text>
+<text x="740.1332" y="1305.8565" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="738.0333,1319.9722 792.1865,1319.9722 792.1865,1333.9722 738.0333,1333.9722 730.0333,1326.9722" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f15" data-native-start="195" data-native-end="274" data-offset-start="155" data-offset-end="234" data-strand="-"><title>f15: generic feature 15; native 195..274; strand -; ambiguous</title></polygon>
+<text x="761.1099" y="1349.7315" text-anchor="middle" font-size="11.7593">generic feature 15</text>
+<text x="761.1099" y="1363.4907" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="751.0100,1391.3657 805.1632,1391.3657 813.1632,1398.3657 805.1632,1405.3657 751.0100,1405.3657" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f16" data-native-start="222" data-native-end="301" data-offset-start="182" data-offset-end="261" data-strand="+"><title>f16: generic feature 16 overlapping annotation; native 222..301; strand +; observed</title></polygon>
+<text x="782.0866" y="1421.1250" text-anchor="middle" font-size="11.7593">generic feature 16</text>
+<text x="782.0866" y="1434.8843" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="782.0866" y="1448.6435" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="779.9867,1462.7593 834.1398,1462.7593 834.1398,1476.7593 779.9867,1476.7593 771.9867,1469.7593" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f17" data-native-start="249" data-native-end="328" data-offset-start="209" data-offset-end="288" data-strand="-"><title>f17: generic feature 17; native 249..328; strand -; observed</title></polygon>
+<text x="803.0633" y="1492.5185" text-anchor="middle" font-size="11.7593">generic feature 17</text>
+<polygon points="792.9634,1520.3935 847.1165,1520.3935 855.1165,1527.3935 847.1165,1534.3935 792.9634,1534.3935" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f18" data-native-start="276" data-native-end="355" data-offset-start="236" data-offset-end="315" data-strand="+"><title>f18: generic feature 18; native 276..355; strand +; partial</title></polygon>
+<text x="824.0400" y="1550.1528" text-anchor="middle" font-size="11.7593">generic feature 18</text>
+<text x="824.0400" y="1563.9120" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="821.9401,1061.9167 876.0932,1061.9167 876.0932,1075.9167 821.9401,1075.9167 813.9401,1068.9167" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f19" data-native-start="303" data-native-end="382" data-offset-start="263" data-offset-end="342" data-strand="-"><title>f19: generic feature 19; native 303..382; strand -; ambiguous</title></polygon>
+<text x="845.0166" y="1091.6759" text-anchor="middle" font-size="11.7593">generic feature 19</text>
+<text x="845.0166" y="1105.4352" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="834.9168,1578.0278 889.0699,1578.0278 897.0699,1585.0278 889.0699,1592.0278 834.9168,1592.0278" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f20" data-native-start="330" data-native-end="409" data-offset-start="290" data-offset-end="369" data-strand="+"><title>f20: generic feature 20 overlapping annotation; native 330..409; strand +; observed</title></polygon>
+<path d="M865.9933 1593.0277777777776L854.1667 1597.0277777777776" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="1607.7870" text-anchor="middle" font-size="11.7593">generic feature 20</text>
+<text x="854.1667" y="1621.5463" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="854.1667" y="1635.3056" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="863.8935,1649.4213 918.0466,1649.4213 918.0466,1663.4213 863.8935,1663.4213 855.8935,1656.4213" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f21" data-native-start="357" data-native-end="436" data-offset-start="317" data-offset-end="396" data-strand="-"><title>f21: generic feature 21; native 357..436; strand -; observed</title></polygon>
+<path d="M886.9700 1664.421296296296L854.1667 1668.421296296296" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="1679.1806" text-anchor="middle" font-size="11.7593">generic feature 21</text>
+<polygon points="876.8701,1808.5648 931.0233,1808.5648 939.0233,1815.5648 931.0233,1822.5648 876.8701,1822.5648" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f22" data-native-start="384" data-native-end="463" data-offset-start="344" data-offset-end="423" data-strand="+"><title>f22: generic feature 22; native 384..463; strand +; partial</title></polygon>
+<path d="M907.9467 1823.5648148148148L854.1667 1827.5648148148148" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="1838.3241" text-anchor="middle" font-size="11.7593">generic feature 22</text>
+<text x="854.1667" y="1852.0833" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="905.8468,1866.1991 960.0000,1866.1991 960.0000,1880.1991 905.8468,1880.1991 897.8468,1873.1991" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f23" data-native-start="411" data-native-end="490" data-offset-start="371" data-offset-end="450" data-strand="-"><title>f23: generic feature 23; native 411..490; strand -; ambiguous</title></polygon>
+<path d="M928.9234 1881.199074074074L854.1667 1885.199074074074" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="1895.9583" text-anchor="middle" font-size="11.7593">generic feature 23</text>
+<text x="854.1667" y="1909.7176" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<text x="260" y="1938.833333333333" font-size="14">closed circle; gold ticks = origin; omitted/unplaced: 0</text>
+<path d="M260 1941.833333333333H960" stroke="#dce1e4"/></g>
+<g data-sample="DENSE_C">
+<text x="24" y="1974.833333333333" font-size="18">DENSE_C</text>
+<text x="24" y="1997.833333333333" font-size="14">anchor strand +</text>
+<rect x="260.0000" y="1954.833333333333" width="241.6204" height="972.425925925926" fill="url(#unavailable)"/>
+<path d="M501.6204 1954.833333333333V2927.259259259259" stroke="#8b969d" stroke-dasharray="4 3"><title>left contig boundary; assembly_break</title></path>
+<path data-guide="anchor" d="M609.6115 1949.833333333333V2927.259259259259" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="501.6204,1967.8333 555.7736,1967.8333 563.7736,1974.8333 555.7736,1981.8333 501.6204,1981.8333" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f00" data-native-start="1" data-native-end="80" data-offset-start="-139" data-offset-end="-60" data-strand="+"><title>f00: generic feature 00 overlapping annotation; native 1..80; strand +; observed</title></polygon>
+<text x="532.6970" y="1997.5926" text-anchor="middle" font-size="11.7593">generic feature 00</text>
+<text x="532.6970" y="2011.3519" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="532.6970" y="2025.1111" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="509.6204,2039.2269 563.7736,2039.2269 563.7736,2053.2269 509.6204,2053.2269 501.6204,2046.2269" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f01" data-native-start="1" data-native-end="80" data-offset-start="-139" data-offset-end="-60" data-strand="-"><title>f01: generic feature 01; native 1..80; strand -; observed</title></polygon>
+<text x="532.6970" y="2068.9861" text-anchor="middle" font-size="11.7593">generic feature 01</text>
+<polygon points="501.6204,2110.6204 555.7736,2110.6204 563.7736,2117.6204 555.7736,2124.6204 501.6204,2124.6204" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f02" data-native-start="1" data-native-end="80" data-offset-start="-139" data-offset-end="-60" data-strand="+"><title>f02: generic feature 02; native 1..80; strand +; partial</title></polygon>
+<text x="532.6970" y="2140.3796" text-anchor="middle" font-size="11.7593">generic feature 02</text>
+<text x="532.6970" y="2154.1389" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="509.6204,2168.2546 563.7736,2168.2546 563.7736,2182.2546 509.6204,2182.2546 501.6204,2175.2546" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f03" data-native-start="1" data-native-end="80" data-offset-start="-139" data-offset-end="-60" data-strand="-"><title>f03: generic feature 03; native 1..80; strand -; ambiguous</title></polygon>
+<text x="532.6970" y="2198.0139" text-anchor="middle" font-size="11.7593">generic feature 03</text>
+<text x="532.6970" y="2211.7731" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="501.6204,2225.8889 555.7736,2225.8889 563.7736,2232.8889 555.7736,2239.8889 501.6204,2239.8889" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f04" data-native-start="1" data-native-end="80" data-offset-start="-139" data-offset-end="-60" data-strand="+"><title>f04: generic feature 04 overlapping annotation; native 1..80; strand +; observed</title></polygon>
+<text x="532.6970" y="2255.6481" text-anchor="middle" font-size="11.7593">generic feature 04</text>
+<text x="532.6970" y="2269.4074" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="532.6970" y="2283.1667" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="520.2664,2297.2824 582.4195,2297.2824 582.4195,2311.2824 520.2664,2311.2824" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f05" data-native-start="25" data-native-end="104" data-offset-start="-115" data-offset-end="-36" data-strand="unknown"><title>f05: generic feature 05; native 25..104; strand unknown; observed</title></polygon>
+<text x="551.3430" y="2327.0417" text-anchor="middle" font-size="11.7593">generic feature 05</text>
+<polygon points="541.2431,2368.6759 595.3962,2368.6759 603.3962,2375.6759 595.3962,2382.6759 541.2431,2382.6759" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f06" data-native-start="52" data-native-end="131" data-offset-start="-88" data-offset-end="-9" data-strand="+"><title>f06: generic feature 06; native 52..131; strand +; partial</title></polygon>
+<text x="572.3196" y="2398.4352" text-anchor="middle" font-size="11.7593">generic feature 06</text>
+<text x="572.3196" y="2412.1944" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="570.2198,2426.3102 624.3729,2426.3102 624.3729,2440.3102 570.2198,2440.3102 562.2198,2433.3102" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f07" data-native-start="79" data-native-end="158" data-offset-start="-61" data-offset-end="18" data-strand="-"><title>f07: generic feature 07; native 79..158; strand -; ambiguous</title></polygon>
+<text x="593.2963" y="2456.0694" text-anchor="middle" font-size="11.7593">generic feature 07</text>
+<text x="593.2963" y="2469.8287" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="583.1964,2483.9444 637.3496,2483.9444 645.3496,2490.9444 637.3496,2497.9444 583.1964,2497.9444" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f08" data-native-start="106" data-native-end="185" data-offset-start="-34" data-offset-end="45" data-strand="+"><title>f08: generic feature 08 overlapping annotation; native 106..185; strand +; observed</title></polygon>
+<text x="614.2730" y="2513.7037" text-anchor="middle" font-size="11.7593">generic feature 08</text>
+<text x="614.2730" y="2527.4630" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="614.2730" y="2541.2222" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="612.1731,2555.3380 666.3263,2555.3380 666.3263,2569.3380 612.1731,2569.3380 604.1731,2562.3380" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f09" data-native-start="133" data-native-end="212" data-offset-start="-7" data-offset-end="72" data-strand="-"><title>f09: generic feature 09; native 133..212; strand -; observed</title></polygon>
+<text x="635.2497" y="2585.0972" text-anchor="middle" font-size="11.7593">generic feature 09</text>
+<polygon points="609.6115,2599.2130 679.3030,2599.2130 687.3030,2606.2130 679.3030,2613.2130 609.6115,2613.2130" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="140" data-native-end="239" data-offset-start="0" data-offset-end="99" data-strand="+"><title>anchor: selected anchor; native 140..239; strand +; observed</title></polygon>
+<text x="648.4573" y="2628.9722" text-anchor="middle" font-size="11.7593">selected anchor</text>
+<polygon points="625.1498,2643.0880 679.3030,2643.0880 687.3030,2650.0880 679.3030,2657.0880 625.1498,2657.0880" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f10" data-native-start="160" data-native-end="239" data-offset-start="20" data-offset-end="99" data-strand="+"><title>f10: generic feature 10; native 160..239; strand +; partial</title></polygon>
+<text x="656.2264" y="2672.8472" text-anchor="middle" font-size="11.7593">generic feature 10</text>
+<text x="656.2264" y="2686.6065" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="654.1265,2700.7222 708.2797,2700.7222 708.2797,2714.7222 654.1265,2714.7222 646.1265,2707.7222" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f11" data-native-start="187" data-native-end="266" data-offset-start="47" data-offset-end="126" data-strand="-"><title>f11: generic feature 11; native 187..266; strand -; ambiguous</title></polygon>
+<text x="677.2031" y="2730.4815" text-anchor="middle" font-size="11.7593">generic feature 11</text>
+<text x="677.2031" y="2744.2407" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="667.1032,2758.3565 721.2564,2758.3565 729.2564,2765.3565 721.2564,2772.3565 667.1032,2772.3565" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f12" data-native-start="214" data-native-end="293" data-offset-start="74" data-offset-end="153" data-strand="+"><title>f12: generic feature 12 overlapping annotation; native 214..293; strand +; observed</title></polygon>
+<text x="698.1798" y="2788.1157" text-anchor="middle" font-size="11.7593">generic feature 12</text>
+<text x="698.1798" y="2801.8750" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="698.1798" y="2815.6343" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="696.0799,2829.7500 750.2331,2829.7500 750.2331,2843.7500 696.0799,2843.7500 688.0799,2836.7500" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f13" data-native-start="241" data-native-end="320" data-offset-start="101" data-offset-end="180" data-strand="-"><title>f13: generic feature 13; native 241..320; strand -; observed</title></polygon>
+<text x="719.1565" y="2859.5093" text-anchor="middle" font-size="11.7593">generic feature 13</text>
+<polygon points="709.0566,2873.6250 763.2098,2873.6250 771.2098,2880.6250 763.2098,2887.6250 709.0566,2887.6250" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f14" data-native-start="268" data-native-end="347" data-offset-start="128" data-offset-end="207" data-strand="+"><title>f14: generic feature 14; native 268..347; strand +; partial</title></polygon>
+<text x="740.1332" y="2903.3843" text-anchor="middle" font-size="11.7593">generic feature 14</text>
+<text x="740.1332" y="2917.1435" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="738.0333,1967.8333 792.1865,1967.8333 792.1865,1981.8333 738.0333,1981.8333 730.0333,1974.8333" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f15" data-native-start="295" data-native-end="374" data-offset-start="155" data-offset-end="234" data-strand="-"><title>f15: generic feature 15; native 295..374; strand -; ambiguous</title></polygon>
+<text x="761.1099" y="1997.5926" text-anchor="middle" font-size="11.7593">generic feature 15</text>
+<text x="761.1099" y="2011.3519" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="751.0100,2039.2269 805.1632,2039.2269 813.1632,2046.2269 805.1632,2053.2269 751.0100,2053.2269" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f16" data-native-start="322" data-native-end="401" data-offset-start="182" data-offset-end="261" data-strand="+"><title>f16: generic feature 16 overlapping annotation; native 322..401; strand +; observed</title></polygon>
+<text x="782.0866" y="2068.9861" text-anchor="middle" font-size="11.7593">generic feature 16</text>
+<text x="782.0866" y="2082.7454" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="782.0866" y="2096.5046" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="779.9867,2110.6204 834.1398,2110.6204 834.1398,2124.6204 779.9867,2124.6204 771.9867,2117.6204" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f17" data-native-start="349" data-native-end="428" data-offset-start="209" data-offset-end="288" data-strand="-"><title>f17: generic feature 17; native 349..428; strand -; observed</title></polygon>
+<text x="803.0633" y="2140.3796" text-anchor="middle" font-size="11.7593">generic feature 17</text>
+<polygon points="792.9634,2168.2546 847.1165,2168.2546 855.1165,2175.2546 847.1165,2182.2546 792.9634,2182.2546" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f18" data-native-start="376" data-native-end="455" data-offset-start="236" data-offset-end="315" data-strand="+"><title>f18: generic feature 18; native 376..455; strand +; partial</title></polygon>
+<text x="824.0400" y="2198.0139" text-anchor="middle" font-size="11.7593">generic feature 18</text>
+<text x="824.0400" y="2211.7731" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="821.9401,2225.8889 876.0932,2225.8889 876.0932,2239.8889 821.9401,2239.8889 813.9401,2232.8889" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f19" data-native-start="403" data-native-end="482" data-offset-start="263" data-offset-end="342" data-strand="-"><title>f19: generic feature 19; native 403..482; strand -; ambiguous</title></polygon>
+<text x="845.0166" y="2255.6481" text-anchor="middle" font-size="11.7593">generic feature 19</text>
+<text x="845.0166" y="2269.4074" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<polygon points="834.9168,2297.2824 889.0699,2297.2824 897.0699,2304.2824 889.0699,2311.2824 834.9168,2311.2824" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="f20" data-native-start="430" data-native-end="509" data-offset-start="290" data-offset-end="369" data-strand="+"><title>f20: generic feature 20 overlapping annotation; native 430..509; strand +; observed</title></polygon>
+<path d="M865.9933 2312.282407407407L854.1667 2316.282407407407" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="2327.0417" text-anchor="middle" font-size="11.7593">generic feature 20</text>
+<text x="854.1667" y="2340.8009" text-anchor="middle" font-size="11.7593">overlapping</text>
+<text x="854.1667" y="2354.5602" text-anchor="middle" font-size="11.7593">annotation</text>
+<polygon points="863.8935,2368.6759 918.0466,2368.6759 918.0466,2382.6759 863.8935,2382.6759 855.8935,2375.6759" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="f21" data-native-start="457" data-native-end="536" data-offset-start="317" data-offset-end="396" data-strand="-"><title>f21: generic feature 21; native 457..536; strand -; observed</title></polygon>
+<path d="M886.9700 2383.6759259259256L854.1667 2387.6759259259256" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="2398.4352" text-anchor="middle" font-size="11.7593">generic feature 21</text>
+<polygon points="876.8701,2426.3102 931.0233,2426.3102 939.0233,2433.3102 931.0233,2440.3102 876.8701,2440.3102" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f22" data-native-start="484" data-native-end="563" data-offset-start="344" data-offset-end="423" data-strand="+"><title>f22: generic feature 22; native 484..563; strand +; partial</title></polygon>
+<path d="M907.9467 2441.3101851851848L854.1667 2445.3101851851848" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="2456.0694" text-anchor="middle" font-size="11.7593">generic feature 22</text>
+<text x="854.1667" y="2469.8287" text-anchor="middle" font-size="11.7593">· partial</text>
+<polygon points="905.8468,2483.9444 960.0000,2483.9444 960.0000,2497.9444 905.8468,2497.9444 897.8468,2490.9444" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="f23" data-native-start="511" data-native-end="590" data-offset-start="371" data-offset-end="450" data-strand="-"><title>f23: generic feature 23; native 511..590; strand -; ambiguous</title></polygon>
+<path d="M928.9234 2498.9444444444443L854.1667 2502.9444444444443" stroke="#a5adb5" fill="none"/>
+<text x="854.1667" y="2513.7037" text-anchor="middle" font-size="11.7593">generic feature 23</text>
+<text x="854.1667" y="2527.4630" text-anchor="middle" font-size="11.7593">· ambiguous</text>
+<text x="260" y="2946.259259259259" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 2949.259259259259H960" stroke="#dce1e4"/></g>
+<path d="M260 2965.259259259259H960" stroke="#53646b"/>
+<path d="M260.0000 2965.259259259259v6" stroke="#53646b"/>
+<text x="260.0000" y="2989.259259259259" text-anchor="middle" font-size="14">-450</text>
+<path d="M434.8058 2965.259259259259v6" stroke="#53646b"/>
+<text x="434.8058" y="2989.259259259259" text-anchor="middle" font-size="14">-225</text>
+<path d="M609.6115 2965.259259259259v6" stroke="#53646b"/>
+<text x="609.6115" y="2989.259259259259" text-anchor="middle" font-size="14">+0</text>
+<path d="M784.4173 2965.259259259259v6" stroke="#53646b"/>
+<text x="784.4173" y="2989.259259259259" text-anchor="middle" font-size="14">+225</text>
+<path d="M959.2231 2965.259259259259v6" stroke="#53646b"/>
+<text x="959.2231" y="2989.259259259259" text-anchor="middle" font-size="14">+450</text>
+<text x="610.0" y="3015.259259259259" text-anchor="middle" font-size="16">bp from selected anchor start · shared scale · lanes are not separate contigs</text></g></svg>

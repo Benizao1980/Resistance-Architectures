@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="161.67mm" viewBox="0 0 1000 898.1790123456791" data-bp-scale="0.466355762825">
+<title>Comparative supplied-annotation neighbourhoods</title>
+<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>
+<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#263238">
+<text x="24" y="32" font-size="24">Synthetic comparative neighbourhoods</text>
+<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>
+<rect x="24" y="78" width="14" height="14" fill="#4f7f86"/>
+<text x="46" y="90" font-size="14">Resistance annotation</text>
+<rect x="344" y="78" width="14" height="14" fill="#8b789a"/>
+<text x="366" y="90" font-size="14">Mobile annotation</text>
+<rect x="664" y="78" width="14" height="14" fill="#a4a9ae"/>
+<text x="686" y="90" font-size="14">Other / unresolved role</text>
+<text x="24" y="117" font-size="14">Dashed: uncertain · Hatching: unavailable · Slashes: display cut · Flat: unknown strand · Gold: origin</text>
+<g data-sample="SYN_A">
+<text x="24" y="163" font-size="18">SYN_A</text>
+<text x="24" y="186" font-size="14">anchor strand +</text>
+<path data-guide="anchor" d="M609.7668 138V250.33333333333337" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="376.5889,156.0000 461.8601,156.0000 469.8601,163.0000 461.8601,170.0000 376.5889,170.0000" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="mobile_left" data-native-start="1001" data-native-end="1200" data-offset-start="-500" data-offset-end="-301" data-strand="+"><title>mobile_left: IS_A; native 1001..1200; strand +; observed</title></polygon>
+<text x="423.2245" y="189.6790" text-anchor="middle" font-size="15.6790">IS_A</text>
+<polygon points="477.8601,205.1667 563.1312,205.1667 563.1312,219.1667 477.8601,219.1667 469.8601,212.1667" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="other" data-native-start="1201" data-native-end="1400" data-offset-start="-300" data-offset-end="-101" data-strand="-"><title>other: gene_X; native 1201..1400; strand -; observed</title></polygon>
+<text x="516.4957" y="238.8457" text-anchor="middle" font-size="15.6790">gene_X</text>
+<polygon points="609.7668,156.0000 695.0380,156.0000 703.0380,163.0000 695.0380,170.0000 609.7668,170.0000" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="1501" data-native-end="1700" data-offset-start="0" data-offset-end="199" data-strand="+"><title>anchor: anchor_R; native 1501..1700; strand +; observed</title></polygon>
+<text x="656.4024" y="189.6790" text-anchor="middle" font-size="15.6790">anchor_R</text>
+<polygon points="897.5803,156.0000 960.0000,156.0000 960.0000,170.0000 897.5803,170.0000 889.5803,163.0000" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="mobile_right" data-native-start="2101" data-native-end="2300" data-offset-start="600" data-offset-end="799" data-strand="-"><title>mobile_right: IS_B; native 2101..2300; strand -; observed</title></polygon>
+<path d="M956.0000 153l8 20M959.0000 153l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>
+<text x="924.7901" y="189.6790" text-anchor="middle" font-size="15.6790">IS_B</text>
+<text x="260" y="269.33333333333337" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 272.33333333333337H960" stroke="#dce1e4"/></g>
+<g data-sample="SYN_B">
+<text x="24" y="305.33333333333337" font-size="18">SYN_B</text>
+<text x="24" y="328.33333333333337" font-size="14">anchor strand -</text>
+<path data-guide="anchor" d="M609.7668 280.33333333333337V392.66666666666674" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="376.5889,298.3333 461.8601,298.3333 469.8601,305.3333 461.8601,312.3333 376.5889,312.3333" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="mobile_left" data-native-start="3001" data-native-end="3200" data-offset-start="-500" data-offset-end="-301" data-strand="+"><title>mobile_left: IS_A; native 3001..3200; strand +; observed</title></polygon>
+<text x="423.2245" y="332.0123" text-anchor="middle" font-size="15.6790">IS_A</text>
+<polygon points="477.8601,347.5000 563.1312,347.5000 563.1312,361.5000 477.8601,361.5000 469.8601,354.5000" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="other" data-native-start="3201" data-native-end="3400" data-offset-start="-300" data-offset-end="-101" data-strand="-"><title>other: gene_X; native 3201..3400; strand -; observed</title></polygon>
+<text x="516.4957" y="381.1790" text-anchor="middle" font-size="15.6790">gene_X</text>
+<polygon points="617.7668,298.3333 703.0380,298.3333 703.0380,312.3333 617.7668,312.3333 609.7668,305.3333" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="3501" data-native-end="3700" data-offset-start="0" data-offset-end="199" data-strand="-"><title>anchor: anchor_R; native 3501..3700; strand -; observed</title></polygon>
+<text x="656.4024" y="332.0123" text-anchor="middle" font-size="15.6790">anchor_R</text>
+<polygon points="889.5803,298.3333 960.0000,298.3333 960.0000,312.3333 889.5803,312.3333" fill="#8b789a" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="mobile_right" data-native-start="4101" data-native-end="4300" data-offset-start="600" data-offset-end="799" data-strand="+"><title>mobile_right: IS_B; native 4101..4300; strand +; partial</title></polygon>
+<path d="M956.0000 295.33333333333337l8 20M959.0000 295.33333333333337l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>
+<path d="M924.7901 313.33333333333337L850.2469 317.33333333333337" stroke="#a5adb5" fill="none"/>
+<text x="850.2469" y="332.0123" text-anchor="middle" font-size="15.6790">IS_B · partial</text>
+<text x="260" y="411.66666666666674" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 414.66666666666674H960" stroke="#dce1e4"/></g>
+<g data-sample="SYN_C">
+<text x="24" y="447.66666666666674" font-size="18">SYN_C</text>
+<text x="24" y="470.66666666666674" font-size="14">anchor strand +</text>
+<path data-guide="anchor" d="M609.7668 422.66666666666674V584.1666666666667" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="384.5889,440.6667 516.4957,440.6667 516.4957,454.6667 384.5889,454.6667 376.5889,447.6667" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="other" data-native-start="1001" data-native-end="1300" data-offset-start="-500" data-offset-end="-201" data-strand="-"><title>other: gene_Y; native 1001..1300; strand -; observed</title></polygon>
+<text x="446.5423" y="474.3457" text-anchor="middle" font-size="15.6790">gene_Y</text>
+<polygon points="609.7668,440.6667 695.0380,440.6667 703.0380,447.6667 695.0380,454.6667 609.7668,454.6667" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="1501" data-native-end="1700" data-offset-start="0" data-offset-end="199" data-strand="+"><title>anchor: anchor_R; native 1501..1700; strand +; observed</title></polygon>
+<text x="656.4024" y="474.3457" text-anchor="middle" font-size="15.6790">anchor_R</text>
+<polygon points="664.1750,489.8333 679.7202,489.8333 679.7202,503.8333 664.1750,503.8333 656.4024,496.8333" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="mobile_overlap" data-native-start="1601" data-native-end="1650" data-offset-start="100" data-offset-end="149" data-strand="-"><title>mobile_overlap: IS_overlap; native 1601..1650; strand -; observed</title></polygon>
+<text x="668.0613" y="523.5123" text-anchor="middle" font-size="15.6790">IS_overlap</text>
+<polygon points="703.0380,539.0000 788.3091,539.0000 796.3091,546.0000 788.3091,553.0000 703.0380,553.0000" fill="#8b789a" stroke="#42535a" stroke-width="0.85" data-evidence-id="mobile_adjacent" data-native-start="1701" data-native-end="1900" data-offset-start="200" data-offset-end="399" data-strand="+"><title>mobile_adjacent: IS_adjacent; native 1701..1900; strand +; observed</title></polygon>
+<text x="749.6736" y="572.6790" text-anchor="middle" font-size="15.6790">IS_adjacent</text>
+<text x="260" y="603.1666666666667" font-size="14">assembly break; omitted/unplaced: 0</text>
+<path d="M260 606.1666666666667H960" stroke="#dce1e4"/></g>
+<g data-sample="SYN_D">
+<text x="24" y="639.1666666666667" font-size="18">SYN_D</text>
+<text x="24" y="662.1666666666667" font-size="14">anchor strand -</text>
+<rect x="260.0000" y="619.1666666666667" width="303.1312" height="75.84567901234568" fill="url(#unavailable)"/>
+<path d="M563.1312 619.1666666666667V695.0123456790125" stroke="#8b969d" stroke-dasharray="4 3"><title>left contig boundary; assembly_break</title></path>
+<path data-guide="anchor" d="M609.7668 614.1666666666667V695.0123456790125" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="617.7668,632.1667 703.0380,632.1667 703.0380,646.1667 617.7668,646.1667 609.7668,639.1667" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="101" data-native-end="300" data-offset-start="0" data-offset-end="199" data-strand="-"><title>anchor: anchor_R; native 101..300; strand -; observed</title></polygon>
+<text x="656.4024" y="665.8457" text-anchor="middle" font-size="15.6790">anchor_R</text>
+<polygon points="819.1606,632.1667 889.5803,632.1667 889.5803,646.1667 819.1606,646.1667" fill="#8b789a" stroke="#42535a" stroke-width="0.85" stroke-dasharray="4 3" fill-opacity="0.55" data-evidence-id="mobile_unknown" data-native-start="550" data-native-end="700" data-offset-start="449" data-offset-end="599" data-strand="unknown"><title>mobile_unknown: IS_uncertain; native 550..700; strand unknown; ambiguous</title></polygon>
+<path d="M854.3704 647.1666666666667L850.2469 651.1666666666667" stroke="#a5adb5" fill="none"/>
+<text x="850.2469" y="665.8457" text-anchor="middle" font-size="15.6790">IS_uncertain ·</text>
+<text x="850.2469" y="683.5247" text-anchor="middle" font-size="15.6790">ambiguous</text>
+<text x="260" y="714.0123456790125" font-size="14">assembly break; omitted/unplaced: 2</text>
+<path d="M260 717.0123456790125H960" stroke="#dce1e4"/></g>
+<g data-sample="SYN_E">
+<text x="24" y="750.0123456790125" font-size="18">SYN_E</text>
+<text x="24" y="773.0123456790125" font-size="14">anchor strand +</text>
+<path data-guide="anchor" d="M609.7668 725.0123456790125V788.1790123456791" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polygon points="423.2245,743.0123 531.8135,743.0123 539.8135,750.0123 531.8135,757.0123 423.2245,757.0123" fill="#a4a9ae" stroke="#42535a" stroke-width="0.85" data-evidence-id="other" data-native-start="1101" data-native-end="1350" data-offset-start="-400" data-offset-end="-151" data-strand="+"><title>other: gene_Z; native 1101..1350; strand +; observed</title></polygon>
+<text x="481.5190" y="776.6914" text-anchor="middle" font-size="15.6790">gene_Z</text>
+<polygon points="609.7668,743.0123 695.0380,743.0123 703.0380,750.0123 695.0380,757.0123 609.7668,757.0123" fill="#4f7f86" stroke="#42535a" stroke-width="0.85" data-evidence-id="anchor" data-native-start="1501" data-native-end="1700" data-offset-start="0" data-offset-end="199" data-strand="+"><title>anchor: anchor_R; native 1501..1700; strand +; observed</title></polygon>
+<text x="656.4024" y="776.6914" text-anchor="middle" font-size="15.6790">anchor_R</text>
+<text x="260" y="807.1790123456791" font-size="14">assembly break; omitted/unplaced: 0; no located mobile annotation supplied</text>
+<path d="M260 810.1790123456791H960" stroke="#dce1e4"/></g>
+<path d="M260 826.1790123456791H960" stroke="#53646b"/>
+<path d="M260.0000 826.1790123456791v6" stroke="#53646b"/>
+<text x="260.0000" y="850.1790123456791" text-anchor="middle" font-size="14">-750</text>
+<path d="M434.8834 826.1790123456791v6" stroke="#53646b"/>
+<text x="434.8834" y="850.1790123456791" text-anchor="middle" font-size="14">-375</text>
+<path d="M609.7668 826.1790123456791v6" stroke="#53646b"/>
+<text x="609.7668" y="850.1790123456791" text-anchor="middle" font-size="14">+0</text>
+<path d="M784.6502 826.1790123456791v6" stroke="#53646b"/>
+<text x="784.6502" y="850.1790123456791" text-anchor="middle" font-size="14">+375</text>
+<path d="M959.5336 826.1790123456791v6" stroke="#53646b"/>
+<text x="959.5336" y="850.1790123456791" text-anchor="middle" font-size="14">+750</text>
+<text x="610.0" y="876.1790123456791" text-anchor="middle" font-size="16">bp from selected anchor start · shared scale · lanes are not separate contigs</text></g></svg>

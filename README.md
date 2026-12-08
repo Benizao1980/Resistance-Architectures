@@ -43,6 +43,14 @@ Standard annotation files can be imported offline with the optional
 are retained; biological roles require explicit evidence.
 [Import guide and working synthetic viewer comparison](docs/ANNOTATION_INTEROPERABILITY.md).
 
+![Four synthetic annotation views compared side by side](examples/annotations/figures/side-by-side.svg)
+
+*Invented annotations shown in ResistArch, GenomeDiagram and pyGenomeViz.
+[Full-size figures and interpretation](examples/annotations/README.md).*
+
+Comparative figures support muted palettes, label density and optional PDF/PNG
+exports. [Working examples and simple commands](examples/figures/README.md).
+
 ## What has been checked?
 
 A controlled evaluation used existing AMRFinderPlus 4.2.7 annotations from two
@@ -54,6 +62,10 @@ All **9/9 output files** were byte-identical between runs.
 These checks test import and reporting preservation, not spatial accuracy or
 biological detection. Two examples do not establish general performance.
 [Exact scope, denominators and limitations](docs/evaluation/TWO_REFERENCE_MILESTONE.md).
+
+[Scientific applicability and limits](docs/SCIENTIFIC_SCOPE.md) explain how these
+capabilities relate to saved manuscript evidence. Independent empirical spatial
+validation remains outstanding.
 
 ## Getting started
 

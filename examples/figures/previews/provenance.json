@@ -1,0 +1,68 @@
+{
+  "base_commit": "26c10e4d671b93c462e948f6f02ce8347d16a819",
+  "dense_records": 75,
+  "generator_sha256": "c054459fbc9df32b71b75d265a997907e4dceac1cd9293afef558547715f78ec",
+  "presets": {
+    "earth-anchors": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 16,
+        "labels": "anchors",
+        "palette": "earth",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
+        "width_mm": 180
+      },
+      "svg_sha256": "b34a9cdcf4e894c649edba40455434b232f05a5ee8c7348f1f58abd97ffbe24b"
+    },
+    "muted-all": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 18,
+        "labels": "all",
+        "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
+        "width_mm": 240
+      },
+      "svg_sha256": "4c8e9e07d0531d46279e9480a3337b039fb0c3a2cd3f43f31c24a6483f1623cc"
+    },
+    "muted-none": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": null,
+        "label_wrap": 16,
+        "labels": "none",
+        "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
+        "width_mm": 180
+      },
+      "svg_sha256": "7ca614b728e96cc9f6603f79d6e71b5de5275302a8ffb86ff2504349baf1af68"
+    },
+    "muted-overview": {
+      "style": {
+        "font_family": "Arial, sans-serif",
+        "height_mm": null,
+        "label_size_pt": 8,
+        "label_wrap": 16,
+        "labels": "all",
+        "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
+        "width_mm": 180
+      },
+      "svg_sha256": "1179038124dfa8c69bf303dd7c088c211c93d4e7575678c57c1d9a75015efcd5"
+    }
+  },
+  "scope": "generic synthetic rendering only; not empirical validation"
+}

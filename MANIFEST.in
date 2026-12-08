@@ -12,3 +12,4 @@ recursive-include evaluation *.tsv
 recursive-include examples/circular *.py
 recursive-include examples/annotations *.py *.gb *.gff3 *.txt
 recursive-include docs/ci *.patch
+recursive-include examples/figures *.py
