@@ -8,13 +8,21 @@ resistarch compare --manifest examples/comparative/cohort.json \
   --palette muted --labels all --width-mm 180 --label-size 8
 ```
 
-Choose `classic`, `muted` or `earth`; `--labels all`, `anchors` or `none` changes
+Muted is the preferred publication default; earth remains an alternative.
+Styled commands default to muted; the no-option legacy command retains classic
+for reproducibility. Choose `classic`, `muted` or `earth`; `--labels all`, `anchors` or `none` changes
 labels only. All supplied glyphs and scientific tables remain present. Feature
 label size is in points; `--label-wrap` controls characters per line. An optional
 `--font-family` uses a locally installed font. `--height-mm` adds page space;
 it fails if too short for the layout rather than squeezing labels. Widths of
 180-240 mm are recommended for these examples; smaller figures require visual
 review of the title/legend, which scale with width.
+
+`--no-title`, `--no-legend` and `--no-footnotes` remove the visible heading,
+legend and repeated panel notes independently. Scientific tables, uncertainty
+hatching/dashes and feature glyphs remain complete. Supply an appropriate caption
+when hiding context notes. Display lanes separate overlapping annotations visually;
+they do **not** represent separate contigs.
 
 Labels are wrapped and conservatively packed into deterministic lanes. Only
 vertical display lanes and label offsets change; native genomic positions and
@@ -61,7 +69,7 @@ all feature glyphs, partial/ambiguous evidence, circular origin and unavailable
 assembly context remain visible. Display lanes are not separate contigs.*
 
 [Unlabelled dense view](previews/muted-none.svg) offers a compact overview.
-[Full-label proof](previews/muted-all.svg) is intentionally tall (about 885 mm at
+[Full-label proof](previews/muted-all.svg) is intentionally tall (about 729 mm at
 240 mm width), not a journal-sized figure. Packing every long overlapping label
 cannot make it readable in a small panel. Use anchor-only labels and the tables
 for a compact figure; no evidence records are removed to achieve this.
@@ -86,3 +94,8 @@ Hosted Python 3.10/3.12/3.14 jobs pass all 233 tests, including actual PDF/PNG
 conversion; export tests are not skipped. `docs/ci/export-extras.patch` is retained
 as the already-applied historical patch and must not be reapplied. This confirms
 software functionality, not empirical spatial or biological accuracy.
+
+The final owner-requested refinement reduces unused vertical space, adds subtle
+contrasting feature outlines and strengthens anchor/origin guides. No further
+aesthetic expansion is planned after integration; scientific interoperability
+and the existing empirical-validation requirements take priority.

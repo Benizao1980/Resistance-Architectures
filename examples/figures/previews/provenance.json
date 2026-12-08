@@ -11,9 +11,12 @@
         "label_wrap": 16,
         "labels": "anchors",
         "palette": "earth",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
         "width_mm": 180
       },
-      "svg_sha256": "e3f84a68d6c1e6e40c29f66c03ad52bc6c076da2897af905bdbd46e39e7e9bbb"
+      "svg_sha256": "b34a9cdcf4e894c649edba40455434b232f05a5ee8c7348f1f58abd97ffbe24b"
     },
     "muted-all": {
       "style": {
@@ -23,9 +26,12 @@
         "label_wrap": 18,
         "labels": "all",
         "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
         "width_mm": 240
       },
-      "svg_sha256": "8831c19a5c7968424e5500c62a85d901cd64a3a2ca61502149a4ebc096a8845f"
+      "svg_sha256": "4c8e9e07d0531d46279e9480a3337b039fb0c3a2cd3f43f31c24a6483f1623cc"
     },
     "muted-none": {
       "style": {
@@ -35,9 +41,12 @@
         "label_wrap": 16,
         "labels": "none",
         "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
         "width_mm": 180
       },
-      "svg_sha256": "4052cbc5ffffe064196b733d8531123bf353ed5c8b04d8dff41808e0e96db793"
+      "svg_sha256": "7ca614b728e96cc9f6603f79d6e71b5de5275302a8ffb86ff2504349baf1af68"
     },
     "muted-overview": {
       "style": {
@@ -47,9 +56,12 @@
         "label_wrap": 16,
         "labels": "all",
         "palette": "muted",
+        "show_footnotes": true,
+        "show_legend": true,
+        "show_title": true,
         "width_mm": 180
       },
-      "svg_sha256": "a61b5c8e9a142e346e05ef16eaf070005111dbe678852e7d884948b666bc4f0b"
+      "svg_sha256": "1179038124dfa8c69bf303dd7c088c211c93d4e7575678c57c1d9a75015efcd5"
     }
   },
   "scope": "generic synthetic rendering only; not empirical validation"

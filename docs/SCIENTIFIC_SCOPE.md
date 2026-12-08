@@ -78,3 +78,32 @@ Real-data spatial execution remains subject to the existing
 [permission and independent coordinate-oracle protocol](SPATIAL_EMPIRICAL_EVALUATION_PLAN.md).
 No new dataset/resource search, annotation calling or empirical execution is
 required by this assessment. Release and DOI activities remain suspended.
+
+
+## Minimum requirements for an unsupported saved interval format
+
+No additional historical format is implemented or approved by this specification.
+An actual approved header/schema is needed before a new adapter is written.
+The smallest generic adapter should require:
+
+- Exact isolate/assembly/contig identifiers and independently supplied assembly
+  identity/length/topology provenance, without alias or contig-join guessing.
+- A source record ID, or an explicit original line/record index bound to the
+  unchanged input hash; preserve all original columns and row links.
+- Declared coordinate convention, native interval and strand when available.
+  Missing endpoints stay unresolved; alignment coordinates describe an alignment,
+  not inferred full-element boundaries. No query-to-genome endpoint extrapolation.
+- Original evidence category and uncertainty retained verbatim, plus a reviewed
+  mapping to observed/partial/ambiguous/not-assessed states. An HSP, internal-marker
+  match, full-span candidate and complete element annotation are distinct records.
+- Source file SHA-256, format version, caller/parser and database/reference
+  declarations (including explicit unknowns), rights and inherited HOLDs.
+- Separate, hash-bound role assignments with provenance. Feature names, HSP scores
+  and proximity must not automatically create resistance or mobile-element roles.
+
+Synthetic fixtures must cover exact row/field preservation, malformed and missing
+fields, ambiguous identifiers, coordinate/strand conventions, unsupported categories
+and uncertainty. A successful mapping is not independent empirical spatial validation.
+The existing two-reference AMRFinder import evaluation remains frozen; no newly
+approved empirical GenBank/GFF3 or historical table locations have been supplied
+for this next increment. No private evidence compatibility claim is made.

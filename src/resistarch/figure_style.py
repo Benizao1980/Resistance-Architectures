@@ -12,14 +12,17 @@ PALETTES = {
 def normalize_style(settings=None):
     if settings is not None and not isinstance(settings,dict):raise ValueError('style must be a mapping')
     settings = dict(settings or {})
-    allowed = {'palette', 'labels', 'width_mm', 'height_mm', 'label_size_pt', 'label_wrap', 'font_family'}
+    allowed = {'palette', 'labels', 'width_mm', 'height_mm', 'label_size_pt', 'label_wrap', 'font_family', 'show_title', 'show_legend', 'show_footnotes'}
     if set(settings) - allowed:
         raise ValueError('unknown figure style setting')
-    result = dict(palette='classic', labels='all', width_mm=180, height_mm=None,
-                  label_size_pt=None, label_wrap=16, font_family='Arial, sans-serif')
+    result = dict(palette='muted', labels='all', width_mm=180, height_mm=None,
+                  label_size_pt=None, label_wrap=16, font_family='Arial, sans-serif',
+                  show_title=True, show_legend=True, show_footnotes=True)
     result.update(settings)
     if not isinstance(result['palette'],str) or result['palette'] not in PALETTES or result['labels'] not in ('all', 'anchors', 'none'):
         raise ValueError('choose classic/muted/earth palette and all/anchors/none labels')
+    if any(type(result[key]) is not bool for key in ('show_title','show_legend','show_footnotes')):
+        raise ValueError('title, legend and footnote settings must be boolean')
     for key, lo, hi in [('width_mm', 90, 400), ('height_mm', 30, 2000), ('label_size_pt', 5, 14)]:
         value = result[key]
         if value is None and key != 'width_mm':

@@ -48,6 +48,8 @@ def main(argv=None):
     comparison.add_argument('--label-size',type=float,help='Feature label size in points')
     comparison.add_argument('--label-wrap',type=int,help='Maximum characters per label line')
     comparison.add_argument('--font-family')
+    for name in ('title','legend','footnotes'):
+        comparison.add_argument('--no-'+name,dest='show_'+name,action='store_false',default=None)
     export=commands.add_parser('export-figure',help='Offline PDF/PNG export of a self-contained SVG; optional CairoSVG')
     export.add_argument('--input',required=True)
     export.add_argument('--output-dir',required=True)
@@ -83,7 +85,7 @@ def main(argv=None):
     if args.command == 'compare':
         from .comparative import write_comparison
         try:
-            style={k:getattr(args,k) for k in ('palette','labels','width_mm','height_mm','label_wrap','font_family') if getattr(args,k) is not None}
+            style={k:getattr(args,k) for k in ('palette','labels','width_mm','height_mm','label_wrap','font_family','show_title','show_legend','show_footnotes') if getattr(args,k) is not None}
             if args.label_size is not None:style['label_size_pt']=args.label_size
             receipt=write_comparison(args.manifest,args.output_dir,args.flank,style)
         except OSError as exc:

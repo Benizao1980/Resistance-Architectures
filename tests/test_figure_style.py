@@ -52,3 +52,26 @@ def test_missing_export_dependency_has_actionable_receipt(tmp_path,monkeypatch):
     r=export_figure(p,tmp_path/'out')
     assert not r['valid'] and 'resistarch[export]' in r['errors'][0]
     assert sorted(x.name for x in (tmp_path/'out').iterdir())==['receipt.json']
+
+
+@pytest.mark.parametrize('title,legend,footnotes',[(a,b,c) for a in (True,False) for b in (True,False) for c in (True,False)])
+def test_compact_controls_preserve_tables_coordinates_and_explanation(dense,tmp_path,title,legend,footnotes):
+    base=tmp_path/'base';out=tmp_path/'controlled'
+    style=dict(palette='muted',labels='anchors',label_size_pt=8)
+    assert write_comparison(dense,base,450,style)['valid']
+    assert write_comparison(dense,out,450,dict(style,show_title=title,show_legend=legend,show_footnotes=footnotes))['valid']
+    assert {p.name:p.read_bytes() for p in base.glob('*.tsv')}=={p.name:p.read_bytes() for p in out.glob('*.tsv')}
+    roots=[ET.parse(folder/'neighbourhoods.svg').getroot() for folder in (base,out)]
+    def coordinates(root):
+        return [(n.get('data-evidence-id'),n.get('data-native-start'),n.get('data-native-end'),tuple(p.split(',')[0] for p in n.get('points').split())) for n in root.findall('.//{*}polygon')]
+    assert coordinates(roots[0])==coordinates(roots[1])
+    text=' '.join(n.text or '' for n in roots[1].findall('.//{*}text'))
+    assert ('Generic dense annotation neighbourhoods' in text)==title
+    assert ('Resistance annotation' in text)==legend
+    assert ('omitted/unplaced:' in text)==footnotes
+    assert 'lanes are not separate contigs' in text
+    if not all((title,legend,footnotes)):
+        assert float(roots[1].get('height')[:-2])<float(roots[0].get('height')[:-2])
+    assert all(n.get('stroke')!=n.get('fill') for n in roots[1].findall('.//{*}polygon'))
+    assert len([n for n in roots[1].findall('.//{*}path') if n.get('data-guide')=='anchor'])==3
+    assert any(n.get('data-origin-offset')=='-39' and n.get('stroke-width')=='1.8' for n in roots[1].findall('.//{*}path'))

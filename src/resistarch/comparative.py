@@ -155,12 +155,13 @@ def comparative_svg(data,flank,style=None):
     """Shared scale; disjoint label lanes may move vertically, never genomically."""
     styled=bool(style)
     style=normalize_style(style)
-    colors=PALETTES[style['palette']]
+    colors=PALETTES[style['palette'] if styled else 'classic']
     font=14 if style['label_size_pt'] is None else style['label_size_pt']*1000*25.4/(style['width_mm']*72)
     wrap=style['label_wrap']
     left,right=260,960;scale=(right-left)/(2*flank+1)
     def x(v):return left+(v+flank)*scale
-    y=148;layouts=[]
+    y=(18+ (62 if style['show_title'] else 0)+(58 if style['show_legend'] else 0)) if styled else 148
+    layouts=[]
     for p in data['panels']:
         lanes=[];items=[]
         visible=[r for r in data['features'] if r['sample_id']==p['sample_id'] and r['view_state']=='visible']
@@ -185,9 +186,11 @@ def comparative_svg(data,flank,style=None):
             items.append((r,lane,label_x,chunks))
         lane_height=max([42]+[(40+font*.35+(font+2)*len(item[3]) if styled and item[3] else 28+16*len(item[3])) for item in items])
         if styled:
-            lane_height=[max([26]+[(40+font*.35+(font+2)*len(item[3]) if item[3] else 26) for item in items if item[1]==lane]) for lane in range(len(lanes))]
+            lane_height=[max([22]+[(26+font*.35+(font+2)*len(item[3]) if item[3] else 22) for item in items if item[1]==lane]) for lane in range(len(lanes))]
         labels=[p['sample_id'][i:i+12] for i in range(0,len(p['sample_id']),12)]
-        h=max(100,52+(sum(lane_height) if styled else max(1,len(lanes))*lane_height),48+len(labels)*18)
+        if styled:
+            h=max(78 if style['show_footnotes'] else 64,(44 if style['show_footnotes'] else 24)+sum(lane_height),48+len(labels)*18)
+        else:h=max(100,52+max(1,len(lanes))*lane_height,48+len(labels)*18)
         layouts.append((p,y,h,lane_height,items,labels));y+=h
     height=y+80
     if height>20000:raise ValueError('figure too tall; restrict the explicit cohort or use shorter display labels')
@@ -198,14 +201,20 @@ def comparative_svg(data,flank,style=None):
       '<title>Comparative supplied-annotation neighbourhoods</title>',
       '<desc>Explicit anchors aligned at native start. Native strands retained. All panels share the same base-pair scale. Not inferred homology or biological detection.</desc>',
       '<defs><pattern id="unavailable" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M0 8L8 0" stroke="#cbd2d7" stroke-width="1"/></pattern></defs>',
-      '<rect width="100%" height="100%" fill="white"/>',f'<g font-family="{style["font_family"]}" fill="#263238">',
-      f'<text x="24" y="32" font-size="24">{escape(data["title"])}</text>',
-      '<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>']
-    for i,(label,color) in enumerate(list(zip(('Resistance annotation','Mobile annotation','Other / unresolved role'),colors))):
-        xx=24+320*i;out.extend([f'<rect x="{xx}" y="78" width="14" height="14" fill="{color}"/>',f'<text x="{xx+22}" y="90" font-size="14">{label}</text>'])
-    out.append('<text x="24" y="117" font-size="14">Dashed: uncertain evidence · Hatching: unavailable context · Slashes: display cut · Flat glyph: unknown strand</text>')
+      '<rect width="100%" height="100%" fill="white"/>',f'<g font-family="{style["font_family"]}" fill="#263238">']
+    cursor=12
+    if not styled or style['show_title']:
+        out.extend([f'<text x="24" y="32" font-size="24">{escape(data["title"])}</text>',
+          '<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>'])
+        cursor=74
+    if not styled or style['show_legend']:
+        for i,(label,color) in enumerate(zip(('Resistance annotation','Mobile annotation','Other / unresolved role'),colors)):
+            xx=24+320*i;box_y=cursor+4 if styled else 78;text_y=cursor+16 if styled else 90
+            out.extend([f'<rect x="{xx}" y="{box_y}" width="14" height="14" fill="{color}"/>',f'<text x="{xx+22}" y="{text_y}" font-size="14">{label}</text>'])
+        key='Dashed: uncertain · Hatching: unavailable · Slashes: display cut · Flat: unknown strand · Gold: origin' if styled else 'Dashed: uncertain evidence · Hatching: unavailable context · Slashes: display cut · Flat glyph: unknown strand'
+        out.append(f'<text x="24" y="{cursor+43 if styled else 117}" font-size="14">{key}</text>')
     for p,yy,h,lh,items,labels in layouts:
-        bottom=yy+h-30
+        bottom=yy+h-(10 if styled and not style['show_footnotes'] else 30)
         out.append(f'<g data-sample="{escape(p["sample_id"],{chr(34):"&quot;"})}">')
         for i,label in enumerate(labels):out.append(f'<text x="24" y="{yy+25+i*18}" font-size="18">{escape(label)}</text>')
         out.append(f'<text x="24" y="{yy+48+max(0,len(labels)-1)*18}" font-size="14">anchor strand {p["anchor_native_strand"]}</text>')
@@ -214,16 +223,21 @@ def comparative_svg(data,flank,style=None):
         else:
             lo=max(-flank,p['available_start']);hi=min(flank,p['available_end'])
             for a,b in [(-flank,lo),(hi+1,flank+1)]:
-                if b>a:out.append(f'<rect x="{x(a):.4f}" y="{yy+5}" width="{(b-a)*scale:.4f}" height="{h-47}" fill="url(#unavailable)"/>')
+                if b>a:out.append(f'<rect x="{x(a):.4f}" y="{yy+5}" width="{(b-a)*scale:.4f}" height="{h-(15 if not style["show_footnotes"] else 35) if styled else h-47}" fill="url(#unavailable)"/>')
             boundaries=[] if p.get('contig_topology')=='circular' else [('left',p['available_start']),('right',p['available_end']+1)]
             if p.get('origin_visible'):
                 origin=x(p['origin_offset'])
-                out.append(f'<path data-origin-offset="{p["origin_offset"]}" d="M{origin:.4f} {yy}V{yy+34}M{origin:.4f} {bottom-10}V{bottom}" stroke="#b18b35" stroke-dasharray="2 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>')
+                if styled:
+                    out.append(f'<path data-origin-offset="{p["origin_offset"]}" d="M{origin:.4f} {yy}V{bottom}" stroke="#986b1b" stroke-width="1.8" stroke-dasharray="3 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>')
+                else:
+                    out.append(f'<path data-origin-offset="{p["origin_offset"]}" d="M{origin:.4f} {yy}V{yy+34}M{origin:.4f} {bottom-10}V{bottom}" stroke="#b18b35" stroke-dasharray="2 3"><title>Native coordinate 1; reference origin, not an assembly break</title></path>')
+
             for boundary,offset in boundaries:
                 if -flank<=offset<=flank+1:
                     dash=' stroke-dasharray="4 3"' if p['boundary']!='known_closed' else ''
                     out.append(f'<path d="M{x(offset):.4f} {yy+5}V{bottom}" stroke="#8b969d"{dash}><title>{boundary} contig boundary; {p["boundary"]}</title></path>')
-            out.append(f'<path d="M{x(0):.4f} {yy}V{bottom}" stroke="#8b969d" stroke-dasharray="3 4"/>')
+            if styled:out.append(f'<path data-guide="anchor" d="M{x(0):.4f} {yy}V{bottom}" stroke="#52616b" stroke-width="1.4" stroke-dasharray="4 3"/>')
+            else:out.append(f'<path d="M{x(0):.4f} {yy}V{bottom}" stroke="#8b969d" stroke-dasharray="3 4"/>')
             for r,lane,label_x,chunks in items:
                 xx=x(r['display_start']);end=x(r['display_end']+1);cy=yy+18+(sum(lh[:lane]) if styled else lane*lh);tip=min(8,(end-xx)/3)
                 strand=r['native_strand'];show_tip=(strand=='+' and not r['clipped_right']) or (strand=='-' and not r['clipped_left'])
@@ -233,8 +247,10 @@ def comparative_svg(data,flank,style=None):
                 color=colors[0] if r['role']=='resistance_determinant' else (colors[1] if r['role']=='mobile_element' else colors[2])
                 uncertain=r['evidence_status']!='observed' or r['role']=='unresolved' or strand=='unknown'
                 dash=' stroke-dasharray="4 3" fill-opacity="0.55"' if uncertain else ''
+                outline='#42535a' if styled else color
+                outline_width='0.85' if styled else '1.3'
                 coords=' '.join(f'{a:.4f},{b:.4f}' for a,b in points)
-                out.append(f'<polygon points="{coords}" fill="{color}" stroke="{color}" stroke-width="1.3"{dash} data-evidence-id="{escape(r["evidence_id"],{chr(34):"&quot;"})}" data-native-start="{r["native_start"]}" data-native-end="{r["native_end"]}" data-offset-start="{r["offset_start"]}" data-offset-end="{r["offset_end"]}" data-strand="{strand}"><title>{escape(r["evidence_id"]+": "+r["label"])}; native {r["native_start"]}..{r["native_end"]}; strand {strand}; {r["evidence_status"]}</title></polygon>')
+                out.append(f'<polygon points="{coords}" fill="{color}" stroke="{outline}" stroke-width="{outline_width}"{dash} data-evidence-id="{escape(r["evidence_id"],{chr(34):"&quot;"})}" data-native-start="{r["native_start"]}" data-native-end="{r["native_end"]}" data-offset-start="{r["offset_start"]}" data-offset-end="{r["offset_end"]}" data-strand="{strand}"><title>{escape(r["evidence_id"]+": "+r["label"])}; native {r["native_start"]}..{r["native_end"]}; strand {strand}; {r["evidence_status"]}</title></polygon>')
                 for cut,xxcut in [(r['clipped_left'],xx),(r['clipped_right'],end)]:
                     if cut:out.append(f'<path d="M{xxcut-4:.4f} {cy-3}l8 20M{xxcut-1:.4f} {cy-3}l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>')
                 if chunks and abs(label_x-(xx+end)/2)>1:out.append(f'<path d="M{(xx+end)/2:.4f} {cy+15}L{label_x:.4f} {cy+19}" stroke="#a5adb5" fill="none"/>')
@@ -245,12 +261,13 @@ def comparative_svg(data,flank,style=None):
             boundary=('closed circle; gold ticks = origin' if p.get('origin_visible') else 'closed circle; origin outside view') if p.get('contig_topology')=='circular' else p['boundary'].replace('_',' ')
             note=f'{boundary}; omitted/unplaced: {p["omitted_records"]}'
             if not p['located_mobile_records']:note+='; no located mobile annotation supplied'
-            out.append(f'<text x="{left}" y="{bottom+19}" font-size="14">{escape(note)}</text>')
+            if not styled or style['show_footnotes']:out.append(f'<text x="{left}" y="{bottom+19}" font-size="14">{escape(note)}</text>')
         out.append(f'<path d="M{left} {yy+h-8}H{right}" stroke="#dce1e4"/></g>')
     axis=y+8;out.append(f'<path d="M{left} {axis}H{right}" stroke="#53646b"/>')
     for tick in sorted(set([-flank,-flank//2,0,flank//2,flank])):
         out.extend([f'<path d="M{x(tick):.4f} {axis}v6" stroke="#53646b"/>',f'<text x="{x(tick):.4f}" y="{axis+24}" text-anchor="middle" font-size="14">{tick:+d}</text>'])
-    out.append(f'<text x="{(left+right)/2}" y="{axis+50}" text-anchor="middle" font-size="16">bp from selected anchor start · one scale for every isolate</text></g></svg>')
+    axis_label='bp from selected anchor start · shared scale · lanes are not separate contigs' if styled else 'bp from selected anchor start · one scale for every isolate'
+    out.append(f'<text x="{(left+right)/2}" y="{axis+50}" text-anchor="middle" font-size="16">{axis_label}</text></g></svg>')
     return '\n'.join(out)+'\n'
 
 
