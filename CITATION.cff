@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the exact ResistArch version or commit used. This is an unpublished research-preview candidate."
+message: "If you use ResistArch, cite the published software version below and record the exact version or commit used."
 type: software
 title: "ResistArch: Resistance Architecture Characterisation"
 authors:
@@ -10,5 +10,7 @@ authors:
 repository-code: "https://github.com/Benizao1980/Resistance-Architectures"
 url: "https://github.com/Benizao1980/Resistance-Architectures"
 version: "0.1.0a1"
+doi: "10.5281/zenodo.25016211"
+date-released: "2026-12-09"
 license: "GPL-3.0-or-later"
 abstract: "Retrospective annotation evidence QC, import, descriptive reporting and supplied linear/circular annotation relationships and comparative neighbourhoods; no biological detection or phenotypic inference."
