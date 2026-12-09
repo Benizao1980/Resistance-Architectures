@@ -1,0 +1,20 @@
+{
+  "recorded_on": "2026-12-09",
+  "public_review_package": {
+    "zip_sha256": "5067fd74c2751f69c6b0f1c68b84b056e3493f428730725af3c4d984a1f4c8ae",
+    "contents_manifest_sha256": "76c6fa36cdc4d7f158f5eaa22f9c7a47116a69d4ab9c7bd46b756a28499aff61",
+    "preserved_unchanged": true
+  },
+  "human_figure_review": {
+    "reviewer": "Ben Pascoe",
+    "status": "general appearance/readability approved, as reported by owner in this conversation",
+    "requested_follow_up": "single-line assembly accessions, caption explaining grey dashed glyphs, neutral selected-anchor outline",
+    "coordinate_verification": "NOT INCLUDED",
+    "refined_export": "AI-assisted visual inspection completed; no separate human approval of refined export claimed"
+  },
+  "computational_coordinate_checks": "previous paired-format agreement retained; not rerun",
+  "human_coordinate_review": "PENDING; no identity, date or sign-off invented",
+  "AI_assisted_checks": "presentation regression, SVG/PDF inspection and byte-identical comparison of comparative.tsv, panels.tsv and exclusions.tsv; not independent human coordinate verification",
+  "scientific_tables_unchanged": "3/3 byte-identical to archived comparison",
+  "independent_AMR_MGE_spatial_validation": "NOT_COMPLETED; issue #18 remains open"
+}

@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import textwrap
+import re
 from xml.sax.saxutils import escape
 from . import __version__
 from .spatial import load_bundle, geometry, _json
@@ -195,7 +196,7 @@ def comparative_svg(data,flank,style=None):
         lane_height=max([42]+[(40+font*.35+(font+2)*len(item[3]) if styled and item[3] else 28+16*len(item[3])) for item in items])
         if styled:
             lane_height=[max([22]+[(26+font*.35+(font+2)*len(item[3]) if item[3] else 22) for item in items if item[1]==lane]) for lane in range(len(lanes))]
-        labels=[p['sample_id'][i:i+12] for i in range(0,len(p['sample_id']),12)]
+        labels=([p['sample_id']] if styled and re.fullmatch(r'GC[AF]_\d+\.\d+',p['sample_id']) else [p['sample_id'][i:i+12] for i in range(0,len(p['sample_id']),12)])
         if styled:
             h=max(78 if style['show_footnotes'] else 64,(44 if style['show_footnotes'] else 24)+sum(lane_height),48+len(labels)*18)
         else:h=max(100,52+max(1,len(lanes))*lane_height,48+len(labels)*18)
@@ -214,6 +215,7 @@ def comparative_svg(data,flank,style=None):
     if not styled or style['show_title']:
         out.extend([f'<text x="24" y="32" font-size="24">{escape(data["title"])}</text>',
           '<text x="24" y="58" font-size="14">Aligned at selected anchor start; native strands retained. Supplied annotations, not inferred homology.</text>'])
+        if styled:out.append('<text x="24" y="76" font-size="12">Grey dashed: unresolved role / uncertain evidence / unknown strand · Dark outline: selected anchor, no role inferred</text>')
         cursor=74
     if not styled or style['show_legend']:
         for i,(label,color) in enumerate(zip(('Resistance annotation','Mobile annotation','Other / unresolved role'),colors)):
@@ -257,8 +259,11 @@ def comparative_svg(data,flank,style=None):
                 dash=' stroke-dasharray="4 3" fill-opacity="0.55"' if uncertain else ''
                 outline='#42535a' if styled else color
                 outline_width='0.85' if styled else '1.3'
+                selected=styled and (r['source_sha256'],r['evidence_id'])==(p['anchor_source_sha256'],p['anchor_evidence_id'])
+                if selected:outline='#263238';outline_width='2.2'
+                anchor_attribute=' data-selected-anchor="true"' if selected else ''
                 coords=' '.join(f'{a:.4f},{b:.4f}' for a,b in points)
-                out.append(f'<polygon points="{coords}" fill="{color}" stroke="{outline}" stroke-width="{outline_width}"{dash} data-evidence-id="{escape(r["evidence_id"],{chr(34):"&quot;"})}" data-native-start="{r["native_start"]}" data-native-end="{r["native_end"]}" data-offset-start="{r["offset_start"]}" data-offset-end="{r["offset_end"]}" data-strand="{strand}"><title>{escape(r["evidence_id"]+": "+r["label"])}; native {r["native_start"]}..{r["native_end"]}; strand {strand}; {r["evidence_status"]}</title></polygon>')
+                out.append(f'<polygon points="{coords}" fill="{color}" stroke="{outline}" stroke-width="{outline_width}"{dash}{anchor_attribute} data-evidence-id="{escape(r["evidence_id"],{chr(34):"&quot;"})}" data-native-start="{r["native_start"]}" data-native-end="{r["native_end"]}" data-offset-start="{r["offset_start"]}" data-offset-end="{r["offset_end"]}" data-strand="{strand}"><title>{escape(r["evidence_id"]+": "+r["label"])}; native {r["native_start"]}..{r["native_end"]}; strand {strand}; {r["evidence_status"]}</title></polygon>')
                 for cut,xxcut in [(r['clipped_left'],xx),(r['clipped_right'],end)]:
                     if cut:out.append(f'<path d="M{xxcut-4:.4f} {cy-3}l8 20M{xxcut-1:.4f} {cy-3}l8 20" stroke="#263238" stroke-width="1.3" fill="none"/>')
                 if chunks and abs(label_x-(xx+end)/2)>1:out.append(f'<path d="M{(xx+end)/2:.4f} {cy+15}L{label_x:.4f} {cy+19}" stroke="#a5adb5" fill="none"/>')

@@ -56,3 +56,11 @@ This derived illustration is attributed to the dataset creators under CC BY 4.0;
 ResistArch code remains under its existing licence. Assembly identifiers wrap in
 the current fixed panel-label width. Grey/dashed styling indicates unresolved
 biological roles; it does not replace the exact/unresolved coordinate QC table.
+
+**Figure key:** grey dashed glyphs indicate an unresolved biological role (or,
+where recorded, uncertain evidence/unknown strand); they do not by themselves
+indicate imprecise coordinates. A heavier dark outline identifies the explicitly
+selected visual anchor without changing its biological role or evidence status.
+Ben has approved the general figure appearance/readability. This approval is
+separate from coordinate verification; independent human coordinate review remains
+pending. The focused presentation refinements retain the same scientific tables.

@@ -66,3 +66,23 @@ def test_generic_mode_does_not_reinterpret_declared_mobile_roles(bundles,tmp_pat
     with (tmp_path/'out/comparison/comparative.tsv').open() as h:rows=list(csv.DictReader(h,delimiter='\t'))
     assert sum(row['role']=='mobile_element' for row in rows)==2
     assert all(row['relationship']==row['gap_bp']=='' for row in rows)
+
+
+def test_styled_accessions_and_neutral_anchor_leave_scientific_rows_unchanged(bundles,tmp_path):
+    from resistarch.comparative import compare_manifest,comparative_svg
+    import xml.etree.ElementTree as ET
+    assert run(bundles,tmp_path/'prepared')['valid']
+    data,receipt=compare_manifest(tmp_path/'prepared/manifest.json',180,'annotation')
+    assert receipt['valid']
+    data['panels'][0]['sample_id']='GCA_003436535.1'
+    for r in data['features']:
+        if r['sample_id']=='A':r['sample_id']='GCA_003436535.1'
+    before=json.dumps(data,sort_keys=True)
+    svg=comparative_svg(data,180,dict(palette='muted',show_legend=False))
+    assert 'Grey dashed: unresolved role' in svg and 'Dark outline: selected anchor' in svg
+    root=ET.fromstring(svg);ns={'s':'http://www.w3.org/2000/svg'}
+    assert len([t for t in root.findall('.//s:text',ns) if t.text=='GCA_003436535.1'])==1
+    anchors=[p for p in root.findall('.//s:polygon',ns) if p.get('data-selected-anchor')=='true']
+    assert len(anchors)==2
+    assert all(p.get('stroke')=='#263238' and p.get('stroke-width')=='2.2' and p.get('stroke-dasharray')=='4 3' for p in anchors)
+    assert json.dumps(data,sort_keys=True)==before
