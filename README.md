@@ -155,3 +155,10 @@ ResistArch is in early development. Automated synthetic tests run through [GitHu
 ResistArch does not yet detect insertion sequences, infer functional resistance mechanisms or predict antimicrobial susceptibility. A reported annotation or nearby feature is not proof of biological activity, and missing records do not establish absence.
 
 Contributions and suggestions are welcome via [GitHub issues](https://github.com/Benizao1980/Resistance-Architectures/issues). See the [licence](LICENSE) for reuse terms.
+
+### Worked public annotation example
+
+[Two saved public Bakta annotation files](examples/public_workflow/README.md)
+illustrate complete inventories, explicit CDS selection, native-coordinate checks
+and neighbourhood figures without running a caller. Paired-format computational
+agreement is documented; independent human coordinate review is pending.

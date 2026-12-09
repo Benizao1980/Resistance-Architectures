@@ -24,9 +24,11 @@ def _text(s):
     return s
 
 
-def compare_manifest(manifest_path,flank=750):
+def compare_manifest(manifest_path,flank=750,anchor_mode="resistance"):
     receipt=dict(valid=False,software_version=__version__,schema_version=1,errors=[],warnings=[],scientific_hold='NOT_ASSESSED',biological_validation='NOT_ASSESSED',phenotype_prediction='NOT_PERFORMED',panels=[],flank_bp=flank,alignment='offset = native coordinate - selected anchor start; native strand retained',coordinate_system='1-based-inclusive; offsets signed and inclusive')
     try:
+        if anchor_mode not in ('resistance','annotation'):raise ValueError('anchor mode must be resistance or annotation')
+        if anchor_mode=='annotation':receipt['anchor_mode']='annotation'
         if type(flank) is not int or not 1<=flank<=100000:raise ValueError('display flank must be an integer from1to100000bp')
         path=Path(manifest_path)
         if path.stat().st_size>1000000:raise ValueError('manifest exceeds1MB')
@@ -68,7 +70,8 @@ def compare_manifest(manifest_path,flank=750):
             topologies.update({(sample,cid):c['topology'] for cid,c in contigs.items()})
             if any(c['topology']=='circular' for c in contigs.values()):has_circular=True
             if context['sample_id']!=sample:raise ValueError('panel/context sample identifier mismatch')
-            if len(records)>200:raise ValueError('panel exceeds200supplied records; restrict inputs explicitly')
+            if anchor_mode=='annotation' and len(records)>20000:raise ValueError('annotation panel exceeds20000supplied records')
+            if anchor_mode=='resistance' and len(records)>200:raise ValueError('panel exceeds200supplied records; restrict inputs explicitly')
             for item in qc['evidence_qc']:
                 prov=item['declared_provenance'];tool=prov['source_tool'];v=(prov['source_version'],prov['database_version'])
                 if tool in versions and versions[tool]!=v:raise ValueError('incompatible annotation version/database for '+tool)
@@ -76,8 +79,9 @@ def compare_manifest(manifest_path,flank=750):
             anchor_digest=selection.get('source_sha256') if 'source_sha256' in selection else bundle['evidence_file_hashes'][selection['evidence']]
             key=(anchor_digest,sample,selection['evidence_id'])
             if key not in records:raise ValueError('selected anchor does not exist in exact evidence source')
-            if mapping.get(key,{}).get('role')!='resistance_determinant':raise ValueError('anchor must have an explicit resistance_determinant role')
+            if anchor_mode=='resistance' and mapping.get(key,{}).get('role')!='resistance_determinant':raise ValueError('anchor must have an explicit resistance_determinant role')
             anchor=records[key]
+            if anchor_mode=='annotation' and anchor['start'] is None:raise ValueError('annotation anchor requires a located supported interval; unresolved locations are not anchors')
             for r in records.values():
                 _text(r['label'])
                 if len(r['label'])>128:raise ValueError('feature label exceeds128characters')
@@ -120,16 +124,18 @@ def compare_manifest(manifest_path,flank=750):
                             for field in ('display_start','display_end','clipped_left','clipped_right'):row[field]=parts[0][field]
                         for index,part in enumerate(parts,1):
                             fragments.append(dict(sample_id=sample,source_sha256=k[0],evidence_id=k[2],fragment_index=index,**part))
-                if state=='aligned' and a is not None and role=='mobile_element':
+                if anchor_mode=='resistance' and state=='aligned' and a is not None and role=='mobile_element':
                     g=geometry(anchor,r,length,flank,c['topology'])
                     for field in ('relationship','gap_bp','overlap_bp','relative_position','orientation'):row[field]=g[field]
                     if circular:
                         for field in ('clockwise_gap_bp','counterclockwise_gap_bp','shortest_arc_direction','direction_ambiguous'):row[field]=g[field]
                     panel['located_mobile_records']+=1
+                if anchor_mode=='annotation' and state=='aligned' and a is not None and role=='mobile_element':panel['located_mobile_records']+=1
                 if located:panel['visible_records']+=1
                 else:panel['omitted_records']+=1;excluded.append(dict(sample_id=sample,source_sha256=k[0],evidence_id=k[2],reason=view))
                 native_wraps[(sample,k[0],k[2])]=r.get('wraps_origin',False)
                 features.append(row)
+            if anchor_mode=='annotation' and panel['visible_records']>200:raise ValueError('neighbourhood exceeds 200 visible annotations; reduce --flank; no source records are silently dropped')
             panels.append(panel)
         features.sort(key=lambda r:(r['sample_id'],r['native_start'] is None,r['native_start'] or 0,r['source_sha256'],r['evidence_id']))
         receipt.update(valid=True,panel_count=len(panels),supplied_feature_records=len(features),visible_records=sum(p['visible_records'] for p in panels),excluded_records=len(excluded),annotation_versions={k:list(v) for k,v in sorted(versions.items())})
@@ -146,6 +152,8 @@ def compare_manifest(manifest_path,flank=750):
             result.update(circular=True,fragments=sorted(fragments,key=lambda r:(r['sample_id'],r['source_sha256'],r['evidence_id'],r['fragment_index'])))
             receipt['circular_display']='one anchor-centred revolution at most; canonical signed start offsets, explicit lifted display fragments, native strands retained'
             receipt['warnings'].append('Circular origins are reference-coordinate seams, not assembly breaks. Split glyphs remain one evidence record; no duplicated base within a panel.')
+        if anchor_mode=='annotation':
+            receipt['warnings'].append('Annotation-only anchor: roles unchanged; resistance/mobile relationship fields are not calculated. All records retained; display limited to the explicit window.')
         return result,receipt
     except (OSError,ValueError,TypeError,KeyError,RecursionError) as exc:
         receipt['valid']=False;receipt['errors'].append(str(exc));return None,receipt
@@ -271,9 +279,9 @@ def comparative_svg(data,flank,style=None):
     return '\n'.join(out)+'\n'
 
 
-def write_comparison(manifest,output,flank=750,style=None):
+def write_comparison(manifest,output,flank=750,style=None,anchor_mode="resistance"):
     directory=Path(output);directory.mkdir()
-    data,receipt=compare_manifest(manifest,flank)
+    data,receipt=compare_manifest(manifest,flank,anchor_mode)
     if data is not None:
         try:
             svg=comparative_svg(data,flank,style)

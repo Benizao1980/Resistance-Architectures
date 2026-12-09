@@ -104,3 +104,18 @@ A feature can appear at both view edges but remains one record in comparative.ts
 and all annotation counts. Its numbered glyphs refer to that one annotation. For
 multiple display fragments, scalar display fields are blank; use fragments.tsv.
 All-linear output headers, receipts and figures remain unchanged.
+
+## Generic supplied-annotation anchors
+
+For saved GenBank/GFF3 inventories without declared resistance roles, explicitly
+choose `compare --anchor-mode annotation` with the usual exact anchor IDs.
+The default remains `resistance`, including its existing role checks and limits.
+Annotation mode preserves declared roles, requires a located anchor, and leaves
+resistance/mobile relationship fields empty. It does not infer biological roles.
+
+This mode accepts up to 20,000 supplied records per panel, retaining all records
+in scientific tables, but permits at most 200 visible annotations per panel.
+Reduce `--flank` or select source records explicitly if that display limit is
+exceeded; nothing is silently discarded. Existing file/cohort byte limits remain.
+See the [public saved-annotation workflow](../examples/public_workflow/README.md)
+for full inventories followed by an explicit CDS-only view and paired-format QC.
