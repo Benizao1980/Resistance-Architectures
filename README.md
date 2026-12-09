@@ -1,5 +1,7 @@
 # ResistArch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25016211.svg)](https://doi.org/10.5281/zenodo.25016211)
+
 **Resistance Architecture Characterisation**
 
 Finding a resistance gene is often only part of the story. Where is it in the genome? Which mobile genetic elements are nearby? How much of that neighbourhood can we actually resolve from a draft assembly?
@@ -186,9 +188,17 @@ pending. The focused presentation refinements retain the same scientific tables.
 
 ## Research-preview citation
 
-Version **0.1.0a1** is a research preview before release. 
-Cite the exact source commit using [CITATION.cff](CITATION.cff).
-DOI: 10.5281/zenodo.25016211
+Version **0.1.0a1** (`v0.1.0-alpha.1`) was published on 9 December 2026.
+[Download the release](https://github.com/Benizao1980/Resistance-Architectures/releases/tag/v0.1.0-alpha.1)
+(source distribution, wheel and checksums) ·
+[Archived software](https://doi.org/10.5281/zenodo.25016211) ·
+[Machine-readable citation](CITATION.cff).
+
+**Software citation:** Pascoe, B. (2026). *ResistArch — Resistance Architecture
+Characterisation* (0.1.0a1) [Software]. Zenodo.
+[https://doi.org/10.5281/zenodo.25016211](https://doi.org/10.5281/zenodo.25016211).
+Cite this version DOI and record the exact software version/commit used.
+
 Creator: **Dr Ben Pascoe**, Ineos Oxford Institute for Antimicrobial Research,
 University of Oxford, UK; [ORCID](https://orcid.org/0000-0001-6376-5121).
 Code licence: **GPL-3.0-or-later**. 
