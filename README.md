@@ -182,3 +182,17 @@ separate from coordinate verification; independent human coordinate review remai
 pending. The focused presentation refinements retain the same scientific tables.
 
 [Researcher guide: approved saved annotations to tables and figures](docs/RESEARCHER_HANDOVER.md).
+
+
+## Research-preview citation
+
+The **0.1.0a1** research preview (proposed tag `v0.1.0-alpha.1`) is a draft for
+review, based on integrated main through PR #26. It is not yet published and has
+no DOI. Cite the exact source commit using [CITATION.cff](CITATION.cff).
+Creator: **Dr Ben Pascoe**, Ineos Oxford Institute for Antimicrobial Research,
+University of Oxford, UK; [ORCID](https://orcid.org/0000-0001-6376-5121).
+Other documented contributions remain [acknowledged](ACKNOWLEDGEMENTS.md).
+Code licence: **GPL-3.0-or-later**. The owner has determined that no separate
+departmental approval process is required for this release; historical study code,
+unpublished data and unapproved resources are excluded. Public-example
+illustrations retain their CC-BY-4.0 attribution. See the [preview notes](docs/PREVIEW_0_1_0A1.md).

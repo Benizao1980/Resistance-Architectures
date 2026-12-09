@@ -15,3 +15,10 @@ recursive-include docs/ci *.patch
 recursive-include examples/figures *.py
 
 recursive-include examples/public_workflow *.py
+
+include ACKNOWLEDGEMENTS.md .zenodo.json
+recursive-include scripts *.py
+prune archive
+prune private
+prune real_inputs
+prune outputs

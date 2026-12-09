@@ -1,10 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite the exact ResistArch version or commit used. This is an unreleased development snapshot."
+message: "Please cite the exact ResistArch version or commit used. This is an unpublished research-preview candidate."
 type: software
 title: "ResistArch: Resistance Architecture Characterisation"
 authors:
-  - name: "ResistArch contributors"
+  - family-names: "Pascoe"
+    given-names: "Ben"
+    affiliation: "Ineos Oxford Institute for Antimicrobial Research, University of Oxford, UK"
+    orcid: "https://orcid.org/0000-0001-6376-5121"
 repository-code: "https://github.com/Benizao1980/Resistance-Architectures"
 url: "https://github.com/Benizao1980/Resistance-Architectures"
-version: "0.1.0.dev1"
-abstract: "Retrospective annotation evidence QC, import, descriptive reporting and supplied linear annotation relationships; no biological detection or phenotypic inference."
+version: "0.1.0a1"
+license: "GPL-3.0-or-later"
+abstract: "Retrospective annotation evidence QC, import, descriptive reporting and supplied linear/circular annotation relationships and comparative neighbourhoods; no biological detection or phenotypic inference."

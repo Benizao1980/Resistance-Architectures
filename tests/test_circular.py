@@ -196,7 +196,15 @@ def test_old_linear_comparison_products_remain_byte_identical(tmp_path):
     ex=ROOT/'examples/comparative'
     assert write_comparison(ex/'cohort.json',tmp_path/'linear')['valid']
     for p in (ex/'output').iterdir():
-        assert p.read_bytes()==(tmp_path/'linear'/p.name).read_bytes(),p.name
+        actual=tmp_path/'linear'/p.name
+        if p.name=='receipt.json':
+            from resistarch import __version__
+            def update_version(value):
+                if isinstance(value,dict):return {k:(__version__ if k=='software_version' else update_version(v)) for k,v in value.items()}
+                if isinstance(value,list):return [update_version(v) for v in value]
+                return value
+            assert json.loads(actual.read_text())==update_version(json.loads(p.read_text()))
+        else:assert p.read_bytes()==actual.read_bytes(),p.name
 
 
 def test_schema1_circular_nonwrapping_requires_no_evidence_migration(bundle):
