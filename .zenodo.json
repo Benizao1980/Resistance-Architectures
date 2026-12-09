@@ -1,0 +1,22 @@
+{
+  "title": "ResistArch — Resistance Architecture Characterisation",
+  "upload_type": "software",
+  "version": "0.1.0a1",
+  "creators": [
+    {
+      "name": "Pascoe, Ben",
+      "affiliation": "Ineos Oxford Institute for Antimicrobial Research, University of Oxford, UK",
+      "orcid": "0000-0001-6376-5121"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "access_right": "open",
+  "description": "Research-preview candidate based on integrated main through PR #26: retrospective supplied-annotation import/QC, descriptive inventories, native-coordinate linear/circular relationships, explicit-anchor comparative neighbourhoods and SVG/PDF/PNG export. Accepted two-reference import/reporting concordance is distinct from biological detection performance. Spatial geometry remains synthetic-tested, not independently empirically validated; public paired-format computational checks and approved figure readability do not replace pending human coordinate review.",
+  "notes": "Prepared release metadata; proposed GitHub tag v0.1.0-alpha.1, Python version0.1.0a1. Based on integrated main2fa7f5d plus metadata/packaging changes, not frozen PR #21. Sole named creator and GPL-3.0-or-later code licence confirmed by owner. On9December2026 the owner determined that no separate departmental approval process is required for this release; no institutional approval reference is asserted. Historical study code, unpublished data and unapproved third-party resources are excluded. Source-specific attribution and rights remain distinct. Owner will publish the GitHub prerelease and obtain a DOI through Zenodo; no DOI, release publication date or deposit is created by this preparation.",
+  "keywords": [
+    "antimicrobial resistance",
+    "genomic neighbourhoods",
+    "annotation evidence",
+    "reproducibility"
+  ]
+}

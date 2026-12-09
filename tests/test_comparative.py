@@ -129,7 +129,17 @@ def test_labels_wrapped_escaped_and_lane_layout(bundle,tmp_path):
 def test_old_relationship_snapshot_preserved(tmp_path):
     root=EX.parent/'spatial'
     assert write_relationships([root/'resistance.json',root/'mobile.json'],root/'roles.json',root/'context.json',root/'assembly.fna',root/'config.json',tmp_path/'old',True)['valid']
-    for p in (root/'output').iterdir():assert p.read_bytes()==(tmp_path/'old'/p.name).read_bytes()
+    for p in (root/'output').iterdir():
+        actual=tmp_path/'old'/p.name
+        if p.name=='receipt.json':
+            expected=read(p);current=read(actual)
+            from resistarch import __version__
+            def update_version(value):
+                if isinstance(value,dict):return {k:(__version__ if k=='software_version' else update_version(v)) for k,v in value.items()}
+                if isinstance(value,list):return [update_version(v) for v in value]
+                return value
+            assert current==update_version(expected)
+        else:assert p.read_bytes()==actual.read_bytes()
 
 def test_compare_installed_cli_outside_checkout(tmp_path):
     args=[sys.executable,'-m','resistarch','compare','--manifest',str(EX/'cohort.json'),'--output-dir',str(tmp_path/'out')]
