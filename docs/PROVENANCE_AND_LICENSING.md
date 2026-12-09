@@ -73,3 +73,9 @@ resources remain excluded. Existing per-file restrictions/attribution and issue 
 remain intact; there is no blanket historical transfer permission. The owner will
 publish through GitHub and obtain the DOI via Zenodo. Agent preparation stops at
 the draft release; no publication, deposit or DOI action is authorised here.
+
+The tracked historical script is omitted from the new preview branch's release
+tree as well as distributions, because GitHub automatic tag archives otherwise
+include it. Original history, baseline2fa7f5d and frozen8660100 preserve its exact
+bytes. This is release-tree exclusion, not deletion or modification of original
+study analyses, a historical code transfer or a newly asserted redistribution grant.

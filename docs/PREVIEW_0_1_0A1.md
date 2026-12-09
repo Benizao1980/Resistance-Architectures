@@ -62,7 +62,10 @@ final preparation with historical/private/unapproved material excluded. This
 records the owner's determination, not an invented institutional approval reference.
 The existing LICENSE remains unchanged; no blanket transfer grant is inferred.
 Historical study code/resources, raw genomes, unpublished manuscript data, private
-review packages and local outputs are excluded from built distributions.
+review packages and local outputs are excluded from built distributions. The
+tracked historical script is also removed from this preview branch's release tree
+so GitHub's automatic source archives do not redistribute it. Its original commits,
+the2fa7f5d baseline and frozen PR #21 retain the original bytes.
 Public derived examples retain explicit source attribution (CC BY4.0 where stated);
 synthetic examples contain invented evidence. Optional dependencies are installed
 separately, not bundled or relicensed. Issue #2 historical-transfer gates remain.
