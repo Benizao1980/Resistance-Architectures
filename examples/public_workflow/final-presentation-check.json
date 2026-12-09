@@ -1,0 +1,34 @@
+{
+  "final_PDF_AI_assisted_visual_inspection": "PASS: single-line assembly labels, visible grey-dash explanation, neutral dark anchor outline",
+  "human_review_scope": "Ben: general appearance/readability approval only; independent human coordinate review PENDING",
+  "installed_guide_CLI_checks": {
+    "data": "synthetic only",
+    "failed": 0,
+    "passed": 7
+  },
+  "installed_wheel_tests": {
+    "failed": 0,
+    "passed": 258,
+    "platform": "macOS",
+    "python": "3.14"
+  },
+  "modified_local_figure_sha256": {
+    "figure.pdf": "75d34b07743198ab74ff11080c4ae82c9b2dfde98cadbf7ac1ae4447ced0bd29",
+    "figure.png": "1e05d56c2dc04400a04ba9335b8487abe366340a47bbaf37317f8138b413196b",
+    "receipt.json": "7dadfd9e85da742ba54fae327bae7422d4c37082e6a7b82fab49b6495c15c336"
+  },
+  "original_review_ZIP_SHA256": "5067fd74c2751f69c6b0f1c68b84b056e3493f428730725af3c4d984a1f4c8ae",
+  "scientific_tables_byte_identical": "3/3",
+  "scope": "final presentation and researcher-handover checks; no public-annotation evaluation rerun",
+  "shared_bp_scale_unchanged": true,
+  "source_artifact_sha256": {
+    "README.md": "110bcb3d1f06ec4c2f9212c6a112d65d63441544a7557543f170113fd6d85195",
+    "docs/RESEARCHER_HANDOVER.md": "486204d079971b5c7acd1cfd8018718ea7897e89eb559699fa602747edfea3d4",
+    "examples/public_workflow/README.md": "32ce35cc99267c8d1e05b3ff749128328623cd7e0c4d98c04fe2da09a3e6fa0f",
+    "examples/public_workflow/neighbourhoods.svg": "6f0cf2900682424628e3dbad442b1cb9f8e80143207419d62db778987acc5ee7",
+    "examples/public_workflow/review-status.json": "f3e8d6166845827f89ed881e6992cb32779531f3f50a6fce0fdb9bce1813eaba",
+    "src/resistarch/comparative.py": "5b34b0e0470d2072b3e96140f8281ab156439bfe50101675babe69e3e9b2485c",
+    "tests/test_annotation_comparison.py": "a45d50e0db5b5c5deb443ffc43601bf3c6742b69921cd82171f105cabdaa0933"
+  },
+  "visible_native_coordinate_offset_strand_records_unchanged": "21/21"
+}

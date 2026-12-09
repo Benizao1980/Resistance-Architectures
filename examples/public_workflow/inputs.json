@@ -1,0 +1,71 @@
+{
+  "anchors": {
+    "GCA_003436535.1": {
+      "declared_gene": "rpoB",
+      "evidence_id": "ann005791",
+      "source_locus": "GCA_003436535.1_14235"
+    },
+    "GCA_003438585.1": {
+      "declared_gene": "rpoB",
+      "evidence_id": "ann004086",
+      "source_locus": "GCA_003438585.1_09860"
+    }
+  },
+  "annotation_tool": "Bakta",
+  "annotation_version": "1.6.1",
+  "archive_bytes": 6935363881,
+  "archive_name": "Rgnavus_genome_collection.zip",
+  "assemblies": [
+    "GCA_003436535.1",
+    "GCA_003438585.1"
+  ],
+  "creators": [
+    {
+      "affiliation": "Leiden University Medical Center",
+      "name": "Nooij, Sam",
+      "orcid": "0000-0001-5892-5637"
+    },
+    {
+      "affiliation": "European Molecular Biology Laboratory",
+      "name": "Ducarmon, Quinten",
+      "orcid": "0000-0001-7077-2127"
+    }
+  ],
+  "database_version": "4.0",
+  "display_selection": "CDS source-feature records only; full inventories retained separately",
+  "doi": "10.5281/zenodo.17920699",
+  "flank_bp": 6000,
+  "independent_review": "PENDING",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "members": [
+    {
+      "archive_crc32": 1846238831,
+      "bytes": 8838922,
+      "member": "Rgnavus_genome_collection/gene_annotations/gbff/GCA_003436535.1.gbff",
+      "sha256": "d9831d9cad65bf4233149fa78116af1bb96cbbae2d70d00bb9cef8a1b9f34759"
+    },
+    {
+      "archive_crc32": 198366754,
+      "bytes": 10176149,
+      "member": "Rgnavus_genome_collection/gene_annotations/gbff/GCA_003438585.1.gbff",
+      "sha256": "8ea8754b11ddc27ee0e93094bdb7ca451ed748bb4e521b89cc501de8b7f2bd61"
+    },
+    {
+      "archive_crc32": 1105713259,
+      "bytes": 4495123,
+      "member": "Rgnavus_genome_collection/gene_annotations/gff3/GCA_003436535.1.gff3",
+      "sha256": "a364d01ed62ef72901ee8c2c692b3a54a5ad6455ac8533dbee02f8d2abdf5b3f"
+    },
+    {
+      "archive_crc32": 1214467569,
+      "bytes": 5126878,
+      "member": "Rgnavus_genome_collection/gene_annotations/gff3/GCA_003438585.1.gff3",
+      "sha256": "27800ecda5333e333c0346e3564968397b1ea2518de2913472e2dc1807fb1a22"
+    }
+  ],
+  "record": 17920699,
+  "scope": "saved annotation preservation and display only; no biological screening, resistance-role assignment or issue18 spatial validation",
+  "source_metadata_url": "https://zenodo.org/api/records/17920699",
+  "title": "Genome collection of gut bacterium Ruminococcus gnavus"
+}

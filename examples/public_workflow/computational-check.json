@@ -1,0 +1,30 @@
+{
+  "scope": "paired saved GFF3 CDS coordinates versus GenBank-imported exact CDS; not biological annotation truth",
+  "independent_human_review": "PENDING",
+  "summary": [
+    {
+      "assembly": "GCA_003436535.1",
+      "source_contigs": 79,
+      "sequence_agreement": 79,
+      "sequence_discrepancies": 0,
+      "source_cds": 3264,
+      "exact_coordinate_checks": 3250,
+      "exact_agreement": 3250,
+      "unresolved_locations_retained": 14,
+      "unmatched": 0,
+      "discrepancies": 0
+    },
+    {
+      "assembly": "GCA_003438585.1",
+      "source_contigs": 204,
+      "sequence_agreement": 204,
+      "sequence_discrepancies": 0,
+      "source_cds": 4092,
+      "exact_coordinate_checks": 3874,
+      "exact_agreement": 3874,
+      "unresolved_locations_retained": 218,
+      "unmatched": 0,
+      "discrepancies": 0
+    }
+  ]
+}

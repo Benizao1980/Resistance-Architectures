@@ -44,6 +44,7 @@ def main(argv=None):
     comparison_inputs.add_argument('--bundle',dest='bundles',action='append',help='Imported bundle directory; repeat for 2-50 samples, with explicit anchors')
     comparison.add_argument('--anchor',nargs=2,action='append',metavar=('SAMPLE','EVIDENCE_ID'),help='Explicit anchor per bundle; never inferred')
     comparison.add_argument('--output-dir',required=True)
+    comparison.add_argument('--anchor-mode',choices=('resistance','annotation'),default='resistance',help='annotation: explicit visual anchor without assigning biological roles or calculating resistance/mobile relationships')
     comparison.add_argument('--flank',type=int,default=750,help='Shared display flank in bp (default750); not a biological proximity threshold')
     comparison.add_argument('--palette',choices=('classic','muted','earth'))
     comparison.add_argument('--labels',choices=('all','anchors','none'),help='Label density only; feature glyphs/tables remain complete')
@@ -94,10 +95,10 @@ def main(argv=None):
             if args.label_size is not None:style['label_size_pt']=args.label_size
             if args.bundles:
                 from .workflow import write_bundle_comparison
-                receipt=write_bundle_comparison(args.bundles,args.anchor,args.output_dir,args.flank,style)
+                receipt=write_bundle_comparison(args.bundles,args.anchor,args.output_dir,args.flank,style,args.anchor_mode)
             else:
                 if args.anchor:parser.error('--anchor belongs with --bundle; manifest anchors are already explicit')
-                receipt=write_comparison(args.manifest,args.output_dir,args.flank,style)
+                receipt=write_comparison(args.manifest,args.output_dir,args.flank,style,args.anchor_mode)
         except OSError as exc:
             parser.exit(2,f'Cannot create complete new comparison outputs ({type(exc).__name__}).\n')
         print(('PASS' if receipt['valid'] else 'FAIL')+' — supplied annotation neighbourhoods; no homology/function inferred.')

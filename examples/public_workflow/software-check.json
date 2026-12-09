@@ -1,0 +1,13 @@
+{
+  "baseline_commit": "8ff37043d907ba3b93d9b046972f592f6f0df69e",
+  "scope": "opt-in generic annotation anchors and bounded whole-inventory neighbourhood comparison",
+  "source_tests": {"passed": 257, "failed": 0},
+  "installed_wheel_tests_outside_checkout": {"passed": 257, "failed": 0},
+  "python": "3.14",
+  "platform": "macOS",
+  "build": "wheel and sdist built with existing isolated development tools; no release produced",
+  "independent_human_coordinate_review": "PENDING",
+  "empirical_AMR_MGE_spatial_validation": "NOT_PERFORMED; issue #18 remains open",
+  "frozen_candidate": "86601005e9140afc309486ad198096f2db941bd6 unchanged",
+  "limitations": ["same-run GenBank/GFF3 agreement is representation concordance, not independent biological truth", "source feature roles remain unresolved", "annotation mode accepts at most 20000 supplied and 200 visible records per panel", "no new caller, homology inference or functional interpretation"]
+}

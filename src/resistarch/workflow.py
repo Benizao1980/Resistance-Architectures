@@ -7,7 +7,7 @@ from .comparative import _text,write_comparison
 from .spatial import _json
 
 
-def write_bundle_comparison(bundles,anchors,output,flank=750,style=None):
+def write_bundle_comparison(bundles,anchors,output,flank=750,style=None,anchor_mode="resistance"):
     directory=Path(output);directory.mkdir()
     receipt=dict(valid=False,software_version=__version__,errors=[],warnings=[],scientific_hold='NOT_ASSESSED',scope='explicit_bundle_preparation',biological_validation='NOT_ASSESSED')
     try:
@@ -35,7 +35,7 @@ def write_bundle_comparison(bundles,anchors,output,flank=750,style=None):
         if set(choices)!=seen:raise ValueError('anchor sample IDs must exactly match supplied bundle sample IDs')
         manifest=dict(schema_version=1,title='Comparative supplied-annotation neighbourhoods',panels=sorted(panels,key=lambda p:p['sample_id']))
         path=directory/'manifest.json';path.write_text(json.dumps(manifest,indent=2,sort_keys=True)+'\n')
-        receipt=write_comparison(path,directory/'comparison',flank,style)
+        receipt=write_comparison(path,directory/'comparison',flank,style,anchor_mode)
         receipt['prepared_manifest']='manifest.json'
         receipt['output_sha256']={p.relative_to(directory).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(directory.rglob('*')) if p.is_file()}
     except (OSError,ValueError,KeyError,TypeError) as exc:

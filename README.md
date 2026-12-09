@@ -155,3 +155,30 @@ ResistArch is in early development. Automated synthetic tests run through [GitHu
 ResistArch does not yet detect insertion sequences, infer functional resistance mechanisms or predict antimicrobial susceptibility. A reported annotation or nearby feature is not proof of biological activity, and missing records do not establish absence.
 
 Contributions and suggestions are welcome via [GitHub issues](https://github.com/Benizao1980/Resistance-Architectures/issues). See the [licence](LICENSE) for reuse terms.
+
+### Worked public annotation example
+
+[Two saved public Bakta annotation files](examples/public_workflow/README.md)
+illustrate complete inventories, explicit CDS selection, native-coordinate checks
+and neighbourhood figures without running a caller. Paired-format computational
+agreement is documented; independent human coordinate review is pending.
+
+![Real saved public Bakta annotations compared at explicitly selected anchors](examples/public_workflow/neighbourhoods.svg)
+
+Two public *Ruminococcus gnavus* assembly annotations, aligned at explicitly
+selected source-labelled `rpoB` CDS starts; native strands and a shared bp scale
+are retained. Display lanes are not separate contigs. Grey/dashed features retain
+unresolved biological roles; no resistance or homology is inferred.
+Data: [Nooij and Ducarmon, CC BY 4.0](https://doi.org/10.5281/zenodo.17920699).
+Ben has approved the general figure readability; independent human coordinate review is **pending**;
+this illustration does not establish AMR/MGE spatial or biological detection accuracy.
+
+**Figure key:** grey dashed glyphs indicate an unresolved biological role (or,
+where recorded, uncertain evidence/unknown strand); they do not by themselves
+indicate imprecise coordinates. A heavier dark outline identifies the explicitly
+selected visual anchor without changing its biological role or evidence status.
+Ben has approved the general figure appearance/readability. This approval is
+separate from coordinate verification; independent human coordinate review remains
+pending. The focused presentation refinements retain the same scientific tables.
+
+[Researcher guide: approved saved annotations to tables and figures](docs/RESEARCHER_HANDOVER.md).
