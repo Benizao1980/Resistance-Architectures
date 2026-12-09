@@ -162,3 +162,13 @@ Contributions and suggestions are welcome via [GitHub issues](https://github.com
 illustrate complete inventories, explicit CDS selection, native-coordinate checks
 and neighbourhood figures without running a caller. Paired-format computational
 agreement is documented; independent human coordinate review is pending.
+
+![Real saved public Bakta annotations compared at explicitly selected anchors](examples/public_workflow/neighbourhoods.svg)
+
+Two public *Ruminococcus gnavus* assembly annotations, aligned at explicitly
+selected source-labelled `rpoB` CDS starts; native strands and a shared bp scale
+are retained. Display lanes are not separate contigs. Grey/dashed features retain
+unresolved biological roles; no resistance or homology is inferred.
+Data: [Nooij and Ducarmon, CC BY 4.0](https://doi.org/10.5281/zenodo.17920699).
+Independent coordinate-preservation and figure-readability review is **pending**;
+this illustration does not establish AMR/MGE spatial or biological detection accuracy.
