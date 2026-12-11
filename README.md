@@ -1,6 +1,6 @@
 # ResistArch
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25016211.svg)](https://doi.org/10.5281/zenodo.25016211)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25016210.svg)](https://doi.org/10.5281/zenodo.25016210)
 
 **Resistance Architecture Characterisation**
 
